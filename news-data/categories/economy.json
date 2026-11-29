@@ -2,8 +2,19 @@
   "schemaVersion": 1,
   "category": "economy",
   "label": "অর্থনীতি",
-  "generatedAt": "2026-11-29T12:24:26.380663Z",
+  "generatedAt": "2026-11-29T13:40:14.656298Z",
   "articleIds": [
+    "913526e459c2161d7d53f713",
+    "67ff32da7275be705af1866e",
+    "d0e52cc7439096c46cb05365",
+    "e00c85a1288b24837a0ac24e",
+    "b54dfa5328783eff7a6241a2",
+    "1b571e5b4a0ed953fc6bcfdd",
+    "2feb8bd76369f09e7b116e94",
+    "8113bc4ef38b646b537d9cc1",
+    "f4c6ed6cc2a07226877ff528",
+    "217d10166eba84a8c00c4fe8",
+    "8acecdd8ce4056bbfdd97c30",
     "fb7f3de106d498d10db29a27",
     "8913a53c97c38ebeda8bd649",
     "73febdfe38c873622d37a9f8",
@@ -174,15 +185,6 @@
     "f4557ff4116e47264e525946",
     "d68b545ffc2ade4561b85684",
     "3c87555c4173d7de7a7f0350",
-    "d4485eceea83ef6ce0a330b8",
-    "55f7e0b02b4723abc3061a95",
-    "622b64657c0c08c69652540f",
-    "84bfdaad4308ba2db4df46e3",
-    "a5761ae05202dd7e4d514b82",
-    "9fac403f5ccfa24b99f58f1b",
-    "ba716a332dcebb71077f7d40",
-    "16b8db251a8b1f18c4829d4f",
-    "4a0afa31f3e7b4854dc95459",
-    "99bc3884360146591f670414"
+    "d4485eceea83ef6ce0a330b8"
   ]
 }
