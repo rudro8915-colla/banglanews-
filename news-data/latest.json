@@ -1,7 +1,135 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T22:47:25.319770Z",
+  "generatedAt": "2026-11-29T23:45:49.225034Z",
   "articles": [
+    {
+      "id": "ec4adc943e42ed0de6bc9aac",
+      "sourceId": "azadi",
+      "sourceName": "দৈনিক আজাদী",
+      "title": "চট্টগ্রাম ও ঢাকায় দুটি নিউরোসায়েন্স সেন্টার হবে",
+      "description": "ঢাকা ও চট্টগ্রামে দুটি নিউরোসায়েন্স সেন্টার স্থাপন করা হবে বলে জানিয়েছেন স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রী সরদার মো. সাখাওয়াত হোসেন। তিনি বলেন, এ বিষয়ে চলত…",
+      "url": "https://dainikazadi.net/%e0%a6%9a%e0%a6%9f%e0%a7%8d%e0%a6%9f%e0%a6%97%e0%a7%8d%e0%a6%b0%e0%a6%be%e0%a6%ae-%e0%a6%93-%e0%a6%a2%e0%a6%be%e0%a6%95%e0%a6%be%e0%a7%9f-%e0%a6%a6%e0%a7%81%e0%a6%9f%e0%a6%bf-%e0%a6%a8%e0%a6%bf/",
+      "canonicalUrl": "https://dainikazadi.net/%e0%a6%9a%e0%a6%9f%e0%a7%8d%e0%a6%9f%e0%a6%97%e0%a7%8d%e0%a6%b0%e0%a6%be%e0%a6%ae-%e0%a6%93-%e0%a6%a2%e0%a6%be%e0%a6%95%e0%a6%be%e0%a7%9f-%e0%a6%a6%e0%a7%81%e0%a6%9f%e0%a6%bf-%e0%a6%a8%e0%a6%bf",
+      "guid": "https://dainikazadi.net/?p=891420",
+      "publishedAt": "2026-11-29T23:42:55Z",
+      "firstSeenAt": "2026-11-29T23:45:49.225034Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "c493f0165ae62be54d0de9f134d6287f9c33386dba5804a545f7cb221ca337f3"
+    },
+    {
+      "id": "366a97a1d6d2062464f43baa",
+      "sourceId": "azadi",
+      "sourceName": "দৈনিক আজাদী",
+      "title": "সিএমপিতে উপপুলিশ কমিশনারের ছয় পদে রদবদল",
+      "description": "চট্টগ্রাম মেট্রোপলিটন পুলিশের (সিএমপি) উপপুলিশ কমিশনার (ডিসি) পর্যায়ে ছয়টি পদে রদবদল করা হয়েছে। গতকাল রোববার সিএমপি কমিশনার হাসান মো. শওকত আলীর স্বাক্ষরিত এ…",
+      "url": "https://dainikazadi.net/%e0%a6%b8%e0%a6%bf%e0%a6%8f%e0%a6%ae%e0%a6%aa%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%89%e0%a6%aa%e0%a6%aa%e0%a7%81%e0%a6%b2%e0%a6%bf%e0%a6%b6-%e0%a6%95%e0%a6%ae%e0%a6%bf%e0%a6%b6%e0%a6%a8%e0%a6%be%e0%a6%b0/",
+      "canonicalUrl": "https://dainikazadi.net/%e0%a6%b8%e0%a6%bf%e0%a6%8f%e0%a6%ae%e0%a6%aa%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%89%e0%a6%aa%e0%a6%aa%e0%a7%81%e0%a6%b2%e0%a6%bf%e0%a6%b6-%e0%a6%95%e0%a6%ae%e0%a6%bf%e0%a6%b6%e0%a6%a8%e0%a6%be%e0%a6%b0",
+      "guid": "https://dainikazadi.net/?p=891421",
+      "publishedAt": "2026-11-29T23:42:29Z",
+      "firstSeenAt": "2026-11-29T23:45:49.225034Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "98500637e2f88f465357d646362733c66f7650edc68f91c27413418baff34ead"
+    },
+    {
+      "id": "df77b14d78fca2d9f534b2df",
+      "sourceId": "azadi",
+      "sourceName": "দৈনিক আজাদী",
+      "title": "কৌতুক কণিকা",
+      "description": "The post কৌতুক কণিকা appeared first on দৈনিক আজাদী.",
+      "url": "https://dainikazadi.net/%e0%a6%95%e0%a7%8c%e0%a6%a4%e0%a7%81%e0%a6%95-%e0%a6%95%e0%a6%a3%e0%a6%bf%e0%a6%95%e0%a6%be-2032/",
+      "canonicalUrl": "https://dainikazadi.net/%e0%a6%95%e0%a7%8c%e0%a6%a4%e0%a7%81%e0%a6%95-%e0%a6%95%e0%a6%a3%e0%a6%bf%e0%a6%95%e0%a6%be-2032",
+      "guid": "https://dainikazadi.net/?p=891419",
+      "publishedAt": "2026-11-29T23:40:00Z",
+      "firstSeenAt": "2026-11-29T23:45:49.225034Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "5db6c75d2b618e5c4fc93e9f96a900d98dcb242bcba3fac36b284317a7a0e02e"
+    },
+    {
+      "id": "5dfdc7404151954bb26fd1d9",
+      "sourceId": "banglatribune",
+      "sourceName": "বাংলা ট্রিবিউন",
+      "title": "কার্যক্রম নিষিদ্ধ আ.লীগের মন্ত্রীর মা ও ভগ্নীপতি গ্রেফতার",
+      "description": "চট্টগ্রামের প্রয়াত আওয়ামী লীগ নেতা (কার্যক্রম নিষিদ্ধ) ও সাবেক মেয়র এ বি এম মহিউদ্দিন চৌধুরীর স্ত্রী এবং মহানগর মহিলা লীগের সভানেত্রী হাসিনা মহিউদ্দিন ও তার…",
+      "url": "https://www.banglatribune.com/country/chitagong/984149/%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AE-%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%86.%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%B0-%E0%A6%AE%E0%A6%BE-%E0%A6%93-%E0%A6%AD%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A7%80%E0%A6%AA%E0%A6%A4%E0%A6%BF",
+      "canonicalUrl": "https://banglatribune.com/country/chitagong/984149/%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AE-%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%86.%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%B0-%E0%A6%AE%E0%A6%BE-%E0%A6%93-%E0%A6%AD%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A7%80%E0%A6%AA%E0%A6%A4%E0%A6%BF",
+      "guid": "https://www.banglatribune.com/country/chitagong/984149/%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AE-%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%86.%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%B0-%E0%A6%AE%E0%A6%BE-%E0%A6%93-%E0%A6%AD%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A7%80%E0%A6%AA%E0%A6%A4%E0%A6%BF",
+      "publishedAt": "2026-11-29T23:39:00Z",
+      "firstSeenAt": "2026-11-29T23:45:49.225034Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "9ec552c313018a295be9135d66173794cdfdfb45e10eccf5fd0b19718bd473fb"
+    },
+    {
+      "id": "05b3e4712aef08c2a9ce465d",
+      "sourceId": "jagonews",
+      "sourceName": "জাগো নিউজ ২৪",
+      "title": "৫ ডিসেম্বর বগুড়া-গাইবান্ধা সফরে যাচ্ছেন প্রধানমন্ত্রী",
+      "description": "এই সফরে তিনি একাধিক উন্নয়নমূলক কাজের ভিত্তিপ্রস্তর স্থাপন ও উদ্বোধন করবেন। সেই সঙ্গে দলীয় সাংগঠনিক সভা ও জনসভায় যোগ দেবেন...",
+      "url": "https://www.jagonews24.com/national/news/1185173",
+      "canonicalUrl": "https://jagonews24.com/national/news/1185173",
+      "guid": "https://www.jagonews24.com/national/news/1185173",
+      "publishedAt": "2026-11-29T23:31:29Z",
+      "firstSeenAt": "2026-11-29T23:45:49.225034Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "637a5fff6d3024bcf5dab7d52e5c8c2dbc28989b83a385db971fabb2409268b6"
+    },
+    {
+      "id": "abb50bd4316599a7e2e5b32c",
+      "sourceId": "ittefaq",
+      "sourceName": "ইত্তেফাক",
+      "title": "নভেম্বরের ২৮ দিনেই রেমিট্যান্সে আয় ২৭০ কোটি ডলার",
+      "description": "চলতি নভেম্বর মাসের চার সপ্তাহে (২৮ দিনে) দেশে ২৬৯ কোটি (প্রায় ২.৭০ বিলিয়ন) ৯০ লাখ মার্কিন ডলারের রেমিট্যান্স পাঠিয়েছেন প্রবাসী বাংলাদেশিরা। বাংলাদেশি মুদ্রা…",
+      "url": "https://www.ittefaq.com.bd/823647/%E0%A6%A8%E0%A6%AD%E0%A7%87%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A7%A8%E0%A7%AE-%E0%A6%A6%E0%A6%BF%E0%A6%A8%E0%A7%87%E0%A6%87-%E0%A6%B0%E0%A7%87%E0%A6%AE%E0%A6%BF%E0%A6%9F%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%B8%E0%A7%87-%E0%A6%AC%E0%A7%9C-%E0%A6%85%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A7%9F",
+      "canonicalUrl": "https://ittefaq.com.bd/823647/%E0%A6%A8%E0%A6%AD%E0%A7%87%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A7%A8%E0%A7%AE-%E0%A6%A6%E0%A6%BF%E0%A6%A8%E0%A7%87%E0%A6%87-%E0%A6%B0%E0%A7%87%E0%A6%AE%E0%A6%BF%E0%A6%9F%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%B8%E0%A7%87-%E0%A6%AC%E0%A7%9C-%E0%A6%85%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A7%9F",
+      "guid": "https://www.ittefaq.com.bd/823647/%E0%A6%A8%E0%A6%AD%E0%A7%87%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A7%A8%E0%A7%AE-%E0%A6%A6%E0%A6%BF%E0%A6%A8%E0%A7%87%E0%A6%87-%E0%A6%B0%E0%A7%87%E0%A6%AE%E0%A6%BF%E0%A6%9F%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%B8%E0%A7%87-%E0%A6%AC%E0%A7%9C-%E0%A6%85%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A7%9F",
+      "publishedAt": "2026-11-29T23:24:00Z",
+      "firstSeenAt": "2026-11-29T23:45:49.225034Z",
+      "category": "economy",
+      "categoryName": "অর্থনীতি",
+      "isBreaking": false,
+      "contentHash": "188612e4feec10a3f64d3426df756e3833fa5b1cbd04789b8a0d7e81bb7939fd"
+    },
+    {
+      "id": "51bb7958ef812dd98346101b",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Has Scotland got another three-team title race on its hands?",
+      "description": "Heart of Midlothian's 3-1 win over reigning champions Celtic leaves Rangers top of the Scottish Premiership, so do we have a three-team title race for a second…",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/football/articles/c6y490y2j0vjo?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo#8",
+      "publishedAt": "2026-11-29T23:16:23Z",
+      "firstSeenAt": "2026-11-29T23:45:49.225034Z",
+      "category": "sports",
+      "categoryName": "খেলা",
+      "isBreaking": false,
+      "contentHash": "0dd2a1583a586edd721b1c39219373ec7083b7bb2c209a80f9a1cf8fb390d2fb"
+    },
+    {
+      "id": "58e22f4d812d8e114573e474",
+      "sourceId": "banglatribune",
+      "sourceName": "বাংলা ট্রিবিউন",
+      "title": "‘যেসব সাংবাদিক-বুদ্ধিজীবী আ.লীগের পক্ষ নেবে তাদের দেশ থেকে উচ্ছেদ করা হবে’",
+      "description": "কয়েকটি গণমাধ্যম অবৈধ অস্ত্র রামদা ও চায়নিজ কুড়ালকে ‘লগি-বৈঠা’ হিসেবে উপস্থাপন করে আওয়ামী লীগকে আবারও প্রাসঙ্গিক করার চেষ্টা করছে বলে অভিযোগ করেছেন জাতীয় ন…",
+      "url": "https://www.banglatribune.com/country/rajshahi/984150/%E2%80%98%E0%A6%AF%E0%A7%87%E0%A6%B8%E0%A6%AC-%E0%A6%B8%E0%A6%BE%E0%A6%82%E0%A6%AC%E0%A6%BE%E0%A6%A6%E0%A6%BF%E0%A6%95-%E0%A6%AC%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A7%80-%E0%A6%86.%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7-%E0%A6%A8%E0%A7%87%E0%A6%AC%E0%A7%87-%E0%A6%A4%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0",
+      "canonicalUrl": "https://banglatribune.com/country/rajshahi/984150/%E2%80%98%E0%A6%AF%E0%A7%87%E0%A6%B8%E0%A6%AC-%E0%A6%B8%E0%A6%BE%E0%A6%82%E0%A6%AC%E0%A6%BE%E0%A6%A6%E0%A6%BF%E0%A6%95-%E0%A6%AC%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A7%80-%E0%A6%86.%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7-%E0%A6%A8%E0%A7%87%E0%A6%AC%E0%A7%87-%E0%A6%A4%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0",
+      "guid": "https://www.banglatribune.com/country/rajshahi/984150/%E2%80%98%E0%A6%AF%E0%A7%87%E0%A6%B8%E0%A6%AC-%E0%A6%B8%E0%A6%BE%E0%A6%82%E0%A6%AC%E0%A6%BE%E0%A6%A6%E0%A6%BF%E0%A6%95-%E0%A6%AC%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A7%80-%E0%A6%86.%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7-%E0%A6%A8%E0%A7%87%E0%A6%AC%E0%A7%87-%E0%A6%A4%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0",
+      "publishedAt": "2026-11-29T23:09:51Z",
+      "firstSeenAt": "2026-11-29T23:45:49.225034Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "6ae39a391ce2cd854147d22410f63e87719255b7696406f5edef0580124fe01f"
+    },
     {
       "id": "3b58863ed834e9ad2e79badd",
       "sourceId": "ittefaq",
@@ -33,6 +161,22 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "221ad69ae7fb5908053d135b88b915f77b46a0285db4d318ceb3e7191287f98f"
+    },
+    {
+      "id": "74177b06dd27965ae0fd151f",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "New deadlines for landlords on serious social housing risks",
+      "description": "Awaab's Law came into effect in England on 27 October 2025, following the toddler's death in 2020.",
+      "url": "https://www.bbc.co.uk/news/articles/cw33gr3ln1r1o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cw33gr3ln1r1o?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/news/articles/cw33gr3ln1r1o#1",
+      "publishedAt": "2026-11-29T22:31:48Z",
+      "firstSeenAt": "2026-11-29T23:45:49.225034Z",
+      "category": "international",
+      "categoryName": "আন্তর্জাতিক",
+      "isBreaking": false,
+      "contentHash": "48f21ec32bbc7d5bdb84613e2504475d19ff9dda6a33c0efe07cfc700c28017d"
     },
     {
       "id": "6b1ca9ff2b8b9ce5c8a39464",
@@ -3943,7 +4087,7 @@
       "sourceId": "jagonews",
       "sourceName": "জাগো নিউজ ২৪",
       "title": "ঢাকা কলেজে নিষিদ্ধ ছাত্রলীগের কর্মীকে ছাত্রদলের গণপিটুনি",
-      "description": "ঢাকা কলেজে নিষিদ্ধ ছাত্রলীগের এক কর্মীকে আটকের পর গণপিটুনি দিয়েছেন ছাত্রদলের নেতাকর্মীরা...",
+      "description": "ঢাকা কলেজে নিষিদ্ধ ছাত্রলীগের কর্মীকে ছাত্রদলের গণপিটুনি",
       "url": "https://www.jagonews24.com/education/news/1185158",
       "canonicalUrl": "https://jagonews24.com/education/news/1185158",
       "guid": "https://www.jagonews24.com/education/news/1185158",
@@ -3952,7 +4096,7 @@
       "category": "education",
       "categoryName": "শিক্ষা",
       "isBreaking": false,
-      "contentHash": "6540e0e5345d0717e0bd688a85652b544e3356fd77704877aa756089bf6e1d30"
+      "contentHash": "85ab523ed5b8ff5b9c3d5ecf82426c8c23f6170b411ee9b9529709f392f37edc"
     },
     {
       "id": "4020ab2798461c760cd809e9",
@@ -6538,7 +6682,7 @@
       "description": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
       "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
       "canonicalUrl": "https://bbc.co.uk/news/articles/c862pnqlx73wo?at_campaign=rss&at_medium=RSS",
-      "guid": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo#1",
+      "guid": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo#4",
       "publishedAt": "2026-11-29T14:47:03Z",
       "firstSeenAt": "2026-11-29T09:25:44.842492Z",
       "category": "international",
@@ -47857,150 +48001,6 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "274dc1ba15abd959ec3618a84ed95d957419c40d35f668e7c1661c769b7c205f"
-    },
-    {
-      "id": "3e6c698e242675f2eeedab80",
-      "sourceId": "prothomalo",
-      "sourceName": "প্রথম আলো",
-      "title": "ঋণ করে কিনেছিলেন ক্যামেরা, এবার জিতলেন অর্থমূল্যে বিশ্বের সবচেয়ে দামি আলোকচিত্র পুরস্কার",
-      "description": "প্রথম আলো কার্যালয়ে পিনু রহমানকড়াইল বস্তিতে আগুনে পুড়ে যাওয়া একটা ঘরের মেঝেতে একসঙ্গে ঘুমিয়ে আছেন একই পরিবারের পাঁচ সদস্য। নিরাশ্রয়, নিঃসম্পদ; তারপরও একস…",
-      "url": "https://www.prothomalo.com/lifestyle/ltsfy90443",
-      "canonicalUrl": "https://prothomalo.com/lifestyle/ltsfy90443",
-      "guid": "724fdba5-cff7-4b4e-a8e9-cb15b899b2c0",
-      "publishedAt": "2026-11-28T06:12:19Z",
-      "firstSeenAt": "2026-11-28T06:30:23.142608Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "f0674f5789c93d6a6e17f5b6811482a180576b6ec07243b0763a5e8ff7012f83"
-    },
-    {
-      "id": "9ffbe2070540dc4f2cf1a349",
-      "sourceId": "ajkerpatrika",
-      "sourceName": "আজকের পত্রিকা",
-      "title": "সাভার-আশুলিয়ায় এক রাতে তিন বাসে আগুন",
-      "description": "ঢাকার সাভার ও আশুলিয়ায় এক রাতেই তিনটি বাসে অগ্নিকাণ্ডের ঘটনা ঘটেছে। শুক্রবার দিবাগত রাত থেকে শনিবার ভোর পর্যন্ত পৃথক তিনটি স্থানে এসব ঘটনা ঘটে। এতে তিনটি বাস…",
-      "url": "https://www.ajkerpatrika.com/bangladesh/dhaka/ajpc6wozw2whf",
-      "canonicalUrl": "https://ajkerpatrika.com/bangladesh/dhaka/ajpc6wozw2whf",
-      "guid": "https://www.ajkerpatrika.com/bangladesh/dhaka/ajpc6wozw2whf",
-      "publishedAt": "2026-11-28T06:11:43Z",
-      "firstSeenAt": "2026-11-28T06:30:23.142608Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "e8781c39c1b2fd8b64d739d14c5f438bec25c63b2cd00b0587f0e2d65caf5912"
-    },
-    {
-      "id": "f539c78203a55a126c1e2beb",
-      "sourceId": "ajkerpatrika",
-      "sourceName": "আজকের পত্রিকা",
-      "title": "খুলনা বিভাগ: জলাবদ্ধতা দূর করে খাদ্য উৎপাদন বৃদ্ধিতে প্রকল্প",
-      "description": "যশোরসহ খুলনা বিভাগের চার জেলার জলাবদ্ধতা নিরসন, কৃষিজমির সর্বোত্তম ব্যবহার এবং সেচ সুবিধা সম্প্রসারণে প্রায় ৩০০ কোটি টাকা ব্যয়ে একটি প্রকল্প নেওয়া হচ্ছে। ৫…",
-      "url": "https://www.ajkerpatrika.com/bangladesh/jashore/ajp3vdys2l307",
-      "canonicalUrl": "https://ajkerpatrika.com/bangladesh/jashore/ajp3vdys2l307",
-      "guid": "https://www.ajkerpatrika.com/bangladesh/jashore/ajp3vdys2l307",
-      "publishedAt": "2026-11-28T06:10:55Z",
-      "firstSeenAt": "2026-11-28T06:30:23.142608Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "35fb7b23fe6d13e7bda439b233aed8cc873aed62f8720a241064fcef308e008d"
-    },
-    {
-      "id": "4a11846ce6e61a21d81d98ce",
-      "sourceId": "jagonews",
-      "sourceName": "জাগো নিউজ ২৪",
-      "title": "‘একটা মারলে দুইটারে মারব’ জামায়াত ছাড়ার হুঁশিয়ারি এমপি আমির হামজার",
-      "description": "‘একটা মারলে দুইটারে মারব’ জামায়াত ছাড়ার হুঁশিয়ারি এমপি আমির হামজার",
-      "url": "https://www.jagonews24.com/country/news/1184529",
-      "canonicalUrl": "https://jagonews24.com/country/news/1184529",
-      "guid": "https://www.jagonews24.com/country/news/1184529",
-      "publishedAt": "2026-11-28T06:10:18Z",
-      "firstSeenAt": "2026-11-28T06:30:23.142608Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "3f64fd1cc92a9a9a0305236cce0dd484122cd2d5bd846b56fc5009a411cb8061"
-    },
-    {
-      "id": "c24e1baf6470b590aab54e3b",
-      "sourceId": "jagonews",
-      "sourceName": "জাগো নিউজ ২৪",
-      "title": "গ্রেফতার আওয়ামী লীগ নেতার বাড়িতে দুর্বৃত্তের আগুন",
-      "description": "গ্রেফতার আওয়ামী লীগ নেতার বাড়িতে দুর্বৃত্তের আগুন",
-      "url": "https://www.jagonews24.com/country/news/1184528",
-      "canonicalUrl": "https://jagonews24.com/country/news/1184528",
-      "guid": "https://www.jagonews24.com/country/news/1184528",
-      "publishedAt": "2026-11-28T06:09:25Z",
-      "firstSeenAt": "2026-11-28T06:30:23.142608Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "29ca9851092b3e48a43c66564a92d5d152bc7930010ceb2582195e7d1bb1fa23"
-    },
-    {
-      "id": "fed10903215327703d232047",
-      "sourceId": "deshrupantor",
-      "sourceName": "দেশ রূপান্তর",
-      "title": "ডিস লাইন মেরামতকালে প্রাণ হারালেন গৃহবধূ",
-      "description": "কুমিল্লার মুরাদনগরে ডিস লাইনের ছেঁড়া তার মেরামত করতে গিয়ে বিদ্যুৎস্পৃষ্ট হয়ে খুকি আক্তার নামে এক গৃহবধূর মৃত্যু হয়েছে বলে খবর পাওয়া গেছে। এ ঘটনায় রাশেদ ন…",
-      "url": "https://www.deshrupantor.com/738481/%E0%A6%A1%E0%A6%BF%E0%A6%B8-%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8-%E0%A6%AE%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A6%A4%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3-%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%97%E0%A7%83%E0%A6%B9%E0%A6%AC%E0%A6%A7%E0%A7%82%E0%A6%B0",
-      "canonicalUrl": "https://deshrupantor.com/738481/%E0%A6%A1%E0%A6%BF%E0%A6%B8-%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8-%E0%A6%AE%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A6%A4%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3-%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%97%E0%A7%83%E0%A6%B9%E0%A6%AC%E0%A6%A7%E0%A7%82%E0%A6%B0",
-      "guid": "https://www.deshrupantor.com/738481/%E0%A6%A1%E0%A6%BF%E0%A6%B8-%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8-%E0%A6%AE%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A6%A4%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3-%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%97%E0%A7%83%E0%A6%B9%E0%A6%AC%E0%A6%A7%E0%A7%82%E0%A6%B0",
-      "publishedAt": "2026-11-28T06:08:34Z",
-      "firstSeenAt": "2026-11-28T04:34:42.219568Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "6d494bc25fb5ccc34504d851c11e99406405e7be76f50ef196c2145d6056c7bc"
-    },
-    {
-      "id": "500d200ab83c8000721eaa8b",
-      "sourceId": "jagonews",
-      "sourceName": "জাগো নিউজ ২৪",
-      "title": "লন্ডনে ডিপ্লোম্যাটিক এক্সিলেন্স অ্যাওয়ার্ড পেলেন বাংলাদেশের হাইকমিশনার",
-      "description": "লন্ডনে ডিপ্লোম্যাটিক এক্সিলেন্স অ্যাওয়ার্ড পেলেন বাংলাদেশের হাইকমিশনার",
-      "url": "https://www.jagonews24.com/probash/news/1184527",
-      "canonicalUrl": "https://jagonews24.com/probash/news/1184527",
-      "guid": "https://www.jagonews24.com/probash/news/1184527",
-      "publishedAt": "2026-11-28T06:07:13Z",
-      "firstSeenAt": "2026-11-28T06:30:23.142608Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "d7273340d545f6f822366ec5299c56f2b6c5bac01c613ee0967732907518745d"
-    },
-    {
-      "id": "bc16c5f6b05c38cdfa74a886",
-      "sourceId": "ajkerpatrika",
-      "sourceName": "আজকের পত্রিকা",
-      "title": "দৈনন্দিন আমলের জন্য বিশেষ ফজিলতপূর্ণ কিছু সুরা",
-      "description": "পবিত্র কোরআনুল কারিম হলো মুমিনের আত্মিক প্রশান্তি, হিদায়াত ও পরকালীন মুক্তির অবলম্বন। প্রতিদিন জীবনের নানা ব্যস্ততা, মানসিক চাপ, দুশ্চিন্তা ও পরীক্ষার মাঝে এক…",
-      "url": "https://www.ajkerpatrika.com/islam/ajp8dsg591k8y",
-      "canonicalUrl": "https://ajkerpatrika.com/islam/ajp8dsg591k8y",
-      "guid": "https://www.ajkerpatrika.com/islam/ajp8dsg591k8y",
-      "publishedAt": "2026-11-28T06:07:00Z",
-      "firstSeenAt": "2026-11-28T06:30:23.142608Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "e481c345324655a791104e4e5e0e867d4d66b8cd7bf346a9c99a6dca8d344a35"
-    },
-    {
-      "id": "550fa389c0cb52d15a166fcf",
-      "sourceId": "jagonews",
-      "sourceName": "জাগো নিউজ ২৪",
-      "title": "ধসে পড়ছে শত কোটি টাকার বাঁধ, ঝুঁকিতে জনপদ",
-      "description": "ধসে পড়ছে শত কোটি টাকার বাঁধ, ঝুঁকিতে জনপদ",
-      "url": "https://www.jagonews24.com/country/news/1184526",
-      "canonicalUrl": "https://jagonews24.com/country/news/1184526",
-      "guid": "https://www.jagonews24.com/country/news/1184526",
-      "publishedAt": "2026-11-28T06:06:15Z",
-      "firstSeenAt": "2026-11-28T06:30:23.142608Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "fe2a4d1566bc22dd2588d73c0dc055abcd142e32e7289bf8e90e4bcc80d6fe08"
     }
   ],
   "sources": [
@@ -48010,7 +48010,7 @@
       "url": "https://www.prothomalo.com",
       "status": "ok",
       "reason": "",
-      "count": 437
+      "count": 436
     },
     {
       "id": "dailystar",
@@ -48026,7 +48026,7 @@
       "url": "https://www.ittefaq.com.bd",
       "status": "ok",
       "reason": "",
-      "count": 259
+      "count": 260
     },
     {
       "id": "jugantor",
@@ -48074,7 +48074,7 @@
       "url": "https://www.banglatribune.com",
       "status": "ok",
       "reason": "",
-      "count": 380
+      "count": 382
     },
     {
       "id": "tbs",
@@ -48098,7 +48098,7 @@
       "url": "https://www.jagonews24.com",
       "status": "ok",
       "reason": "",
-      "count": 580
+      "count": 577
     },
     {
       "id": "banglanews24",
@@ -48146,7 +48146,7 @@
       "url": "https://www.deshrupantor.com",
       "status": "ok",
       "reason": "",
-      "count": 403
+      "count": 402
     },
     {
       "id": "ajkerpatrika",
@@ -48154,7 +48154,7 @@
       "url": "https://www.ajkerpatrika.com",
       "status": "ok",
       "reason": "",
-      "count": 414
+      "count": 411
     },
     {
       "id": "kalbela",
@@ -48226,7 +48226,7 @@
       "url": "https://dainikazadi.net",
       "status": "ok",
       "reason": "",
-      "count": 46
+      "count": 49
     },
     {
       "id": "sylheterdak",
@@ -48250,7 +48250,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 97
+      "count": 99
     },
     {
       "id": "bbcbangla",
