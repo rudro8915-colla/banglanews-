@@ -2,8 +2,13 @@
   "schemaVersion": 1,
   "category": "entertainment",
   "label": "বিনোদন",
-  "generatedAt": "2026-12-01T05:02:30.958391Z",
+  "generatedAt": "2026-12-01T07:17:27.150475Z",
   "articleIds": [
+    "4ea2165abb6ef2356bbc6074",
+    "64f6756aa5a54cec8d3266d8",
+    "60b7c0f6b5465e18e4b33066",
+    "96f8d3bcf2829048811e3397",
+    "a2de48d67382c1d00f0ecb27",
     "6e759a641c3670b9d4f11bfe",
     "c65a2f323a9496e46f506141",
     "6f4ad367b95d446ea2d47a35",
@@ -90,12 +95,6 @@
     "34461d04136f2fb91ee45b25",
     "4fab3d99a8a3903ca429e13e",
     "e1c906f3e93d6791ced2919d",
-    "58091da326747e9fdb637080",
-    "63015c3baea7381136cf2845",
-    "af3566c740d5f64e1f8d7f2f",
-    "b4fb1bdb225f17a4bb0d7020",
-    "2ae717ed350ef1706d9f0f22",
-    "b1b17814f3ca14828d416613",
-    "5429edf352acaa5353a80242"
+    "58091da326747e9fdb637080"
   ]
 }
