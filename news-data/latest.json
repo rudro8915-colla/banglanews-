@@ -1,7 +1,87 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T22:45:17.250381Z",
+  "generatedAt": "2026-12-05T23:44:05.173271Z",
   "articles": [
+    {
+      "id": "7f02532daad7886e2395ab11",
+      "sourceId": "jagonews",
+      "sourceName": "জাগো নিউজ ২৪",
+      "title": "বাস থামিয়ে যাত্রীদের হয়রানির অভিযোগ, গোপালগঞ্জ রুট বয়কটের আহ্বান",
+      "description": "যাত্রীদের হয়রানি ও নির্যাতনের অভিযোগ তুলে গোপালগঞ্জ রুটের বাস বয়কটের আহ্বান জানিয়েছে পিরোজপুর জেলা ছাত্রদল। এ বিষয়ে জেলা প্রশাসক (ডিসি) ও বাস মালিক সমিতিকে…",
+      "url": "https://www.jagonews24.com/country/news/1187248",
+      "canonicalUrl": "https://jagonews24.com/country/news/1187248",
+      "guid": "https://www.jagonews24.com/country/news/1187248",
+      "publishedAt": "2026-12-05T23:25:26Z",
+      "firstSeenAt": "2026-12-05T23:44:05.173271Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "4a736e898fc16bb21af63c0f38052946c16913807af6c377d340abf8783b2851"
+    },
+    {
+      "id": "b1daa363fddee1a37c519b71",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cm782xw1dw56o?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o#4",
+      "publishedAt": "2026-12-05T23:09:51Z",
+      "firstSeenAt": "2026-12-05T08:32:02.458008Z",
+      "category": "international",
+      "categoryName": "আন্তর্জাতিক",
+      "isBreaking": false,
+      "contentHash": "4e8993a992f177b4be0cd0a424b124299cd5d768689de448a812d0af36e7461b"
+    },
+    {
+      "id": "0c2649330eae0eca4211b7b3",
+      "sourceId": "ittefaq",
+      "sourceName": "ইত্তেফাক",
+      "title": "দেশে ইন্টারনাল মেডিসিন ইনস্টিটিউট প্রতিষ্ঠা করা হবে: স্বাস্থ্যমন্ত্রী",
+      "description": "দেশে একটি ইন্টারনাল মেডিসিন ইনস্টিটিউট প্রতিষ্ঠার ঘোষণা দিয়েছেন স্বাস্থ্য ও পরিবারকল্যাণমন্ত্রী সরদার মো. সাখাওয়াত হোসেন। তিনি জানান, চলতি সপ্তাহে সংশ্লিষ্ট…",
+      "url": "https://www.ittefaq.com.bd/824763/%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A6%A8%E0%A6%BE%E0%A6%B2-%E0%A6%AE%E0%A7%87%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A6%BF%E0%A6%A8-%E0%A6%87%E0%A6%A8%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%9F%E0%A6%BF%E0%A6%89%E0%A6%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%BE",
+      "canonicalUrl": "https://ittefaq.com.bd/824763/%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A6%A8%E0%A6%BE%E0%A6%B2-%E0%A6%AE%E0%A7%87%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A6%BF%E0%A6%A8-%E0%A6%87%E0%A6%A8%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%9F%E0%A6%BF%E0%A6%89%E0%A6%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%BE",
+      "guid": "https://www.ittefaq.com.bd/824763/%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A6%A8%E0%A6%BE%E0%A6%B2-%E0%A6%AE%E0%A7%87%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A6%BF%E0%A6%A8-%E0%A6%87%E0%A6%A8%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%9F%E0%A6%BF%E0%A6%89%E0%A6%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%BE",
+      "publishedAt": "2026-12-05T23:09:00Z",
+      "firstSeenAt": "2026-12-05T23:44:05.173271Z",
+      "category": "health",
+      "categoryName": "স্বাস্থ্য",
+      "isBreaking": false,
+      "contentHash": "cc1f77fc86064d500870d24527ea22ffcc91205244be891f37b1f2b3024e54c1"
+    },
+    {
+      "id": "97a6f923b0f9d9c75ee74d04",
+      "sourceId": "jagonews",
+      "sourceName": "জাগো নিউজ ২৪",
+      "title": "মিরসরাইয়ে ফ্যামিলি কার্ড বিতরণ কর্মসূচির উদ্বোধন",
+      "description": "সারা দেশের মতো চট্টগ্রামের মিরসরাইয়ে আনুষ্ঠানিক উদ্বোধন করা হয়েছে ফ্যামিলি কার্ড, কৃষক কার্ড ও ইমাম-মুয়াজ্জিনদের ভাতা কার্যক্রম...",
+      "url": "https://www.jagonews24.com/country/news/1187247",
+      "canonicalUrl": "https://jagonews24.com/country/news/1187247",
+      "guid": "https://www.jagonews24.com/country/news/1187247",
+      "publishedAt": "2026-12-05T23:00:30Z",
+      "firstSeenAt": "2026-12-05T23:44:05.173271Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "ff259e8de91dec74265e6bb2182d4f77403f684ea7e5adbdf696c14a92e689e3"
+    },
+    {
+      "id": "8e73991e0ba07bbcf1f41a60",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Chaos, confusion and a game that nearly didn't happen",
+      "description": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry…",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo#9",
+      "publishedAt": "2026-12-05T22:58:35Z",
+      "firstSeenAt": "2026-12-05T23:44:05.173271Z",
+      "category": "sports",
+      "categoryName": "খেলা",
+      "isBreaking": false,
+      "contentHash": "edb1eacd0ba93a21a85b1f88ebdb1f46539328b246a0e978ea36d69883949c34"
+    },
     {
       "id": "6f93bf9ce269cf9d357e3b54",
       "sourceId": "banglatribune",
@@ -33,6 +113,22 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "14124f3d9c0ab1edd5c063f43a4ca8ed4218866c287c0a2af725ab602cebbc1f"
+    },
+    {
+      "id": "afd22e632eab3d0789fde219",
+      "sourceId": "prothomalo",
+      "sourceName": "প্রথম আলো",
+      "title": "বার্সার বড় জয়ে রাফিনিয়ার ১০০তম গোল",
+      "description": "স্প্যানিশ লা লিগায় সেল্তা ভিগোর বিপক্ষে বড় জয় পেয়েছে বার্সেলোনা। জোড়া গোল করেন বার্সার ব্রাজিলিয়ান তারকা রাফিনিয়া।",
+      "url": "https://www.prothomalo.com/sports/football/x4xx2gpl55",
+      "canonicalUrl": "https://prothomalo.com/sports/football/x4xx2gpl55",
+      "guid": "c37232fc-6815-4ca2-86b7-263409cbf0b4",
+      "publishedAt": "2026-12-05T22:32:05Z",
+      "firstSeenAt": "2026-12-05T23:44:05.173271Z",
+      "category": "sports",
+      "categoryName": "খেলা",
+      "isBreaking": false,
+      "contentHash": "cb21c7bddc360b86dadcecce1e38d02552db25f002b72202f542f40e535a3d85"
     },
     {
       "id": "ed89050a2e8463e5d98c87f0",
@@ -113,22 +209,6 @@
       "categoryName": "আন্তর্জাতিক",
       "isBreaking": false,
       "contentHash": "31f965153f98440b226af4254b0161e2c6365b0f9222ea45cbd124b4f95bba4a"
-    },
-    {
-      "id": "b1daa363fddee1a37c519b71",
-      "sourceId": "bbcnews",
-      "sourceName": "BBC News",
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/cm782xw1dw56o?at_campaign=rss&at_medium=RSS",
-      "guid": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o#4",
-      "publishedAt": "2026-12-05T22:02:07Z",
-      "firstSeenAt": "2026-12-05T08:32:02.458008Z",
-      "category": "international",
-      "categoryName": "আন্তর্জাতিক",
-      "isBreaking": false,
-      "contentHash": "4e8993a992f177b4be0cd0a424b124299cd5d768689de448a812d0af36e7461b"
     },
     {
       "id": "0e394487677b45e041a04444",
@@ -2087,7 +2167,7 @@
       "sourceId": "jagonews",
       "sourceName": "জাগো নিউজ ২৪",
       "title": "কুড়িগ্রামের দুই উপজেলায় ফ্যামিলি ও কৃষক কার্ড বিতরণ",
-      "description": "কৃষকদের আর্থিক ও সামাজিক সুরক্ষা নিশ্চিত করা এবং ভূমিহীন, প্রান্তিক ও ক্ষুদ্র কৃষকদের সরকারি সহায়তার আওতায় আনতে দেশব্যাপী শুরু হয়েছে কৃষক ও ফ্যামিলি কার্ড ব…",
+      "description": "কুড়িগ্রামের দুই উপজেলায় ফ্যামিলি ও কৃষক কার্ড বিতরণ",
       "url": "https://www.jagonews24.com/country/news/1187233",
       "canonicalUrl": "https://jagonews24.com/country/news/1187233",
       "guid": "https://www.jagonews24.com/country/news/1187233",
@@ -2096,7 +2176,7 @@
       "category": "national",
       "categoryName": "জাতীয়",
       "isBreaking": false,
-      "contentHash": "d8d953f1748dbab8c5b19d27f89c9086d9612559a9592e4063f0a8e4a295d022"
+      "contentHash": "81056e2e78b6a927f6e01e5ed68095bd80f73d501cc0a5d4ae5577228b128806"
     },
     {
       "id": "8e0180132740907ddebeef76",
@@ -2519,7 +2599,7 @@
       "sourceId": "jagonews",
       "sourceName": "জাগো নিউজ ২৪",
       "title": "ঠাকুরদার মৃত্যুবার্ষিকীর ফুল কিনতে যাওয়ার পথে প্রাণ গেল দুই ভাইয়ের",
-      "description": "যশোরের কেশবপুরে ঠাকুরদার মৃত্যুবার্ষিকী উপলক্ষে ফুল কিনতে যাওয়ার পথে ট্রাকের সঙ্গে মোটরসাইকেলের সংঘর্ষে মোটরসাইকেল আরোহী দুই তরুণ নিহত হয়েছেন...",
+      "description": "ঠাকুরদার মৃত্যুবার্ষিকীর ফুল কিনতে যাওয়ার পথে প্রাণ গেল দুই ভাইয়ের",
       "url": "https://www.jagonews24.com/country/news/1187232",
       "canonicalUrl": "https://jagonews24.com/country/news/1187232",
       "guid": "https://www.jagonews24.com/country/news/1187232",
@@ -2528,7 +2608,7 @@
       "category": "national",
       "categoryName": "জাতীয়",
       "isBreaking": false,
-      "contentHash": "890e61feb72f2a04fe2d55045f88a99b36fb85260cea4efc9a55ae34cc40b592"
+      "contentHash": "191ce3a7109250375b3f68a694258f3297c09b24307d59eca2c32275a77544d0"
     },
     {
       "id": "1538ee31eb5c03b4657e343e",
@@ -47921,86 +48001,6 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "994f57b54140579fb555df546071db6c7a97dbe1a53e3e76a879cc333bd8cbca"
-    },
-    {
-      "id": "7999a2f1459703bc59022f36",
-      "sourceId": "ajkerpatrika",
-      "sourceName": "আজকের পত্রিকা",
-      "title": "ডিসেম্বর মাস ও আমরা",
-      "description": "ডিসেম্বর মাস এলেই ১৯৭১ সালের ৬ ডিসেম্বর সামনে এসে দাঁড়ায়। এক ভয়ংকর স্মৃতি জড়িয়ে আছে দিনটিতে। পাকিস্তানি রাজাকার-আলবদররা আক্রমণ চালিয়েছিল আমাদের বাসায়। উ…",
-      "url": "https://www.ajkerpatrika.com/op-ed/column/ajpahs1q77px6",
-      "canonicalUrl": "https://ajkerpatrika.com/op-ed/column/ajpahs1q77px6",
-      "guid": "https://www.ajkerpatrika.com/op-ed/column/ajpahs1q77px6",
-      "publishedAt": "2026-12-04T02:40:29Z",
-      "firstSeenAt": "2026-12-04T03:19:46.176500Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "db947af70a6a7d1bb32f3cada87268f624c04a6cf821620ea233aa5dc438794f"
-    },
-    {
-      "id": "28d60e8a4574b03e047afc63",
-      "sourceId": "ittefaq",
-      "sourceName": "ইত্তেফাক",
-      "title": "আজ ঢাকার বাতাস ‘খুবই অস্বাস্থ্যকর’, বিশ্বে দূষিত শহরের তালিকায় তৃতীয়",
-      "description": "বাতাসের মানের অবনতি ঘটেছে রাজধানী ঢাকায়। বিশ্বের দূষিত বায়ুর শহরের তালিকায় তৃতীয় অবস্থানে রয়েছে ঢাকা। শুক্রবার (৪ ডিসেম্বর) সকাল ৮টায় আন্তর্জাতিক বায়ুমা…",
-      "url": "https://www.ittefaq.com.bd/824406/%E0%A6%86%E0%A6%9C-%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B8-%E2%80%98%E0%A6%96%E0%A7%81%E0%A6%AC%E0%A6%87-%E0%A6%85%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A6%B0%E2%80%99-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A7%87-%E0%A6%A6%E0%A7%82%E0%A6%B7%E0%A6%BF%E0%A6%A4",
-      "canonicalUrl": "https://ittefaq.com.bd/824406/%E0%A6%86%E0%A6%9C-%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B8-%E2%80%98%E0%A6%96%E0%A7%81%E0%A6%AC%E0%A6%87-%E0%A6%85%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A6%B0%E2%80%99-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A7%87-%E0%A6%A6%E0%A7%82%E0%A6%B7%E0%A6%BF%E0%A6%A4",
-      "guid": "https://www.ittefaq.com.bd/824406/%E0%A6%86%E0%A6%9C-%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B8-%E2%80%98%E0%A6%96%E0%A7%81%E0%A6%AC%E0%A6%87-%E0%A6%85%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A6%B0%E2%80%99-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A7%87-%E0%A6%A6%E0%A7%82%E0%A6%B7%E0%A6%BF%E0%A6%A4",
-      "publishedAt": "2026-12-04T02:38:26Z",
-      "firstSeenAt": "2026-12-04T03:19:46.176500Z",
-      "category": "health",
-      "categoryName": "স্বাস্থ্য",
-      "isBreaking": false,
-      "contentHash": "bd90f03cdb156c8420e4f5d30281f787e963f816c91afbcd9f9732beca2e4509"
-    },
-    {
-      "id": "d87fc4febfe92bb4a7821050",
-      "sourceId": "ittefaq",
-      "sourceName": "ইত্তেফাক",
-      "title": "ওয়াজ মাহফিলে কথা-কাটাকাটি, ছুরিকাঘাতে যুবকের ‘মৃত্যু’",
-      "description": "নেত্রকোনার বারহাট্টায় ওয়াজ মাহফিলে কথা-কাটাকাটির জেরে ছুরিকাঘাতে সাকিব মিয়া (২৫) নামের এক যুবক নিহত হয়েছেন। বুধবার (২ ডিসেম্বর) দিবাগত রাত ১১টার দিকে উপজেল…",
-      "url": "https://www.ittefaq.com.bd/824405/%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%9C-%E0%A6%AE%E0%A6%BE%E0%A6%B9%E0%A6%AB%E0%A6%BF%E0%A6%B2%E0%A7%87-%E0%A6%95%E0%A6%A5%E0%A6%BE-%E0%A6%95%E0%A6%BE%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%9F%E0%A6%BF-%E0%A6%9B%E0%A7%81%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95%E0%A7%87%E0%A6%B0",
-      "canonicalUrl": "https://ittefaq.com.bd/824405/%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%9C-%E0%A6%AE%E0%A6%BE%E0%A6%B9%E0%A6%AB%E0%A6%BF%E0%A6%B2%E0%A7%87-%E0%A6%95%E0%A6%A5%E0%A6%BE-%E0%A6%95%E0%A6%BE%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%9F%E0%A6%BF-%E0%A6%9B%E0%A7%81%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95%E0%A7%87%E0%A6%B0",
-      "guid": "https://www.ittefaq.com.bd/824405/%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%9C-%E0%A6%AE%E0%A6%BE%E0%A6%B9%E0%A6%AB%E0%A6%BF%E0%A6%B2%E0%A7%87-%E0%A6%95%E0%A6%A5%E0%A6%BE-%E0%A6%95%E0%A6%BE%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%9F%E0%A6%BF-%E0%A6%9B%E0%A7%81%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%98%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%95%E0%A7%87%E0%A6%B0",
-      "publishedAt": "2026-12-04T02:38:04Z",
-      "firstSeenAt": "2026-12-04T03:19:46.176500Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "25bd3060866cb00cec34de03e3244d6891072336a396cfff20f5ef806b6f0e7a"
-    },
-    {
-      "id": "c45692241c7bf1d7c251bc57",
-      "sourceId": "jagonews",
-      "sourceName": "জাগো নিউজ ২৪",
-      "title": "সঞ্চয়পত্রের নমিনি নিয়ে যেসব বিষয় জানা জরুরি",
-      "description": "সঞ্চয়পত্রের নমিনি নিয়ে যেসব বিষয় জানা জরুরি",
-      "url": "https://www.jagonews24.com/economy/news/1186672",
-      "canonicalUrl": "https://jagonews24.com/economy/news/1186672",
-      "guid": "https://www.jagonews24.com/economy/news/1186672",
-      "publishedAt": "2026-12-04T02:37:54Z",
-      "firstSeenAt": "2026-12-04T03:19:46.176500Z",
-      "category": "economy",
-      "categoryName": "অর্থনীতি",
-      "isBreaking": false,
-      "contentHash": "66ce943c838a45d663d2a8fd5d0a5891c4ee55e88df064d93c09bb154488d5a8"
-    },
-    {
-      "id": "eb6598451d94b97ac4837f72",
-      "sourceId": "jagonews",
-      "sourceName": "জাগো নিউজ ২৪",
-      "title": "গেবেরহায় আজ সিরিজ বাঁচানোর লড়াই বাংলাদেশের",
-      "description": "গেবেরহায় আজ সিরিজ বাঁচানোর লড়াই বাংলাদেশের",
-      "url": "https://www.jagonews24.com/sports/cricket/1186671",
-      "canonicalUrl": "https://jagonews24.com/sports/cricket/1186671",
-      "guid": "https://www.jagonews24.com/sports/cricket/1186671",
-      "publishedAt": "2026-12-04T02:37:46Z",
-      "firstSeenAt": "2026-12-04T03:19:46.176500Z",
-      "category": "sports",
-      "categoryName": "খেলা",
-      "isBreaking": false,
-      "contentHash": "09aaf5050cd30a45123947e42eefa4cc1b9c821dbfb9ca1f1612c5bb9f6252bb"
     }
   ],
   "sources": [
@@ -48010,7 +48010,7 @@
       "url": "https://www.prothomalo.com",
       "status": "ok",
       "reason": "",
-      "count": 434
+      "count": 435
     },
     {
       "id": "dailystar",
@@ -48026,7 +48026,7 @@
       "url": "https://www.ittefaq.com.bd",
       "status": "ok",
       "reason": "",
-      "count": 357
+      "count": 356
     },
     {
       "id": "jugantor",
@@ -48154,7 +48154,7 @@
       "url": "https://www.ajkerpatrika.com",
       "status": "ok",
       "reason": "",
-      "count": 369
+      "count": 368
     },
     {
       "id": "kalbela",
@@ -48250,7 +48250,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 106
+      "count": 107
     },
     {
       "id": "bbcbangla",
