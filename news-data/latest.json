@@ -1,7 +1,135 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T22:46:34.264613Z",
+  "generatedAt": "2026-12-06T23:44:17.504857Z",
   "articles": [
+    {
+      "id": "0eed4d2ffaba7f69d03c5f1f",
+      "sourceId": "deshrupantor",
+      "sourceName": "দেশ রূপান্তর",
+      "title": "খুলনায় যুবদলের নেতা তুহিনকে গুলিতে হত্যা করল কারা?",
+      "description": "প্রায় ২০ গজ দূর থেকে ট্রলার লক্ষ্য করে এলোপাতাড়ি গুলি চালায় হামলাকারীরা। বিস্তারিত",
+      "url": "https://www.deshrupantor.com/740625/%E0%A6%96%E0%A7%81%E0%A6%B2%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%A6%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE-%E0%A6%A4%E0%A7%81%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A6%95%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%B2-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BE",
+      "canonicalUrl": "https://deshrupantor.com/740625/%E0%A6%96%E0%A7%81%E0%A6%B2%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%A6%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE-%E0%A6%A4%E0%A7%81%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A6%95%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%B2-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BE",
+      "guid": "https://www.deshrupantor.com/740625/%E0%A6%96%E0%A7%81%E0%A6%B2%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%A6%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE-%E0%A6%A4%E0%A7%81%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A6%95%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%B2-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BE",
+      "publishedAt": "2026-12-06T23:32:31Z",
+      "firstSeenAt": "2026-12-06T23:44:17.504857Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "ee4e0a9e6868a3c5931cd751c44f6264337e54e86417c7cce261c768fe31a5ea"
+    },
+    {
+      "id": "b016170b6c9177b8bef20e9f",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "'We know what they're capable of now' - can Spurs push for Champions League?",
+      "description": "Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/football/articles/c9n70jpnvkyvo?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo#8",
+      "publishedAt": "2026-12-06T23:27:20Z",
+      "firstSeenAt": "2026-12-06T23:44:17.504857Z",
+      "category": "sports",
+      "categoryName": "খেলা",
+      "isBreaking": false,
+      "contentHash": "3616a12f18e763ab17b638851dff8ca3d1faf75f98ba3d4bff7f731b06d81c13"
+    },
+    {
+      "id": "9194f8ebaea54d018f15bcfe",
+      "sourceId": "jagonews",
+      "sourceName": "জাগো নিউজ ২৪",
+      "title": "শেরপুর মুক্ত দিবস আজ",
+      "description": "আজ ৭ ডিসেম্বর, শেরপুর পাক হানাদার মুক্ত দিবস। ১৯৭১ সালের এই দিনে পাকিস্তানী হানাদার বাহিনীকে পরাজিত করে বাংলার সূর্যসন্তান বীর মুক্তিযোদ্ধারা শেরপুর অঞ্চলকে...",
+      "url": "https://www.jagonews24.com/national/news/1187615",
+      "canonicalUrl": "https://jagonews24.com/national/news/1187615",
+      "guid": "https://www.jagonews24.com/national/news/1187615",
+      "publishedAt": "2026-12-06T23:25:51Z",
+      "firstSeenAt": "2026-12-06T23:44:17.504857Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "58f5c663aeabbed5cd52644326df35fcf9d171513e5542db4bae9380297f69b3"
+    },
+    {
+      "id": "3865b42b0bba48c0d969aec7",
+      "sourceId": "ittefaq",
+      "sourceName": "ইত্তেফাক",
+      "title": "অস্বাস্থ্যকর পরিবেশে বেকারি পণ্য উৎপাদন, লাখ টাকা জরিমানা",
+      "description": "ময়মনসিংহ নগরীর গাঙ্গিনারপাড় এলাকায় অস্বাস্থ্যকর পরিবেশে বেকারি পণ্য উৎপাদন, নিম্নমানের কাঁচামাল ব্যবহার ও খাদ্য নিরাপত্তার বিভিন্ন নিয়ম লঙ্ঘনের দায়ে টিপটপ…",
+      "url": "https://www.ittefaq.com.bd/824954/%E0%A6%85%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A6%B0-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%AC%E0%A7%87%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BF-%E0%A6%AA%E0%A6%A3%E0%A7%8D%E0%A6%AF-%E0%A6%89%E0%A7%8E%E0%A6%AA%E0%A6%BE%E0%A6%A6%E0%A6%A8-%E0%A6%B2%E0%A6%BE%E0%A6%96-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE",
+      "canonicalUrl": "https://ittefaq.com.bd/824954/%E0%A6%85%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A6%B0-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%AC%E0%A7%87%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BF-%E0%A6%AA%E0%A6%A3%E0%A7%8D%E0%A6%AF-%E0%A6%89%E0%A7%8E%E0%A6%AA%E0%A6%BE%E0%A6%A6%E0%A6%A8-%E0%A6%B2%E0%A6%BE%E0%A6%96-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE",
+      "guid": "https://www.ittefaq.com.bd/824954/%E0%A6%85%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A6%B0-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%AC%E0%A7%87%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BF-%E0%A6%AA%E0%A6%A3%E0%A7%8D%E0%A6%AF-%E0%A6%89%E0%A7%8E%E0%A6%AA%E0%A6%BE%E0%A6%A6%E0%A6%A8-%E0%A6%B2%E0%A6%BE%E0%A6%96-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE",
+      "publishedAt": "2026-12-06T23:18:00Z",
+      "firstSeenAt": "2026-12-06T23:44:17.504857Z",
+      "category": "health",
+      "categoryName": "স্বাস্থ্য",
+      "isBreaking": false,
+      "contentHash": "5b8b7003ab627b7da1700c318c3989db0c09bcc8863f3730aa5ed4b563c011de"
+    },
+    {
+      "id": "b67cc2a930c1ef5914e8eb23",
+      "sourceId": "jagonews",
+      "sourceName": "জাগো নিউজ ২৪",
+      "title": "পাবনায় ইয়াবাসহ আটক দুই যুবককে ২০ দিনের কারাদণ্ড",
+      "description": "পাবনার চাটমোহরে মাদকবিরোধী অভিযানে ইয়াবাসহ দুই যুবককে আটক করে পুলিশ। পরে তাদের ২০ দিনের বিনাশ্রম কারাদণ্ড দেন ভ্রাম্যমাণ আদালত...",
+      "url": "https://www.jagonews24.com/country/news/1187614",
+      "canonicalUrl": "https://jagonews24.com/country/news/1187614",
+      "guid": "https://www.jagonews24.com/country/news/1187614",
+      "publishedAt": "2026-12-06T23:16:06Z",
+      "firstSeenAt": "2026-12-06T23:44:17.504857Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "c5de9edadf39c65fe967b1a1b935a49f883b400bf054e09d4974c79a557077a8"
+    },
+    {
+      "id": "ae0070aed8ddb9b5c36214a6",
+      "sourceId": "banglatribune",
+      "sourceName": "বাংলা ট্রিবিউন",
+      "title": "আজ পতেঙ্গায় রাষ্ট্রপতি কুচকাওয়াজ অনুষ্ঠানে অংশগ্রহণ করবেন প্রধানমন্ত্রী",
+      "description": "চট্টগ্রামের পতেঙ্গায় বাংলাদেশ নেভাল অ্যাকাডেমিতে রাষ্ট্রপতির কুচকাওয়াজ অনুষ্ঠানে অংশগ্রহণ করবেন প্রধানমন্ত্রী তারেক রহমান। সোমবার (৭ নভেম্বর) বাংলাদেশ নৌবাহি…",
+      "url": "https://www.banglatribune.com/national/985678/%E0%A6%86%E0%A6%9C-%E0%A6%AA%E0%A6%A4%E0%A7%87%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A7%9F-%E0%A6%B0%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%AA%E0%A6%A4%E0%A6%BF-%E0%A6%95%E0%A7%81%E0%A6%9A%E0%A6%95%E0%A6%BE%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%9C-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE%E0%A6%A8%E0%A7%87",
+      "canonicalUrl": "https://banglatribune.com/national/985678/%E0%A6%86%E0%A6%9C-%E0%A6%AA%E0%A6%A4%E0%A7%87%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A7%9F-%E0%A6%B0%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%AA%E0%A6%A4%E0%A6%BF-%E0%A6%95%E0%A7%81%E0%A6%9A%E0%A6%95%E0%A6%BE%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%9C-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE%E0%A6%A8%E0%A7%87",
+      "guid": "https://www.banglatribune.com/national/985678/%E0%A6%86%E0%A6%9C-%E0%A6%AA%E0%A6%A4%E0%A7%87%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A7%9F-%E0%A6%B0%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%AA%E0%A6%A4%E0%A6%BF-%E0%A6%95%E0%A7%81%E0%A6%9A%E0%A6%95%E0%A6%BE%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%9C-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A6%BE%E0%A6%A8%E0%A7%87",
+      "publishedAt": "2026-12-06T23:00:00Z",
+      "firstSeenAt": "2026-12-06T23:44:17.504857Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "030e775eefe59822bf274ab5a090397fb6b709661b3e9c2e75a7b11bfc9a297f"
+    },
+    {
+      "id": "c6e1bf4e9fd03f6bd0df8d16",
+      "sourceId": "jagonews",
+      "sourceName": "জাগো নিউজ ২৪",
+      "title": "‘টাকা ছাড়া মামলার কাগজে সই দেন না ওসি-এসপি, সবাইকে ম্যানেজ করতে হয়’",
+      "description": "মাদারীপুরে এক মামলার আসামিপক্ষকে ভয়ভীতি দেখিয়ে দুই লাখ টাকা ঘুস দাবির অভিযোগ উঠেছে তদন্ত কর্মকর্তার বিরুদ্ধে। মুঠোফোনে আসামিপক্ষকে ফোন দিয়ে তিনি বলেন, ‘ওসি-…",
+      "url": "https://www.jagonews24.com/country/news/1187613",
+      "canonicalUrl": "https://jagonews24.com/country/news/1187613",
+      "guid": "https://www.jagonews24.com/country/news/1187613",
+      "publishedAt": "2026-12-06T22:59:57Z",
+      "firstSeenAt": "2026-12-06T23:44:17.504857Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "f0e2c044205be073c8de4b7b1a1bf4114b05389803a0c5091ac25727feed027a"
+    },
+    {
+      "id": "a8819163e7d8d0c67bd11e30",
+      "sourceId": "deshrupantor",
+      "sourceName": "দেশ রূপান্তর",
+      "title": "কেএনএফের সঙ্গে সরকারের আলোচনা শুরু: বিজিবি",
+      "description": "'তাদের ক্ষতি করা হলে তা হবে কেএনএফ-এর ইতিহাসে সবচেয়ে বড় আত্মঘাতী ভুল, যার পরিণতি হবে অত্যন্ত ভয়াবহ,' বলা হয় বিবৃতিতে। বিস্তারিত",
+      "url": "https://www.deshrupantor.com/740589/%E0%A6%95%E0%A7%87%E0%A6%8F%E0%A6%A8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%9A%E0%A6%A8%E0%A6%BE-%E0%A6%B6%E0%A7%81%E0%A6%B0%E0%A7%81-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF",
+      "canonicalUrl": "https://deshrupantor.com/740589/%E0%A6%95%E0%A7%87%E0%A6%8F%E0%A6%A8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%9A%E0%A6%A8%E0%A6%BE-%E0%A6%B6%E0%A7%81%E0%A6%B0%E0%A7%81-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF",
+      "guid": "https://www.deshrupantor.com/740589/%E0%A6%95%E0%A7%87%E0%A6%8F%E0%A6%A8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%9A%E0%A6%A8%E0%A6%BE-%E0%A6%B6%E0%A7%81%E0%A6%B0%E0%A7%81-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF",
+      "publishedAt": "2026-12-06T22:52:43Z",
+      "firstSeenAt": "2026-12-06T17:45:23.926106Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "bc7559bdb8806be3ea7f9036da881d435bd60f441979c2eb46b13458b07f10d5"
+    },
     {
       "id": "ea2b278e0c05683f09d56dbf",
       "sourceId": "ittefaq",
@@ -97,6 +225,22 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "315f64205fdd9bc037104e4a02a7f3ca02bc21d5348288fe1550b329d097a3cd"
+    },
+    {
+      "id": "d18821e2e93cb7dcfe494c1b",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "description": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwq6ej2d6qmno?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cwq6ej2d6qmno?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/sport/football/articles/cwq6ej2d6qmno#8",
+      "publishedAt": "2026-12-06T22:06:07Z",
+      "firstSeenAt": "2026-12-06T23:44:17.504857Z",
+      "category": "sports",
+      "categoryName": "খেলা",
+      "isBreaking": false,
+      "contentHash": "6860feb3cff01f6541f734523a9bd64c46e7ba5eeace46c1074f1802f492b396"
     },
     {
       "id": "024416db2c7492572b296a7d",
@@ -1475,22 +1619,6 @@
       "contentHash": "87edc50567905f15634c27a725671bb5e51adafad54f03c70e1cfb2dbb822767"
     },
     {
-      "id": "a8819163e7d8d0c67bd11e30",
-      "sourceId": "deshrupantor",
-      "sourceName": "দেশ রূপান্তর",
-      "title": "কেএনএফের সঙ্গে সরকারের আলোচনা শুরু: বিজিবি",
-      "description": "'তাদের ক্ষতি করা হলে তা হবে কেএনএফ-এর ইতিহাসে সবচেয়ে বড় আত্মঘাতী ভুল, যার পরিণতি হবে অত্যন্ত ভয়াবহ,' বলা হয় বিজ্ঞপ্তিতে। বিস্তারিত",
-      "url": "https://www.deshrupantor.com/740589/%E0%A6%95%E0%A7%87%E0%A6%8F%E0%A6%A8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%9A%E0%A6%A8%E0%A6%BE-%E0%A6%B6%E0%A7%81%E0%A6%B0%E0%A7%81-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF",
-      "canonicalUrl": "https://deshrupantor.com/740589/%E0%A6%95%E0%A7%87%E0%A6%8F%E0%A6%A8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%9A%E0%A6%A8%E0%A6%BE-%E0%A6%B6%E0%A7%81%E0%A6%B0%E0%A7%81-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF",
-      "guid": "https://www.deshrupantor.com/740589/%E0%A6%95%E0%A7%87%E0%A6%8F%E0%A6%A8%E0%A6%8F%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%9A%E0%A6%A8%E0%A6%BE-%E0%A6%B6%E0%A7%81%E0%A6%B0%E0%A7%81-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF",
-      "publishedAt": "2026-12-06T18:57:51Z",
-      "firstSeenAt": "2026-12-06T17:45:23.926106Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "41f893bc2f94a29070c639182c0892808860011a44d945e2c7b30075432997f8"
-    },
-    {
       "id": "204c719a1932bec383d6463d",
       "sourceId": "bbcnews",
       "sourceName": "BBC News",
@@ -2455,7 +2583,7 @@
       "sourceId": "jagonews",
       "sourceName": "জাগো নিউজ ২৪",
       "title": "কেএনএফের সঙ্গে আলোচনা শুরু, অপহৃতদের ক্ষতি হলে কঠোর পরিণতির হুঁশিয়ারি",
-      "description": "জিম্মিদের ফিরিয়ে আনতে সরকারের পক্ষ থেকে কেএনএফের সঙ্গে আলোচনা শুরু হয়েছে বলে জানিয়েছে বর্ডার গার্ড বাংলাদেশ...",
+      "description": "কেএনএফের সঙ্গে আলোচনা শুরু, অপহৃতদের ক্ষতি হলে কঠোর পরিণতির হুঁশিয়ারি",
       "url": "https://www.jagonews24.com/national/news/1187600",
       "canonicalUrl": "https://jagonews24.com/national/news/1187600",
       "guid": "https://www.jagonews24.com/national/news/1187600",
@@ -2464,7 +2592,7 @@
       "category": "national",
       "categoryName": "জাতীয়",
       "isBreaking": false,
-      "contentHash": "611cb97960fc93ba549c0402a36ace70692838efa0a68afa4dc76ae1bb3bf084"
+      "contentHash": "ddbf3fb314f54ce02802e790d81743edddbdf1f62595f9dce49291daf2ab6d25"
     },
     {
       "id": "767055f1775f805534796f6e",
@@ -2727,7 +2855,7 @@
       "sourceId": "jagonews",
       "sourceName": "জাগো নিউজ ২৪",
       "title": "পাবনা মানসিক হাসপাতালে দুই রোগীর মারামারিতে এক রোগীর মৃত্যু",
-      "description": "পাবনা মানসিক হাসপাতালে দুই মানসিক রোগীর মারামারিতে রাজু মিয়া (৩৭) নামের এক রোগী নিহত হয়েছেন...",
+      "description": "পাবনা মানসিক হাসপাতালে দুই রোগীর মারামারিতে এক রোগীর মৃত্যু",
       "url": "https://www.jagonews24.com/country/news/1187599",
       "canonicalUrl": "https://jagonews24.com/country/news/1187599",
       "guid": "https://www.jagonews24.com/country/news/1187599",
@@ -2736,7 +2864,7 @@
       "category": "health",
       "categoryName": "স্বাস্থ্য",
       "isBreaking": false,
-      "contentHash": "a953472225ad89ed0997ec7bed0f53c0a293870ccf8b0ea4388d705c33e22c03"
+      "contentHash": "4cbd2482c7046f7f7ba905005865d046d6a1bd61ccadc7668ac06f8e4bcd5fae"
     },
     {
       "id": "85147077297d9e0a1a90b38e",
@@ -2999,7 +3127,7 @@
       "sourceId": "jagonews",
       "sourceName": "জাগো নিউজ ২৪",
       "title": "বৈবাহিক ধর্ষণের বিচারে আইনি বাধা দূর করার সুপারিশ",
-      "description": "বৈবাহিক ধর্ষণের বিচারে বিদ্যমান আইনি বাধা দূর করার সুপারিশ করেছেন ঢাকা বিশ্ববিদ্যালয়ের আইন বিভাগের সহযোগী অধ্যাপক ড. তাসলিমা ইয়াসমীন। একই সঙ্গে ধর্ষণের সংজ্ঞ…",
+      "description": "বৈবাহিক ধর্ষণের বিচারে আইনি বাধা দূর করার সুপারিশ",
       "url": "https://www.jagonews24.com/national/news/1187598",
       "canonicalUrl": "https://jagonews24.com/national/news/1187598",
       "guid": "https://www.jagonews24.com/national/news/1187598",
@@ -3008,7 +3136,7 @@
       "category": "national",
       "categoryName": "জাতীয়",
       "isBreaking": false,
-      "contentHash": "abb92c9e053c4c866f471d8de9d63625191c18697111209b4d2ff65dda4cc970"
+      "contentHash": "a8713011b953277087d167f98454e7780602f1ca07078ad3d9aab361162b9a97"
     },
     {
       "id": "6c536de76279283e29c92688",
@@ -47873,134 +48001,6 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "fb661647e8dfc649955f7f42ba21418297d1074378cba93c6d28a5d104c13483"
-    },
-    {
-      "id": "e89ca16834d8603f0a671171",
-      "sourceId": "banglatribune",
-      "sourceName": "বাংলা ট্রিবিউন",
-      "title": "সিস্টেম লসে তিতাসের গচ্চা ৫ হাজার কোটি টাকা, পেট্রোবাংলার কর্মচারীদের বাড়তি সুবিধা ১২৪৭ কোটি",
-      "description": "গ্যাসের সিস্টেম লসেই দুই অর্থবছরে তিতাসের আর্থিক ক্ষতির মূল্য ৫ হাজার ১৪০ কোটি ৭৬ লাখ টাকা। অন্যদিকে, পেট্রোবাংলার অধীন ১৩টি কোম্পানিতে পাঁচ বছরে কর্মকর্তা-কর্…",
-      "url": "https://www.banglatribune.com/business/power-and-fuel/985307/%E0%A6%B8%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A7%87%E0%A6%AE-%E0%A6%B2%E0%A6%B8%E0%A7%87-%E0%A6%A4%E0%A6%BF%E0%A6%A4%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A6%9A%E0%A7%8D%E0%A6%9A%E0%A6%BE-%E0%A7%AB-%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE",
-      "canonicalUrl": "https://banglatribune.com/business/power-and-fuel/985307/%E0%A6%B8%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A7%87%E0%A6%AE-%E0%A6%B2%E0%A6%B8%E0%A7%87-%E0%A6%A4%E0%A6%BF%E0%A6%A4%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A6%9A%E0%A7%8D%E0%A6%9A%E0%A6%BE-%E0%A7%AB-%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE",
-      "guid": "https://www.banglatribune.com/business/power-and-fuel/985307/%E0%A6%B8%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A7%87%E0%A6%AE-%E0%A6%B2%E0%A6%B8%E0%A7%87-%E0%A6%A4%E0%A6%BF%E0%A6%A4%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A6%9A%E0%A7%8D%E0%A6%9A%E0%A6%BE-%E0%A7%AB-%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE",
-      "publishedAt": "2026-12-05T06:23:43Z",
-      "firstSeenAt": "2026-12-05T07:08:57.515212Z",
-      "category": "economy",
-      "categoryName": "অর্থনীতি",
-      "isBreaking": false,
-      "contentHash": "f601a2500cfd75412f0a83c5f1572d4668d3ba8292ed75937846f8b73b15c77c"
-    },
-    {
-      "id": "d6ffe1fe39657d8c1068aea4",
-      "sourceId": "ajkerpatrika",
-      "sourceName": "আজকের পত্রিকা",
-      "title": "মোকামতলায় প্রধানমন্ত্রীর জনসভায় চাকু নিয়ে প্রবেশের চেষ্টা, আটক ১",
-      "description": "শিবগঞ্জ সার্কেলের সহকারী পুলিশ সুপার রবিউল ইসলাম ঘটনার সত্যতা নিশ্চিত করেছেন। তিনি জানান, জনসভাস্থলে প্রবেশের সময় আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সদস্যরা আগত ব্য…",
-      "url": "https://www.ajkerpatrika.com/bangladesh/bogra/ajplx56xsegfb",
-      "canonicalUrl": "https://ajkerpatrika.com/bangladesh/bogra/ajplx56xsegfb",
-      "guid": "https://www.ajkerpatrika.com/bangladesh/bogra/ajplx56xsegfb",
-      "publishedAt": "2026-12-05T06:23:43Z",
-      "firstSeenAt": "2026-12-05T07:08:57.515212Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "b54b1c137395776f5b6deadeb81ac7b9ab1411e5a978371b91f69ade7d9c416b"
-    },
-    {
-      "id": "529278489ddc98243719c0a0",
-      "sourceId": "ittefaq",
-      "sourceName": "ইত্তেফাক",
-      "title": "রোববারই ইসরায়েলের নতুন সরকার ঘোষণার পরিকল্পনা",
-      "description": "ইসরায়েলে নতুন সরকার গঠনের বিষয়টি রোববার (৬ ডিসেম্বর) প্রেসিডেন্ট আইজ্যাক হারজোগকে জানানোর পরিকল্পনা করেছেন ইসরায়েলের ইয়াশার পার্টির নেতা গাদি আইজেনকোট। শুক…",
-      "url": "https://www.ittefaq.com.bd/824628/%E0%A6%B0%E0%A7%8B%E0%A6%AC%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%87-%E0%A6%87%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%98%E0%A7%8B%E0%A6%B7%E0%A6%A3%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE",
-      "canonicalUrl": "https://ittefaq.com.bd/824628/%E0%A6%B0%E0%A7%8B%E0%A6%AC%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%87-%E0%A6%87%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%98%E0%A7%8B%E0%A6%B7%E0%A6%A3%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE",
-      "guid": "https://www.ittefaq.com.bd/824628/%E0%A6%B0%E0%A7%8B%E0%A6%AC%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%87-%E0%A6%87%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%98%E0%A7%8B%E0%A6%B7%E0%A6%A3%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE",
-      "publishedAt": "2026-12-05T06:20:20Z",
-      "firstSeenAt": "2026-12-05T07:08:57.515212Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "94394428866f5e998e9c4f887c1b25b65870e17928c2c543f0d46af88666bb34"
-    },
-    {
-      "id": "dff31f00a59b13d86bc09c4e",
-      "sourceId": "prothomalo",
-      "sourceName": "প্রথম আলো",
-      "title": "১০ লাখ টাকা খোয়ানোর পর যোগ দেন ‘বেটিং চক্রে’, মাসে আয় করতেন ৩ লাখ, অবশেষে গ্রেপ্তার ‎",
-      "description": "সিআইডি বলছে, বেটিংয়ে খেলতে গিয়ে প্রায় ১০ লাখ টাকা লোকসান করেছিলেন মারুফ। পরে তিনি সেই বেটিং ওয়েবসাইটের প্রচারণায় কাজ শুরু করেন।",
-      "url": "https://www.prothomalo.com/bangladesh/crime/ooyegdeoiy",
-      "canonicalUrl": "https://prothomalo.com/bangladesh/crime/ooyegdeoiy",
-      "guid": "1284649a-ac99-4637-9d97-c504f7006f1c",
-      "publishedAt": "2026-12-05T06:20:01Z",
-      "firstSeenAt": "2026-12-05T07:08:57.515212Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "7d899b15a1b5d833180d867baa8da0baa9aa37ebe96de57dfd8e8e69d1482602"
-    },
-    {
-      "id": "e15be1c0d09a285333a2feb1",
-      "sourceId": "tbs",
-      "sourceName": "The Business Standard",
-      "title": "30 banned Chhatra League activists detained while entering Lakshmipur in microbuses",
-      "description": "The detainees allegedly planned to stage anti-government processions under the leadership of a local Chhatra League activist",
-      "url": "https://www.tbsnews.net/bangladesh/30-banned-chhatra-league-activists-detained-while-entering-lakshmipur-microbuses-1623521",
-      "canonicalUrl": "https://tbsnews.net/bangladesh/30-banned-chhatra-league-activists-detained-while-entering-lakshmipur-microbuses-1623521",
-      "guid": "https://www.tbsnews.net/bangladesh/30-banned-chhatra-league-activists-detained-while-entering-lakshmipur-microbuses-1623521",
-      "publishedAt": "2026-12-05T06:20:00Z",
-      "firstSeenAt": "2026-12-05T07:08:57.515212Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "f7eeb53fe31ecec0ef67fea630a70595fb4675e30eaa70293b5770aebc8cc200"
-    },
-    {
-      "id": "cb7696598978ffe8ecfad1e6",
-      "sourceId": "jagonews",
-      "sourceName": "জাগো নিউজ ২৪",
-      "title": "ট্রেইল রানিংয়ে দেশের প্রথম নারী হিসেবে ইতিহাস নোশীনের",
-      "description": "ট্রেইল রানিংয়ে দেশের প্রথম নারী হিসেবে ইতিহাস নোশীনের",
-      "url": "https://www.jagonews24.com/women-and-children/news/1187000",
-      "canonicalUrl": "https://jagonews24.com/women-and-children/news/1187000",
-      "guid": "https://www.jagonews24.com/women-and-children/news/1187000",
-      "publishedAt": "2026-12-05T06:17:55Z",
-      "firstSeenAt": "2026-12-05T07:08:57.515212Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "918c5fb91594b7d22a2738dd50ecbeeea644f11c918795d86df2f0de1a1f513b"
-    },
-    {
-      "id": "a7507c48d0e16964a954a709",
-      "sourceId": "jagonews",
-      "sourceName": "জাগো নিউজ ২৪",
-      "title": "প্রধানমন্ত্রীকে ধানের ছড়া উপহার দিলো শিশুরা",
-      "description": "প্রধানমন্ত্রীকে ধানের ছড়া উপহার দিলো শিশুরা",
-      "url": "https://www.jagonews24.com/national/news/1186999",
-      "canonicalUrl": "https://jagonews24.com/national/news/1186999",
-      "guid": "https://www.jagonews24.com/national/news/1186999",
-      "publishedAt": "2026-12-05T06:17:50Z",
-      "firstSeenAt": "2026-12-05T07:08:57.515212Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "b43ff50df34c3d7aba9cae5788bbddb7a838e846ea08d261904995743fdd34d8"
-    },
-    {
-      "id": "74b19e40bf5986c16eafeaa5",
-      "sourceId": "deshrupantor",
-      "sourceName": "দেশ রূপান্তর",
-      "title": "দেশের বাজারে স্বর্ণের দামে বড় উত্থান",
-      "description": "চলতি বছর এখন পর্যন্ত দেশের বাজারে ১৫৫ বার সমন্বয় করা হয়েছে স্বর্ণের দাম। যেখানে দাম ৭৪ দফা বাড়ানো হয়েছে, কমানো হয়েছে ৮০ দফা ও ১ দফা ভ্যাট সমন্বয় করা হয়ে…",
-      "url": "https://www.deshrupantor.com/740179/%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%AC%E0%A6%A1%E0%A6%BC-%E0%A6%89%E0%A6%A4%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8-%E0%A6%AD%E0%A6%B0%E0%A6%BF-%E0%A6%95%E0%A6%A4",
-      "canonicalUrl": "https://deshrupantor.com/740179/%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%AC%E0%A6%A1%E0%A6%BC-%E0%A6%89%E0%A6%A4%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8-%E0%A6%AD%E0%A6%B0%E0%A6%BF-%E0%A6%95%E0%A6%A4",
-      "guid": "https://www.deshrupantor.com/740179/%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%AC%E0%A6%A1%E0%A6%BC-%E0%A6%89%E0%A6%A4%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8-%E0%A6%AD%E0%A6%B0%E0%A6%BF-%E0%A6%95%E0%A6%A4",
-      "publishedAt": "2026-12-05T06:17:33Z",
-      "firstSeenAt": "2026-12-05T05:59:12.600693Z",
-      "category": "economy",
-      "categoryName": "অর্থনীতি",
-      "isBreaking": false,
-      "contentHash": "0ed0692b2239928c4f13795860572085066e21a30150e3d48a8cedc6a5877785"
     }
   ],
   "sources": [
@@ -48010,7 +48010,7 @@
       "url": "https://www.prothomalo.com",
       "status": "ok",
       "reason": "",
-      "count": 422
+      "count": 421
     },
     {
       "id": "dailystar",
@@ -48082,7 +48082,7 @@
       "url": "https://www.tbsnews.net",
       "status": "ok",
       "reason": "",
-      "count": 158
+      "count": 157
     },
     {
       "id": "bdnews24",
@@ -48098,7 +48098,7 @@
       "url": "https://www.jagonews24.com",
       "status": "ok",
       "reason": "",
-      "count": 567
+      "count": 568
     },
     {
       "id": "banglanews24",
@@ -48154,7 +48154,7 @@
       "url": "https://www.ajkerpatrika.com",
       "status": "ok",
       "reason": "",
-      "count": 388
+      "count": 387
     },
     {
       "id": "kalbela",
@@ -48250,7 +48250,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 91
+      "count": 93
     },
     {
       "id": "bbcbangla",
