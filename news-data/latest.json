@@ -1,7 +1,151 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T20:50:08.636025Z",
+  "generatedAt": "2026-12-06T21:48:30.881753Z",
   "articles": [
+    {
+      "id": "9172d85c070de4fcd3344ff4",
+      "sourceId": "ittefaq",
+      "sourceName": "ইত্তেফাক",
+      "title": "খুলনা জেলা যুবদলের সাধারণ সম্পাদক তুহিনকে গুলি করে হত্যা",
+      "description": "খুলনা জেলা যুবদলের সাধারণ সম্পাদক গোলাম মোস্তফা তুহিনকে গুলি করে হত্যা করেছে দুর্বৃত্তরা। এ সময় আরও তিনজন গুলিবিদ্ধ হয়েছে। তারা হলেন- যুবদল নেতা হান্নান, ছাত…",
+      "url": "https://www.ittefaq.com.bd/824957/%E0%A6%96%E0%A7%81%E0%A6%B2%E0%A6%A8%E0%A6%BE-%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%A6%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BE%E0%A6%A6%E0%A6%95-%E0%A6%A4%E0%A7%81%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A6%95%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A7%87",
+      "canonicalUrl": "https://ittefaq.com.bd/824957/%E0%A6%96%E0%A7%81%E0%A6%B2%E0%A6%A8%E0%A6%BE-%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%A6%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BE%E0%A6%A6%E0%A6%95-%E0%A6%A4%E0%A7%81%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A6%95%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A7%87",
+      "guid": "https://www.ittefaq.com.bd/824957/%E0%A6%96%E0%A7%81%E0%A6%B2%E0%A6%A8%E0%A6%BE-%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%A6%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BE%E0%A6%A6%E0%A6%95-%E0%A6%A4%E0%A7%81%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A6%95%E0%A7%87-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A7%87",
+      "publishedAt": "2026-12-06T21:36:15Z",
+      "firstSeenAt": "2026-12-06T21:48:30.881753Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "3d2f05139f6a040281cca6fb6dc7d20f5548c4ce34a1ca8efc8d8493ff599469"
+    },
+    {
+      "id": "d8021093cbd8cd90e12f9d9e",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Extraordinary era is over - but Arsenal set pace in throwback season",
+      "description": "An element of normality is returning to the Premier League after an extraordinary era of entertainment - but Arsenal's draw at Tottenham proves the Gunners rem…",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/football/articles/crx20epv4p14o?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o#8",
+      "publishedAt": "2026-12-06T21:31:26Z",
+      "firstSeenAt": "2026-12-06T21:48:30.881753Z",
+      "category": "sports",
+      "categoryName": "খেলা",
+      "isBreaking": false,
+      "contentHash": "22e9efc5369a86949e9ec279aebf3582a926d71555dbb0cca79a2685a66a18f6"
+    },
+    {
+      "id": "77df5eb49c5e0f9f69f99c3e",
+      "sourceId": "banglatribune",
+      "sourceName": "বাংলা ট্রিবিউন",
+      "title": "সব পদেই ছিলেন একজন করে প্রার্থী, ১০১ জন জিতলেন বিন প্রতিদ্বন্দ্বিতায়",
+      "description": "বাংলাদেশ আন্তঃবিশ্ববিদ্যালয় কর্মচারী ফেডারেশনের ১০১ সদস্য বিশিষ্ট নতুন কমিটি ঘোষণা করা হয়েছে। এতে চেয়ারম্যান নির্বাচিত হয়েছেন ঢাকা বিশ্ববিদ্যালয় চতুর্থ শ্…",
+      "url": "https://www.banglatribune.com/my-campus/985675/%E0%A6%B8%E0%A6%AC-%E0%A6%AA%E0%A6%A6%E0%A7%87%E0%A6%87-%E0%A6%9B%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%8F%E0%A6%95%E0%A6%9C%E0%A6%A8-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A7%80-%E0%A7%A7%E0%A7%A6%E0%A7%A7-%E0%A6%9C%E0%A6%A8-%E0%A6%9C%E0%A6%BF%E0%A6%A4%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%AC%E0%A6%BF%E0%A6%A8",
+      "canonicalUrl": "https://banglatribune.com/my-campus/985675/%E0%A6%B8%E0%A6%AC-%E0%A6%AA%E0%A6%A6%E0%A7%87%E0%A6%87-%E0%A6%9B%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%8F%E0%A6%95%E0%A6%9C%E0%A6%A8-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A7%80-%E0%A7%A7%E0%A7%A6%E0%A7%A7-%E0%A6%9C%E0%A6%A8-%E0%A6%9C%E0%A6%BF%E0%A6%A4%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%AC%E0%A6%BF%E0%A6%A8",
+      "guid": "https://www.banglatribune.com/my-campus/985675/%E0%A6%B8%E0%A6%AC-%E0%A6%AA%E0%A6%A6%E0%A7%87%E0%A6%87-%E0%A6%9B%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%8F%E0%A6%95%E0%A6%9C%E0%A6%A8-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A7%80-%E0%A7%A7%E0%A7%A6%E0%A7%A7-%E0%A6%9C%E0%A6%A8-%E0%A6%9C%E0%A6%BF%E0%A6%A4%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%AC%E0%A6%BF%E0%A6%A8",
+      "publishedAt": "2026-12-06T21:31:00Z",
+      "firstSeenAt": "2026-12-06T21:48:30.881753Z",
+      "category": "education",
+      "categoryName": "শিক্ষা",
+      "isBreaking": false,
+      "contentHash": "1da675c387689a1aa44a47acd81e72fcf008964ea8591b3b2a7787888a34ec55"
+    },
+    {
+      "id": "b8c4dac6144144cf450e247a",
+      "sourceId": "jagonews",
+      "sourceName": "জাগো নিউজ ২৪",
+      "title": "আটক ছাত্রলীগ নেতাকে ছাড়িয়ে নিতে পুলিশের ওপর হামলা বিএনপি নেতাকর্মীদের",
+      "description": "বাগেরহাটের ফকিরহাটে জেলা গোয়েন্দা পুলিশের সদস্যদের ওপর হামলা করে আটক ছাত্রলীগ নেতা আহাদ শেখকে...",
+      "url": "https://www.jagonews24.com/country/news/1187609",
+      "canonicalUrl": "https://jagonews24.com/country/news/1187609",
+      "guid": "https://www.jagonews24.com/country/news/1187609",
+      "publishedAt": "2026-12-06T21:28:02Z",
+      "firstSeenAt": "2026-12-06T21:48:30.881753Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "db5c5bbee4800640f9812213afb9fde97024739c919ef19bf71d3f9b18fdd0c0"
+    },
+    {
+      "id": "075a1cb6aed9611f7d3f00da",
+      "sourceId": "ittefaq",
+      "sourceName": "ইত্তেফাক",
+      "title": "সরকার গঠনের ঘোষণা গাদি আইজেনকোটের, বিদায় হচ্ছেন নেতানিয়াহু",
+      "description": "ইসরায়েলে নতুন সরকার গঠনের ঘোষণা দিয়েছেন বিরোধী জোটের প্রধান গাদি আইজেনকোট। আর এরমাধ্যমে বর্তমান প্রধানমন্ত্রী বেনিয়ামিন নেতানিয়াহুর বিদায় সময়ের ব্যাপার হ…",
+      "url": "https://www.ittefaq.com.bd/824951/%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A6%A0%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%98%E0%A7%8B%E0%A6%B7%E0%A6%A3%E0%A6%BE-%E0%A6%97%E0%A6%BE%E0%A6%A6%E0%A6%BF-%E0%A6%86%E0%A6%87%E0%A6%9C%E0%A7%87%E0%A6%A8%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A6%BE%E0%A7%9F-%E0%A6%B9%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87%E0%A6%A8",
+      "canonicalUrl": "https://ittefaq.com.bd/824951/%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A6%A0%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%98%E0%A7%8B%E0%A6%B7%E0%A6%A3%E0%A6%BE-%E0%A6%97%E0%A6%BE%E0%A6%A6%E0%A6%BF-%E0%A6%86%E0%A6%87%E0%A6%9C%E0%A7%87%E0%A6%A8%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A6%BE%E0%A7%9F-%E0%A6%B9%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87%E0%A6%A8",
+      "guid": "https://www.ittefaq.com.bd/824951/%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A6%A0%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%98%E0%A7%8B%E0%A6%B7%E0%A6%A3%E0%A6%BE-%E0%A6%97%E0%A6%BE%E0%A6%A6%E0%A6%BF-%E0%A6%86%E0%A6%87%E0%A6%9C%E0%A7%87%E0%A6%A8%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A6%BE%E0%A7%9F-%E0%A6%B9%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87%E0%A6%A8",
+      "publishedAt": "2026-12-06T21:03:00Z",
+      "firstSeenAt": "2026-12-06T21:48:30.881753Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "f5fd01d8c1b9ef8c40c56f1501180bbe24507f887c65f046ebc3c2bbc9bdcb21"
+    },
+    {
+      "id": "02d1f289ab3b15be14fa46fd",
+      "sourceId": "ajkerpatrika",
+      "sourceName": "আজকের পত্রিকা",
+      "title": "আজকের নামাজের সময়সূচি: ০৭ ডিসেম্বর ২০২৬",
+      "description": "নামাজ আমাদের জীবনের এক অবিচ্ছেদ্য অংশ। একজন মুমিনের জন্য নামাজ হলো আধ্যাত্মিক প্রশান্তি ও জীবনের বরকত লাভের সর্বোত্তম মাধ্যম। প্রতিদিন সময়মতো নামাজ আদায় করা…",
+      "url": "https://www.ajkerpatrika.com/islam/ajpegb6smcn9k",
+      "canonicalUrl": "https://ajkerpatrika.com/islam/ajpegb6smcn9k",
+      "guid": "https://www.ajkerpatrika.com/islam/ajpegb6smcn9k",
+      "publishedAt": "2026-12-06T21:00:58Z",
+      "firstSeenAt": "2026-12-06T21:48:30.881753Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "b2e0b49f2022091c0550f2570f5dd5e16bd14f5d7cceeed7034319da5cd051ac"
+    },
+    {
+      "id": "c7de7bec2592804b3a2aa116",
+      "sourceId": "banglatribune",
+      "sourceName": "বাংলা ট্রিবিউন",
+      "title": "প্রবাসীদের পেনশন সুবিধা নিয়ে যা বললেন মন্ত্রী",
+      "description": "ব্রেইন ড্রেন বা মেধা পাচার নয়, ব্রেইন সার্কুলেশনের মাধ্যমে প্রবাসীদের মেধা ও দক্ষতা দেশের উন্নয়নে কাজে লাগাতে চায় সরকার। পাশাপাশি বৈধ বিএমইটি কার্ডধারীদের স…",
+      "url": "https://www.banglatribune.com/national/985674/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A7%87%E0%A6%A8%E0%A6%B6%E0%A6%A8-%E0%A6%B8%E0%A7%81%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AF%E0%A6%BE-%E0%A6%AC%E0%A6%B2%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80",
+      "canonicalUrl": "https://banglatribune.com/national/985674/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A7%87%E0%A6%A8%E0%A6%B6%E0%A6%A8-%E0%A6%B8%E0%A7%81%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AF%E0%A6%BE-%E0%A6%AC%E0%A6%B2%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80",
+      "guid": "https://www.banglatribune.com/national/985674/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A7%87%E0%A6%A8%E0%A6%B6%E0%A6%A8-%E0%A6%B8%E0%A7%81%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AF%E0%A6%BE-%E0%A6%AC%E0%A6%B2%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80",
+      "publishedAt": "2026-12-06T21:00:00Z",
+      "firstSeenAt": "2026-12-06T21:48:30.881753Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "940a9a1454115b01dfdf5bc9bd77bc818b1994e5f50ca3a31ca4da3e8b98aa70"
+    },
+    {
+      "id": "e12395a2713d9f7092c5ba26",
+      "sourceId": "jagonews",
+      "sourceName": "জাগো নিউজ ২৪",
+      "title": "ইসরায়েলে সরকার গঠনের ঘোষণা আইজেনকোটের, সরছেন নেতানিয়াহু",
+      "description": "ইসরায়েলে নতুন সরকার গঠনের ঘোষণা দিয়েছেন দেশটির সাবেক সেনাপ্রধান গাদি আইজেনকোট। এরমাধ্যমে ক্ষমতা হারাতে যাচ্ছেন বর্তমান প্রধানমন্ত্রী বেঞ্জামিন নেতানিয়াহু...",
+      "url": "https://www.jagonews24.com/international/news/1187608",
+      "canonicalUrl": "https://jagonews24.com/international/news/1187608",
+      "guid": "https://www.jagonews24.com/international/news/1187608",
+      "publishedAt": "2026-12-06T20:58:15Z",
+      "firstSeenAt": "2026-12-06T21:48:30.881753Z",
+      "category": "international",
+      "categoryName": "আন্তর্জাতিক",
+      "isBreaking": false,
+      "contentHash": "83d384a53b970c6997df0cebf4a62d16884baf49c8d7e9ef78a828ff1d7fe5cf"
+    },
+    {
+      "id": "2b6e9c3422989755f0e23517",
+      "sourceId": "prothomalo",
+      "sourceName": "প্রথম আলো",
+      "title": "হরমুজে ট্যাংকারে হামলা বাড়ছে, পাঁচটিতে আগুন",
+      "description": "প্রায় প্রতি দুই দিনে একটি হামলা। সংযুক্ত আরব আমিরাত ও ওমান উপকূলে বেশি হামলা।",
+      "url": "https://www.prothomalo.com/world/middle-east/k8uv7zc1hi",
+      "canonicalUrl": "https://prothomalo.com/world/middle-east/k8uv7zc1hi",
+      "guid": "939cad8b-351a-4b12-920a-53cdcb144a0d",
+      "publishedAt": "2026-12-06T20:46:25Z",
+      "firstSeenAt": "2026-12-06T21:48:30.881753Z",
+      "category": "international",
+      "categoryName": "আন্তর্জাতিক",
+      "isBreaking": false,
+      "contentHash": "31327c76b6b336024e48c984187140bd6eb155e03d2f99483a41b2f9c458dd55"
+    },
     {
       "id": "3ba121af4245b7819496c09e",
       "sourceId": "bbcnews",
@@ -1683,6 +1827,22 @@
       "contentHash": "012dd4cfa82e7b223015557a4030feade25bb8d7ad28671a130c247ec93ecf3f"
     },
     {
+      "id": "c1b2621dd57a9a3b4ebcf1d2",
+      "sourceId": "dailystar",
+      "sourceName": "The Daily Star",
+      "title": "Bangladesh may achieve zero poverty before 2040",
+      "description": "Bangladesh could eliminate poverty before 2040, faster than China’s 72-year timeline, if the Family Card scheme is complemented by stronger economic growth and…",
+      "url": "https://www.thedailystar.net/news/bangladesh/news/bangladesh-may-achieve-zero-poverty-2040-4354576",
+      "canonicalUrl": "https://thedailystar.net/news/bangladesh/news/bangladesh-may-achieve-zero-poverty-2040-4354576",
+      "guid": "https://www.thedailystar.net/news/bangladesh/news/bangladesh-may-achieve-zero-poverty-2040-4354576",
+      "publishedAt": "2026-12-06T18:00:00Z",
+      "firstSeenAt": "2026-12-06T21:48:30.881753Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "e3831f333b9182d111f2baa134d0118333002ef949da16f4105e6d38c7b840d0"
+    },
+    {
       "id": "d871a7f2f5d12c700ad0c6e3",
       "sourceId": "dailystar",
       "sourceName": "The Daily Star",
@@ -3303,7 +3463,7 @@
       "sourceId": "jagonews",
       "sourceName": "জাগো নিউজ ২৪",
       "title": "নতুন দায়িত্বে তাসনিয়া ফারিণ, যুক্ত হলেন মাতৃভূমির সঙ্গে",
-      "description": "অভিনেত্রী তাসনিয়া ফারিণ। নানামাত্রিক কাজ নিয়ে ব্যস্ত সময় তার। এবার পেলেন নতুন দায়িত্ব। ব্র্যান্ড অ্যাম্বাসেডর হিসেবে তিনি যুক্ত হয়েছেন দেশের শিল্পপ্রতিষ্ঠ…",
+      "description": "নতুন দায়িত্বে তাসনিয়া ফারিণ, যুক্ত হলেন মাতৃভূমির সঙ্গে",
       "url": "https://www.jagonews24.com/entertainment/news/1187595",
       "canonicalUrl": "https://jagonews24.com/entertainment/news/1187595",
       "guid": "https://www.jagonews24.com/entertainment/news/1187595",
@@ -3312,7 +3472,7 @@
       "category": "entertainment",
       "categoryName": "বিনোদন",
       "isBreaking": false,
-      "contentHash": "7a1b701d2a56559cfa389d552b1b0c222190dd0d82189f4e883ec357fbe9009c"
+      "contentHash": "b926666d697597aed977f82b8e0f8c9bc8556514a025063bbb15810403c695ab"
     },
     {
       "id": "18a0fd20800bb5a04c9eec81",
@@ -3447,7 +3607,7 @@
       "sourceId": "jagonews",
       "sourceName": "জাগো নিউজ ২৪",
       "title": "সৌদিতে ওমরাহ শেষে ফেরার পথে প্রাণ গেল একই পরিবারের ৪ জনের",
-      "description": "ওমরাহ পালন শেষে ফেরার পথে সৌদি আরবে সড়ক দুর্ঘটনায় একই পরিবারের তিন শিশুসহ চারজন নিহত হয়েছেন। এ ঘটনায় আহত হয়েছেন আরও আটজন...",
+      "description": "সৌদিতে ওমরাহ শেষে ফেরার পথে প্রাণ গেল একই পরিবারের ৪ জনের",
       "url": "https://www.jagonews24.com/international/news/1187594",
       "canonicalUrl": "https://jagonews24.com/international/news/1187594",
       "guid": "https://www.jagonews24.com/international/news/1187594",
@@ -3456,7 +3616,7 @@
       "category": "international",
       "categoryName": "আন্তর্জাতিক",
       "isBreaking": false,
-      "contentHash": "cc52fab55994009606023c4b269a58a3a11914dc022ec5c575d4734a5e5152c4"
+      "contentHash": "2457e2bc0e056edeb8c3c730ca3e99af73253558e747baeda8ceb159f3572996"
     },
     {
       "id": "084ae01778615dd815342d2a",
@@ -3495,7 +3655,7 @@
       "sourceId": "jagonews",
       "sourceName": "জাগো নিউজ ২৪",
       "title": "স্কুলে ভর্তি পরীক্ষার তারিখ নিয়ে মাউশির নতুন সিদ্ধান্ত",
-      "description": "আসন্ন ২০২৭ শিক্ষাবর্ষে সরকারি মাধ্যমিক বিদ্যালয়ে ভর্তির লিখিত পরীক্ষার তারিখ নির্ধারণ নিয়ে নতুন সিদ্ধান্ত জানিয়েছে মাধ্যমিক ও উচ্চশিক্ষা অধিদপ্তর...",
+      "description": "স্কুলে ভর্তি পরীক্ষার তারিখ নিয়ে মাউশির নতুন সিদ্ধান্ত",
       "url": "https://www.jagonews24.com/education/news/1187593",
       "canonicalUrl": "https://jagonews24.com/education/news/1187593",
       "guid": "https://www.jagonews24.com/education/news/1187593",
@@ -3504,7 +3664,7 @@
       "category": "education",
       "categoryName": "শিক্ষা",
       "isBreaking": false,
-      "contentHash": "b0404fa726010268e5c0485d1c3ccaad8e8da005de5c5ea166ab5a998e1b61d2"
+      "contentHash": "bc3ebcd6220f7babde89c748065c90d1e56a3dddeaa85226573e83b8576744c9"
     },
     {
       "id": "1dddd59f99eae434ade88924",
@@ -47841,166 +48001,6 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "52262567397d0df95bf740bbb66d2c57daf58b4017b3209c2a5a9d5ebf965a66"
-    },
-    {
-      "id": "7b97da4168c253296123230e",
-      "sourceId": "prothomalo",
-      "sourceName": "প্রথম আলো",
-      "title": "সাবেক স্বামীর পরিবারকে কোটি কোটি টাকা দিয়েছিলেন, তাঁদের হাতেই খুন অভিনেত্রী",
-      "description": "বিচার শেষে গতকাল শুক্রবার অ্যাবির সাবেক স্বামী অ্যালেক্স কোয়াং, সাবেক শ্বশুর কোয়াং কাউ এবং সাবেক দেবর অ্যান্থনি কোয়াংকে হত্যার দায়ে দোষী সাব্যস্ত করেছে আদা…",
-      "url": "https://www.prothomalo.com/entertainment/world-cinema/o4ale37tix",
-      "canonicalUrl": "https://prothomalo.com/entertainment/world-cinema/o4ale37tix",
-      "guid": "e0df2554-1b80-4803-bc4b-5d1a081ae039",
-      "publishedAt": "2026-12-05T06:15:00Z",
-      "firstSeenAt": "2026-12-05T07:08:57.515212Z",
-      "category": "entertainment",
-      "categoryName": "বিনোদন",
-      "isBreaking": false,
-      "contentHash": "b96fbc5800aa4ebad6bfc6f17ee11679e49c7e2f690a8bdfa15fb087c8f1d20c"
-    },
-    {
-      "id": "d32dc7dc3d802935d9555c70",
-      "sourceId": "ajkerpatrika",
-      "sourceName": "আজকের পত্রিকা",
-      "title": "টিভিতে আজ কোথায় কী খেলা দেখবেন",
-      "description": "রাতে মাঠে নামবে বার্সেলোনা। তাদের প্রতিপক্ষ সেল্তা ভিগো। চেলসির বিপক্ষে মাঠে নামবে লিভারপুল। ম্যানচেস্টার ইউনাইটেডের প্রতিপক্ষ কভেন্ট্রি। দেখে নিন টিভিতে আজকের…",
-      "url": "https://www.ajkerpatrika.com/sports/cricket/ajpwl3q0lhiuf",
-      "canonicalUrl": "https://ajkerpatrika.com/sports/cricket/ajpwl3q0lhiuf",
-      "guid": "https://www.ajkerpatrika.com/sports/cricket/ajpwl3q0lhiuf",
-      "publishedAt": "2026-12-05T06:14:21Z",
-      "firstSeenAt": "2026-12-05T07:08:57.515212Z",
-      "category": "sports",
-      "categoryName": "খেলা",
-      "isBreaking": false,
-      "contentHash": "5c685734da2e96cbc9a8480917c5fcc9db87c024783fae9b5e60b7d0daa97ed4"
-    },
-    {
-      "id": "70d9aeb9c2f10262bccd9ccc",
-      "sourceId": "jagonews",
-      "sourceName": "জাগো নিউজ ২৪",
-      "title": "হরমুজ প্রণালির কাছে মার্কিন যুদ্ধবিমান বিধ্বস্ত, হামলা নাকি দুর্ঘটনা?",
-      "description": "হরমুজ প্রণালির কাছে মার্কিন যুদ্ধবিমান বিধ্বস্ত, হামলা নাকি দুর্ঘটনা?",
-      "url": "https://www.jagonews24.com/international/news/1186995",
-      "canonicalUrl": "https://jagonews24.com/international/news/1186995",
-      "guid": "https://www.jagonews24.com/international/news/1186995",
-      "publishedAt": "2026-12-05T06:13:40Z",
-      "firstSeenAt": "2026-12-05T07:08:57.515212Z",
-      "category": "international",
-      "categoryName": "আন্তর্জাতিক",
-      "isBreaking": false,
-      "contentHash": "3173c6c57901f8d021c6287e0a901a5f29fd11005140503a7fe8fd12ea6b1301"
-    },
-    {
-      "id": "36be47c96aa95d4be9f8464c",
-      "sourceId": "deshrupantor",
-      "sourceName": "দেশ রূপান্তর",
-      "title": "ভিসা নিয়ে নতুন সতর্কবার্তা যুক্তরাষ্ট্রের",
-      "description": "ভিসা নিয়ে নতুন সতর্কবার্তা দিয়েছে যুক্তরাষ্ট্র। ঢাকায় অবস্থিত দেশ‌টির দূতাবাস জানিয়েছে, আইন ও নিয়ম না মানলে ভিসা বাতিলের পাশাপা‌শি দেশে ফেরত পাঠানো হবে। শ…",
-      "url": "https://www.deshrupantor.com/740184/%E0%A6%AD%E0%A6%BF%E0%A6%B8%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%B8%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BE-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B0",
-      "canonicalUrl": "https://deshrupantor.com/740184/%E0%A6%AD%E0%A6%BF%E0%A6%B8%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%B8%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BE-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B0",
-      "guid": "https://www.deshrupantor.com/740184/%E0%A6%AD%E0%A6%BF%E0%A6%B8%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%B8%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BE-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B0",
-      "publishedAt": "2026-12-05T06:13:24Z",
-      "firstSeenAt": "2026-12-05T07:08:57.515212Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "eb4570ee0fa0f2cd291827deeeebd5b89964600e0e22e7cb231e7eeca433894e"
-    },
-    {
-      "id": "56959670605750476ccc03a7",
-      "sourceId": "prothomalo",
-      "sourceName": "প্রথম আলো",
-      "title": "স্বচ্ছ কাচের নিচেই ৩০০ মিটার গভীর খাদ",
-      "description": "https://admin-prothomalo-video.chorki.net/v1/bytes/swcch-kacer-nicei-300-mitar-gveer-khad",
-      "url": "https://www.prothomalo.com/video/international/ysee90euf9",
-      "canonicalUrl": "https://prothomalo.com/video/international/ysee90euf9",
-      "guid": "875a9c50-c0c8-4bca-82dd-55dd88784ec2",
-      "publishedAt": "2026-12-05T06:11:08Z",
-      "firstSeenAt": "2026-12-05T07:08:57.515212Z",
-      "category": "international",
-      "categoryName": "আন্তর্জাতিক",
-      "isBreaking": false,
-      "contentHash": "9b8eacd29ac0873e255e5bd711ad52decf930a5a7a49ecc9351cbe36eca959a3"
-    },
-    {
-      "id": "a45c96816824edff80491fee",
-      "sourceId": "ittefaq",
-      "sourceName": "ইত্তেফাক",
-      "title": "ডিএমপির অভিযানে একদিনে গ্রেপ্তার ৪৭৪ জন, মিরপুরে সবচেয়ে বেশি",
-      "description": "রাজধানীতে ঢাকা মেট্রোপলিটন পুলিশের অভিযানে গত ২৪ ঘণ্টায় ৪৭৪ জন গ্রেপ্তার ও ৪৮ টি মামলা দায়ের করা হয়েছে। গ্রেপ্তারকৃতদের মধ্যে রমনা বিভাগ ২৩, লালবাগ বিভাগ ৪৭…",
-      "url": "https://www.ittefaq.com.bd/824624/%E0%A6%A1%E0%A6%BF%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%8F%E0%A6%95%E0%A6%A6%E0%A6%BF%E0%A6%A8%E0%A7%87-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A7%AA%E0%A7%AD%E0%A7%AA-%E0%A6%9C%E0%A6%A8-%E0%A6%AE%E0%A6%BF%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87",
-      "canonicalUrl": "https://ittefaq.com.bd/824624/%E0%A6%A1%E0%A6%BF%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%8F%E0%A6%95%E0%A6%A6%E0%A6%BF%E0%A6%A8%E0%A7%87-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A7%AA%E0%A7%AD%E0%A7%AA-%E0%A6%9C%E0%A6%A8-%E0%A6%AE%E0%A6%BF%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87",
-      "guid": "https://www.ittefaq.com.bd/824624/%E0%A6%A1%E0%A6%BF%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%8F%E0%A6%95%E0%A6%A6%E0%A6%BF%E0%A6%A8%E0%A7%87-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A7%AA%E0%A7%AD%E0%A7%AA-%E0%A6%9C%E0%A6%A8-%E0%A6%AE%E0%A6%BF%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%87",
-      "publishedAt": "2026-12-05T06:10:31Z",
-      "firstSeenAt": "2026-12-05T07:08:57.515212Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "126128791374e2bfaeb5301cfe48c0dd599b655b10df8eb8c54d791eb5c510dd"
-    },
-    {
-      "id": "a287e7c4c4dd29e23258312b",
-      "sourceId": "prothomalo",
-      "sourceName": "প্রথম আলো",
-      "title": "বন্যার স্রোতে ভেসে যাওয়া গাড়ি থেকে উদ্ধার দুই আরোহী ও কুকুর",
-      "description": "অ্যারিজোনার ওক ক্রিক ক্যানিয়নে বন্যার পানিতে ভেসে যাওয়া গাড়ি থেকে ফায়ার সার্ভিসের কর্মীরা দুজন মানুষ ও একটি কুকুরকে নিরাপদে উদ্ধার করেছেন। বিস্তারিত ভিডিওত…",
-      "url": "https://www.prothomalo.com/video/international/5b1qlvaznk",
-      "canonicalUrl": "https://prothomalo.com/video/international/5b1qlvaznk",
-      "guid": "b827620c-955d-4369-a649-bb5caccd914d",
-      "publishedAt": "2026-12-05T06:10:17Z",
-      "firstSeenAt": "2026-12-05T07:08:57.515212Z",
-      "category": "international",
-      "categoryName": "আন্তর্জাতিক",
-      "isBreaking": false,
-      "contentHash": "84a695f57500fe03075503b43af599d1650729607834877794af9008f1ebf0ec"
-    },
-    {
-      "id": "74f5864f1e9c22b316a31a18",
-      "sourceId": "banglatribune",
-      "sourceName": "বাংলা ট্রিবিউন",
-      "title": "বগুড়ায় ২০ বছর পর তৃণমূল নেতাকর্মীদের সঙ্গে সভা করবেন প্রধানমন্ত্রী",
-      "description": "বগুড়ায় দীর্ঘ ২০ বছর পর নিজ দলের তৃণমূল নেতাকর্মীদের সঙ্গে সাংগঠনিক সভায় বসছেন বিএনপির চেয়ারম্যান প্রধানমন্ত্রী তারেক রহমান। শনিবার (৫ ডিসেম্বর) বিকাল সাড়ে…",
-      "url": "https://www.banglatribune.com/country/rajshahi/985304/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A7%A8%E0%A7%A6-%E0%A6%AC%E0%A6%9B%E0%A6%B0-%E0%A6%AA%E0%A6%B0-%E0%A6%A4%E0%A7%83%E0%A6%A3%E0%A6%AE%E0%A7%82%E0%A6%B2-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%AD%E0%A6%BE",
-      "canonicalUrl": "https://banglatribune.com/country/rajshahi/985304/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A7%A8%E0%A7%A6-%E0%A6%AC%E0%A6%9B%E0%A6%B0-%E0%A6%AA%E0%A6%B0-%E0%A6%A4%E0%A7%83%E0%A6%A3%E0%A6%AE%E0%A7%82%E0%A6%B2-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%AD%E0%A6%BE",
-      "guid": "https://www.banglatribune.com/country/rajshahi/985304/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A7%A8%E0%A7%A6-%E0%A6%AC%E0%A6%9B%E0%A6%B0-%E0%A6%AA%E0%A6%B0-%E0%A6%A4%E0%A7%83%E0%A6%A3%E0%A6%AE%E0%A7%82%E0%A6%B2-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%AD%E0%A6%BE",
-      "publishedAt": "2026-12-05T06:10:17Z",
-      "firstSeenAt": "2026-12-05T07:08:57.515212Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "bd12e27038b0415da95a344012fcd78b6b941b581fe117d79ebe63e370cb2634"
-    },
-    {
-      "id": "4171efe6ea864b06c857062d",
-      "sourceId": "prothomalo",
-      "sourceName": "প্রথম আলো",
-      "title": "মাটির রাসায়নিক ও জৈবিক গুণাগুণ নষ্ট হলে উৎপাদন কমে যায়, করণীয় কী?",
-      "description": "https://admin-prothomalo-video.chorki.net/v1/bytes/matir-rasaznik-oo-joibik-gunagun-nsht-hle-uttpadn-kme-zaz-krneez-kee",
-      "url": "https://www.prothomalo.com/video/bangladesh/e6hixmieh4",
-      "canonicalUrl": "https://prothomalo.com/video/bangladesh/e6hixmieh4",
-      "guid": "42174a58-c4de-4c6f-a2cb-c889449c3560",
-      "publishedAt": "2026-12-05T06:10:04Z",
-      "firstSeenAt": "2026-12-05T03:59:57.376432Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "2e7ebb34ce1fff9ca422ab345d7fda9bd687f71cc75af95da53922fa57d059dc"
-    },
-    {
-      "id": "9a152b062e4ef5484bdda4ad",
-      "sourceId": "dhakatribune",
-      "sourceName": "Dhaka Tribune",
-      "title": "131 BGB platoons deployed in Dhaka, 9 other districts",
-      "description": "They are strengthening security and surveillance at key installations, industrial zones and other important locations Details",
-      "url": "https://www.dhakatribune.com/bangladesh/426674/131-bgb-platoons-deployed-in-dhaka-9-other",
-      "canonicalUrl": "https://dhakatribune.com/bangladesh/426674/131-bgb-platoons-deployed-in-dhaka-9-other",
-      "guid": "https://www.dhakatribune.com/bangladesh/426674/131-bgb-platoons-deployed-in-dhaka-9-other",
-      "publishedAt": "2026-12-05T06:10:00Z",
-      "firstSeenAt": "2026-12-05T07:08:57.515212Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "afbb4174fbe3ca26d84d8ca823b2d362ee8d91e95006f06fc93d7bcada299382"
     }
   ],
   "sources": [
@@ -48010,7 +48010,7 @@
       "url": "https://www.prothomalo.com",
       "status": "ok",
       "reason": "",
-      "count": 425
+      "count": 422
     },
     {
       "id": "dailystar",
@@ -48018,7 +48018,7 @@
       "url": "https://www.thedailystar.net",
       "status": "ok",
       "reason": "",
-      "count": 31
+      "count": 32
     },
     {
       "id": "ittefaq",
@@ -48026,7 +48026,7 @@
       "url": "https://www.ittefaq.com.bd",
       "status": "ok",
       "reason": "",
-      "count": 324
+      "count": 325
     },
     {
       "id": "jugantor",
@@ -48066,7 +48066,7 @@
       "url": "https://www.dhakatribune.com",
       "status": "ok",
       "reason": "",
-      "count": 168
+      "count": 167
     },
     {
       "id": "banglatribune",
@@ -48074,7 +48074,7 @@
       "url": "https://www.banglatribune.com",
       "status": "ok",
       "reason": "",
-      "count": 354
+      "count": 355
     },
     {
       "id": "tbs",
@@ -48098,7 +48098,7 @@
       "url": "https://www.jagonews24.com",
       "status": "ok",
       "reason": "",
-      "count": 566
+      "count": 567
     },
     {
       "id": "banglanews24",
@@ -48146,7 +48146,7 @@
       "url": "https://www.deshrupantor.com",
       "status": "ok",
       "reason": "",
-      "count": 434
+      "count": 433
     },
     {
       "id": "ajkerpatrika",
@@ -48250,7 +48250,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 89
+      "count": 90
     },
     {
       "id": "bbcbangla",
