@@ -2,8 +2,10 @@
   "schemaVersion": 1,
   "category": "health",
   "label": "স্বাস্থ্য",
-  "generatedAt": "2026-12-06T18:49:57.310794Z",
+  "generatedAt": "2026-12-06T19:53:54.011178Z",
   "articleIds": [
+    "da63b261edd3644ece3a7317",
+    "81d5b25942d527d6aa414fb7",
     "d66faaf1b5b76c3b375377c9",
     "e009f52f126469adab7ed05f",
     "71ca0773bc7b9ed08ea8f844",
@@ -104,7 +106,6 @@
     "e550c59301f9826405a2e7d1",
     "ed760815584db57b53ee66be",
     "476018ebd777ed02d3f6ad7d",
-    "fd7a95c50d70a8a2761240b1",
-    "aa8c76ca1d49f334ccb7ef58"
+    "fd7a95c50d70a8a2761240b1"
   ]
 }
