@@ -2,8 +2,15 @@
   "schemaVersion": 1,
   "category": "politics",
   "label": "রাজনীতি",
-  "generatedAt": "2026-12-07T10:46:42.577593Z",
+  "generatedAt": "2026-12-07T11:57:53.985767Z",
   "articleIds": [
+    "d267cdc466f2579d77d3c0b4",
+    "a978800726d17d8d40499ab2",
+    "b33e0c6d315b15d845ae4f9d",
+    "3bc9c14ff18c5618b13baaa0",
+    "e0890d5a8b2da91380c2911f",
+    "3a8aaec8c73f7a30509416ce",
+    "c449cd573a79de735bcba8e3",
     "1047448c00a13b23a344dc57",
     "a5ce62db48040545a2b70552",
     "44bd496ee665b05a0926d2a7",
@@ -126,16 +133,6 @@
     "3491e927ae944ae6fcc461af",
     "8e186495dffed7aa195b7a88",
     "e541fe21c0f80707d0df1984",
-    "84921a470d545ae90df9ce7d",
-    "e7f6db1765692af599379279",
-    "49435c43e89b5a74d79e445b",
-    "01fe1df8e38f47c3a87621da",
-    "e105107e5071d8e17787f7ce",
-    "da2c9854274c133b4ffec7d0",
-    "52b51d29591fae82667b74b5",
-    "05e97a7c79d1fc0f7e5b7dc0",
-    "f9ae33f1ae65733fdf3d7cf5",
-    "1bf6ad301ccdd6f65486cf7c",
-    "e096e87216b079ad805a297c"
+    "84921a470d545ae90df9ce7d"
   ]
 }
