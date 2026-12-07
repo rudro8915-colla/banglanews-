@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T04:10:02.127329Z",
+  "generatedAt": "2026-12-07T05:47:59.584075Z",
   "sources": [
     {
       "id": "prothomalo",
@@ -8,7 +8,7 @@
       "url": "https://www.prothomalo.com",
       "status": "ok",
       "reason": "",
-      "count": 420
+      "count": 425
     },
     {
       "id": "dailystar",
@@ -22,9 +22,9 @@
       "id": "ittefaq",
       "name": "ইত্তেফাক",
       "url": "https://www.ittefaq.com.bd",
-      "status": "cached",
-      "reason": "TimeoutError",
-      "count": 300
+      "status": "ok",
+      "reason": "",
+      "count": 313
     },
     {
       "id": "jugantor",
@@ -64,7 +64,7 @@
       "url": "https://www.dhakatribune.com",
       "status": "ok",
       "reason": "",
-      "count": 160
+      "count": 161
     },
     {
       "id": "banglatribune",
@@ -72,7 +72,7 @@
       "url": "https://www.banglatribune.com",
       "status": "ok",
       "reason": "",
-      "count": 359
+      "count": 357
     },
     {
       "id": "tbs",
@@ -96,7 +96,7 @@
       "url": "https://www.jagonews24.com",
       "status": "ok",
       "reason": "",
-      "count": 547
+      "count": 539
     },
     {
       "id": "banglanews24",
@@ -144,7 +144,7 @@
       "url": "https://www.deshrupantor.com",
       "status": "ok",
       "reason": "",
-      "count": 474
+      "count": 469
     },
     {
       "id": "ajkerpatrika",
@@ -152,7 +152,7 @@
       "url": "https://www.ajkerpatrika.com",
       "status": "ok",
       "reason": "",
-      "count": 382
+      "count": 381
     },
     {
       "id": "kalbela",
@@ -248,7 +248,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 101
+      "count": 98
     },
     {
       "id": "bbcbangla",
