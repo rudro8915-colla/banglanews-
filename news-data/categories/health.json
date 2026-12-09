@@ -2,8 +2,21 @@
   "schemaVersion": 1,
   "category": "health",
   "label": "স্বাস্থ্য",
-  "generatedAt": "2026-12-09T10:48:58.736287Z",
+  "generatedAt": "2026-12-09T12:36:12.311081Z",
   "articleIds": [
+    "46ba6bfe86f9a02292d2cfdc",
+    "e567dfd7e8f730a94794502c",
+    "a2d65b25171aa5250d756f3f",
+    "416fa98798e90bfe96f27492",
+    "09f0377822dc2474bb897a18",
+    "f510151da353edc55a915ba8",
+    "b5f631d2f13dff6b6f56cbc0",
+    "5a4f57af926ad899e40c0f46",
+    "88abfdafeb72714f17907385",
+    "28bd933d76bce04a8d18025f",
+    "4a5b1014dc2958506172f2e8",
+    "16bd446806713e50d1d748ac",
+    "9d3b46743612e23bcbc522ce",
     "700ce7e3722a6eecf3ef04c9",
     "6f7571c0fa55e6b2c0f63344",
     "24a0eb5dec6e7e94a4b995c2",
@@ -92,9 +105,6 @@
     "fd6a08447daf614afd71723c",
     "ccca4597aa40e34b9c246a42",
     "b07af58d08fb5ef4a5b48fcf",
-    "8fc81707806f5feb23bb24f3",
-    "d44ee06c03e36dc1fb506814",
-    "765c91e722bf6bb7dbb3d254",
-    "563d513cd0f2b1cb662444b5"
+    "8fc81707806f5feb23bb24f3"
   ]
 }
