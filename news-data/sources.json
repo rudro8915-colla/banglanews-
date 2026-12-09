@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T06:11:22.998094Z",
+  "generatedAt": "2026-12-09T08:37:09.974911Z",
   "sources": [
     {
       "id": "prothomalo",
@@ -8,7 +8,7 @@
       "url": "https://www.prothomalo.com",
       "status": "ok",
       "reason": "",
-      "count": 414
+      "count": 406
     },
     {
       "id": "dailystar",
@@ -24,7 +24,7 @@
       "url": "https://www.ittefaq.com.bd",
       "status": "ok",
       "reason": "",
-      "count": 312
+      "count": 316
     },
     {
       "id": "jugantor",
@@ -64,7 +64,7 @@
       "url": "https://www.dhakatribune.com",
       "status": "ok",
       "reason": "",
-      "count": 161
+      "count": 165
     },
     {
       "id": "banglatribune",
@@ -80,7 +80,7 @@
       "url": "https://www.tbsnews.net",
       "status": "ok",
       "reason": "",
-      "count": 151
+      "count": 138
     },
     {
       "id": "bdnews24",
@@ -94,9 +94,9 @@
       "id": "jagonews",
       "name": "জাগো নিউজ ২৪",
       "url": "https://www.jagonews24.com",
-      "status": "cached",
-      "reason": "HTTPError: 403",
-      "count": 433
+      "status": "ok",
+      "reason": "",
+      "count": 460
     },
     {
       "id": "banglanews24",
@@ -144,7 +144,7 @@
       "url": "https://www.deshrupantor.com",
       "status": "ok",
       "reason": "",
-      "count": 465
+      "count": 451
     },
     {
       "id": "ajkerpatrika",
@@ -216,7 +216,7 @@
       "url": "https://dainikpurbokone.net",
       "status": "ok",
       "reason": "",
-      "count": 12
+      "count": 10
     },
     {
       "id": "azadi",
@@ -248,7 +248,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 135
+      "count": 137
     },
     {
       "id": "bbcbangla",
