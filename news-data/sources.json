@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T17:10:15.489716Z",
+  "generatedAt": "2026-12-12T18:24:52.682459Z",
   "sources": [
     {
       "id": "prothomalo",
@@ -8,7 +8,7 @@
       "url": "https://www.prothomalo.com",
       "status": "ok",
       "reason": "",
-      "count": 483
+      "count": 490
     },
     {
       "id": "dailystar",
@@ -24,7 +24,7 @@
       "url": "https://www.ittefaq.com.bd",
       "status": "ok",
       "reason": "",
-      "count": 371
+      "count": 372
     },
     {
       "id": "jugantor",
@@ -64,7 +64,7 @@
       "url": "https://www.dhakatribune.com",
       "status": "ok",
       "reason": "",
-      "count": 177
+      "count": 176
     },
     {
       "id": "banglatribune",
@@ -80,7 +80,7 @@
       "url": "https://www.tbsnews.net",
       "status": "ok",
       "reason": "",
-      "count": 181
+      "count": 179
     },
     {
       "id": "bdnews24",
@@ -96,7 +96,7 @@
       "url": "https://www.jagonews24.com",
       "status": "ok",
       "reason": "",
-      "count": 568
+      "count": 566
     },
     {
       "id": "banglanews24",
@@ -144,7 +144,7 @@
       "url": "https://www.deshrupantor.com",
       "status": "ok",
       "reason": "",
-      "count": 523
+      "count": 517
     },
     {
       "id": "ajkerpatrika",
@@ -152,7 +152,7 @@
       "url": "https://www.ajkerpatrika.com",
       "status": "ok",
       "reason": "",
-      "count": 435
+      "count": 432
     },
     {
       "id": "kalbela",
@@ -216,7 +216,7 @@
       "url": "https://dainikpurbokone.net",
       "status": "ok",
       "reason": "",
-      "count": 19
+      "count": 20
     },
     {
       "id": "azadi",
@@ -224,15 +224,15 @@
       "url": "https://dainikazadi.net",
       "status": "ok",
       "reason": "",
-      "count": 58
+      "count": 59
     },
     {
       "id": "sylheterdak",
       "name": "সিলেটের ডাক",
       "url": "https://sylheterdak.com.bd",
-      "status": "cached",
-      "reason": "URLError",
-      "count": 3
+      "status": "ok",
+      "reason": "",
+      "count": 4
     },
     {
       "id": "sangbad",
@@ -248,7 +248,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 152
+      "count": 155
     },
     {
       "id": "bbcbangla",
