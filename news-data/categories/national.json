@@ -2,8 +2,13 @@
   "schemaVersion": 1,
   "category": "national",
   "label": "জাতীয়",
-  "generatedAt": "2026-12-12T20:59:49.095571Z",
+  "generatedAt": "2026-12-12T22:10:36.912435Z",
   "articleIds": [
+    "5d8b212a6d8149c3cb932ced",
+    "d4c550c9951d5261fd52e62c",
+    "df8c07a5be310ea038adc744",
+    "1f1cb2ea0a015e69ab3ebbe4",
+    "dde707b5f0f558823a3abf7f",
     "03a8413a00220a4d9111b49a",
     "d0d9646d1633ea4a519640a6",
     "940e58247033a911262a6003",
@@ -51,6 +56,9 @@
     "d3749fd4967e14df1e5c37e2",
     "2b78de85edcbfbd0ea4ccfd8",
     "aac34803f60c43eb2e666ce0",
+    "9a9f74c0c7bf1618c6a85de5",
+    "40d92120e76b00b6c66c5d9f",
+    "0d4592a8ac463219137a3d6c",
     "faab9d2b4373315172d00385",
     "e4cdaa38caa89a46439838e1",
     "d782d529ad22924e9e988b41",
@@ -1748,12 +1756,6 @@
     "7e569a068b7104988c1042db",
     "af744d29c6fef5186e32ae70",
     "b78fe8a19e329617c5bd682a",
-    "85c1836b5eb86fab6108a245",
-    "d7ce2ee53dcf2b3e4a7dd2bb",
-    "e9c4ea7898399928f92834ad",
-    "d53596761aced9c087b39faa",
-    "7c7079ae323df24622e13992",
-    "acf4eb644fa754c2b828ce90",
-    "9613e393100d62a5280d05c8"
+    "85c1836b5eb86fab6108a245"
   ]
 }
