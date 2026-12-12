@@ -2,8 +2,15 @@
   "schemaVersion": 1,
   "category": "international",
   "label": "আন্তর্জাতিক",
-  "generatedAt": "2026-12-12T14:47:05.489117Z",
+  "generatedAt": "2026-12-12T16:04:17.949372Z",
   "articleIds": [
+    "e569bc86c790b4c3a80fdae2",
+    "701c06b7338522c132cd511d",
+    "ff51698bc317e4cad4ec7fa9",
+    "912031b4bee978c5a648debc",
+    "f8784ee57eef01f6cb356741",
+    "17bb4792974c29092207e2cc",
+    "89940bc33a6dd7afa6c0e879",
     "0cbea26610b1e97907f700a4",
     "1dd8c86e25f93e9e1cb79ec9",
     "56f696d64cf389520f76ef55",
@@ -290,19 +297,6 @@
     "d82c6d52e799f999ee70309a",
     "b5c0502f4fcec225e255d6f6",
     "636a8e3bf5343a4de627ca19",
-    "8b579e9f552276c2f7f9cdf1",
-    "bb5524c888290298e3aa01f8",
-    "315cb8dcf19c1210760fe87e",
-    "65705a0eaeacd57ad6e4ac0f",
-    "33905e12650a025f63cc3305",
-    "1a858789664daa6c972062e4",
-    "0126faac90ab1cb8b85e47c1",
-    "157b1a3dce1321d3ae812301",
-    "54c87ae3cb94f2b8c29196ff",
-    "c237d1914b1d99b0f6d70b95",
-    "ed5703aafb61081beb4fa4e0",
-    "45f10741ad7431fd5ce0069a",
-    "10811ecbb7103306cc689570",
-    "1fca31a9ab0d5b92c6ac232e"
+    "8b579e9f552276c2f7f9cdf1"
   ]
 }
