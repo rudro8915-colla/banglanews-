@@ -2,8 +2,11 @@
   "schemaVersion": 1,
   "category": "technology",
   "label": "প্রযুক্তি",
-  "generatedAt": "2026-12-14T10:00:14.180385Z",
+  "generatedAt": "2026-12-14T11:55:11.994528Z",
   "articleIds": [
+    "afae75dd5b5cb1884b2c7266",
+    "fb1f5a5c737da714626f8009",
+    "0380a21ca9f81ab59988be78",
     "ed52dd130331d77ca707882a",
     "60fd391624d1386ef35201ca",
     "8c1fc8706363dd7aec3e9b5d",
@@ -32,7 +35,6 @@
     "b3d9c71c071a555e28b24924",
     "86715ec2f27876d151c9bb14",
     "dba3cb9e3f6e7f3916363742",
-    "4c131ea1588b9439958f2238",
-    "0930714cdb32392a48c5348d"
+    "4c131ea1588b9439958f2238"
   ]
 }
