@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T16:08:01.417611Z",
+  "generatedAt": "2026-12-15T17:57:31.348135Z",
   "sources": [
     {
       "id": "prothomalo",
@@ -8,7 +8,7 @@
       "url": "https://www.prothomalo.com",
       "status": "ok",
       "reason": "",
-      "count": 472
+      "count": 496
     },
     {
       "id": "dailystar",
@@ -24,7 +24,7 @@
       "url": "https://www.ittefaq.com.bd",
       "status": "cached",
       "reason": "HTTPError: 403",
-      "count": 290
+      "count": 276
     },
     {
       "id": "jugantor",
@@ -62,9 +62,9 @@
       "id": "dhakatribune",
       "name": "Dhaka Tribune",
       "url": "https://www.dhakatribune.com",
-      "status": "ok",
-      "reason": "",
-      "count": 224
+      "status": "cached",
+      "reason": "HTTPError: 403",
+      "count": 211
     },
     {
       "id": "banglatribune",
@@ -80,7 +80,7 @@
       "url": "https://www.tbsnews.net",
       "status": "ok",
       "reason": "",
-      "count": 181
+      "count": 184
     },
     {
       "id": "bdnews24",
@@ -96,7 +96,7 @@
       "url": "https://www.jagonews24.com",
       "status": "ok",
       "reason": "",
-      "count": 690
+      "count": 681
     },
     {
       "id": "banglanews24",
@@ -142,9 +142,9 @@
       "id": "deshrupantor",
       "name": "দেশ রূপান্তর",
       "url": "https://www.deshrupantor.com",
-      "status": "ok",
-      "reason": "",
-      "count": 574
+      "status": "cached",
+      "reason": "HTTPError: 403",
+      "count": 552
     },
     {
       "id": "ajkerpatrika",
@@ -152,7 +152,7 @@
       "url": "https://www.ajkerpatrika.com",
       "status": "ok",
       "reason": "",
-      "count": 328
+      "count": 348
     },
     {
       "id": "kalbela",
@@ -216,7 +216,7 @@
       "url": "https://dainikpurbokone.net",
       "status": "ok",
       "reason": "",
-      "count": 7
+      "count": 8
     },
     {
       "id": "azadi",
@@ -224,7 +224,7 @@
       "url": "https://dainikazadi.net",
       "status": "ok",
       "reason": "",
-      "count": 59
+      "count": 62
     },
     {
       "id": "sylheterdak",
@@ -248,7 +248,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 132
+      "count": 139
     },
     {
       "id": "bbcbangla",
