@@ -2,9 +2,11 @@
   "schemaVersion": 1,
   "category": "international",
   "label": "আন্তর্জাতিক",
-  "generatedAt": "2026-12-15T19:21:38.330723Z",
+  "generatedAt": "2026-12-15T20:47:13.468715Z",
   "articleIds": [
     "3921734e0cd04bb4eb17e607",
+    "42f1ca628a3a083ccb73c519",
+    "252387c04106cf371a766543",
     "568b2bb7e4e84c003e7c1430",
     "26f948ceb8ca24828400835f",
     "9f6a04af6d55fba07fd23bf7",
@@ -279,7 +281,6 @@
     "44592ca676d148f16427dbd3",
     "1e977a1951f641fabc6d874c",
     "ff59cbe28d52bb5989017912",
-    "cebf18b02c3ed152af776e60",
-    "3a3fc35aebedefa6adf9eae0"
+    "cebf18b02c3ed152af776e60"
   ]
 }
