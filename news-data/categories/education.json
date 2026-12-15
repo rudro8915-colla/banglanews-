@@ -2,8 +2,15 @@
   "schemaVersion": 1,
   "category": "education",
   "label": "শিক্ষা",
-  "generatedAt": "2026-12-15T12:30:34.941179Z",
+  "generatedAt": "2026-12-15T14:25:15.871119Z",
   "articleIds": [
+    "4f6e0a1e98878d86d986de00",
+    "8506dab279c3804c3c9a2f33",
+    "f2c21e65a5e6225711d228aa",
+    "f3446a288a880021bd853071",
+    "7a5a760382a5844585d96a3c",
+    "ff26f0980bc3ad6656642fd1",
+    "20f0a6fe27c8213131482b61",
     "00c3c0c3f50d56ce3b912e64",
     "b026f406188bf5c94b17b42a",
     "abb45d07011e5a0f220cc23c",
@@ -167,19 +174,6 @@
     "e7deb681a215c3a19f220474",
     "3b5a57fc9cf03e57e32f67ae",
     "88f90d244db37ebb7b8c04b8",
-    "ec2b6ab5aa2b55f20431d4d8",
-    "aa272bba80bf55bb077aad64",
-    "71619c4c07b93be94f20523d",
-    "67cdbdb6b62342498579d2c6",
-    "32da71fca2264a2d79d4df9e",
-    "c239b3046786263b51592678",
-    "5da60f3555b7bce860203d10",
-    "1f290582079b44cdf5d679fe",
-    "2351477ab891438864e3da6e",
-    "3c38337c975f06c66ae81f27",
-    "0f0d262fcd113aaa5477fd8b",
-    "48e655134c87d8a7ea6c13e0",
-    "eeb8f3d7fdef3cea416a0242",
-    "f186443ced461045aa4de234"
+    "ec2b6ab5aa2b55f20431d4d8"
   ]
 }
