@@ -2,8 +2,18 @@
   "schemaVersion": 1,
   "category": "sports",
   "label": "খেলা",
-  "generatedAt": "2026-12-15T02:44:43.102060Z",
+  "generatedAt": "2026-12-15T04:37:04.273180Z",
   "articleIds": [
+    "622c77b127d87e9b699cc98e",
+    "e0acd477640c95fd0bb1ac21",
+    "672e0063571e6902ac50108e",
+    "81e1f6f894fbbaef953de154",
+    "b59372d576948d7b1bb01d8b",
+    "08b63955f5006aa48aac5b38",
+    "0f73c6f313d7a4c59cdd563c",
+    "31848fd3ff88b8a1546e2438",
+    "a29a02d982b13d5ba80601a2",
+    "8ed73aa39bda72d9c431fa6a",
     "75421d60688f117e361b3b1e",
     "e05763057b6b60e4ae49b916",
     "62741bd1c3ff76d5a4e8ad9c",
@@ -237,16 +247,6 @@
     "0830c4870320d6539e869d6c",
     "16ecd899e66c75d79ff9a2e2",
     "0420b40d15ab1120124fa7d1",
-    "4bece79c2a111efdd04d3f62",
-    "26b8c89104a867cd916bee0a",
-    "1908aca11860895cc617fe75",
-    "b684bed4c1e97c825811d710",
-    "97474d2be06df4d578f6cffa",
-    "695f86285cec912ede527f3f",
-    "0c92564034f4034a726a09a8",
-    "27c4fe3423fca10738e56681",
-    "cc06caeecb71ef3769daef8c",
-    "51cc0febe406d849e97483a7",
-    "5acd8fc550ed6fa6465b1a24"
+    "4bece79c2a111efdd04d3f62"
   ]
 }
