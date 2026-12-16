@@ -1,13 +1,61 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T23:05:58.075982Z",
+  "generatedAt": "2026-12-16T23:37:08.436702Z",
   "articles": [
+    {
+      "id": "712a37f080e5f45d35ad4d02",
+      "sourceId": "jagonews",
+      "sourceName": "জাগো নিউজ ২৪",
+      "title": "ডেমরায় ব্রিজের নিচে পড়েছিল বৃদ্ধের মরদেহ",
+      "description": "রাজধানীর ডেমরা থানাধীন বাঁমৈল ব্রিজের নিচে পাকা রাস্তা থেকে আব্দুল কাদের (৬৫) নামের এক ব্যক্তির মরদেহ উদ্ধার করেছে পুলিশ। বুধবার (১৬ ডিসেম্বর) মরদেহটি উদ্ধারের…",
+      "url": "https://www.jagonews24.com/national/news/1191034",
+      "canonicalUrl": "https://jagonews24.com/national/news/1191034",
+      "guid": "https://www.jagonews24.com/national/news/1191034",
+      "publishedAt": "2026-12-16T23:32:29Z",
+      "firstSeenAt": "2026-12-16T23:37:08.436702Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "1bbe3977155e8d143efcfd0bc05f6596ba5cfc13897d53ec99913c5bf1cb075d"
+    },
+    {
+      "id": "aca6318912eab40c7618063d",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "'Two-tier BBC tax' and 'Burnham's Big Call'",
+      "description": "Details of the BBC's funding plans fill the front pages of Thursday's papers.",
+      "url": "https://www.bbc.co.uk/news/articles/c6n833l3735go?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c6n833l3735go?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/news/articles/c6n833l3735go#3",
+      "publishedAt": "2026-12-16T23:23:52Z",
+      "firstSeenAt": "2026-12-16T23:37:08.436702Z",
+      "category": "international",
+      "categoryName": "আন্তর্জাতিক",
+      "isBreaking": false,
+      "contentHash": "95dd533d0431dee1ee54733f99f50700a3ad2463b49d8eef9c27addd56f539e0"
+    },
+    {
+      "id": "11b54d9386e16b5a5c4522ff",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Solid start for Humphries as flu-hit Barney beats Hayter",
+      "description": "Luke Humphries starts his bid for a second world title with a comfortable first-round victory, while Raymond van Barneveld beats Gemma Hayter and Josh Rock a s…",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/darts/articles/cw23jdx5r7npo?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo#9",
+      "publishedAt": "2026-12-16T23:22:16Z",
+      "firstSeenAt": "2026-12-16T17:33:14.084488Z",
+      "category": "sports",
+      "categoryName": "খেলা",
+      "isBreaking": false,
+      "contentHash": "258aa4aaf7740212d0410641d86c1d28d52756efca81c4e8362728b206a8e137"
+    },
     {
       "id": "d7b112700fe195843eae8a78",
       "sourceId": "bbcnews",
       "sourceName": "BBC News",
       "title": "Hearn considering offers for Matchroom Sport",
-      "description": "Eddie Hearn says offers about buying a stake in family business Matchroom Sport or a full sale of the company are being taken \"seriously\".",
+      "description": "Eddie Hearn says offers to buy a stake in family business Matchroom Sport - or complete a full purchase of the company - are being taken \"seriously\".",
       "url": "https://www.bbc.co.uk/sport/articles/c6vg22wv0eqxo?at_medium=RSS&at_campaign=rss",
       "canonicalUrl": "https://bbc.co.uk/sport/articles/c6vg22wv0eqxo?at_campaign=rss&at_medium=RSS",
       "guid": "https://www.bbc.co.uk/sport/articles/c6vg22wv0eqxo#9",
@@ -16,7 +64,23 @@
       "category": "sports",
       "categoryName": "খেলা",
       "isBreaking": false,
-      "contentHash": "2b0d6ba670e8f7d7adadf0e8cabb6fff15dfbfcd1296f797f7ad9951625af4b8"
+      "contentHash": "5fbb4f3c6c5e6e2caa94a20f2cf478eb24816c1760d8ffc3245aaab58e309ed2"
+    },
+    {
+      "id": "fdf62285c3b31f80c6802ef2",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+      "description": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/crly5ke0gx7eo?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo#1",
+      "publishedAt": "2026-12-16T22:33:13Z",
+      "firstSeenAt": "2026-12-16T23:37:08.436702Z",
+      "category": "international",
+      "categoryName": "আন্তর্জাতিক",
+      "isBreaking": false,
+      "contentHash": "b158c87bcadb578f07911a9b299c4b2f15ef38240d1281fae60c5afee74a30c1"
     },
     {
       "id": "bb6dbbcc1a11efbf527949e5",
@@ -1459,22 +1523,6 @@
       "contentHash": "0ae23733dd19711542ad8e3dc2bae395e5d19bfb89b87d6090fe3f53555a67ad"
     },
     {
-      "id": "11b54d9386e16b5a5c4522ff",
-      "sourceId": "bbcnews",
-      "sourceName": "BBC News",
-      "title": "Shock exit for Rock but Doets survives double trouble",
-      "description": "Josh Rock suffers shock exit in the first round of the World Darts Championship as Kevin Doets survives some big trouble on his doubles to go through.",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/sport/darts/articles/cw23jdx5r7npo?at_campaign=rss&at_medium=RSS",
-      "guid": "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo#9",
-      "publishedAt": "2026-12-16T17:06:55Z",
-      "firstSeenAt": "2026-12-16T17:33:14.084488Z",
-      "category": "sports",
-      "categoryName": "খেলা",
-      "isBreaking": false,
-      "contentHash": "23e9a69f12c9cc45e8bb65aed8ac9c883e21e8c7efd93da02dc2eff785bdea2c"
-    },
-    {
       "id": "3fb354c4ece0e8887086294a",
       "sourceId": "azadi",
       "sourceName": "দৈনিক আজাদী",
@@ -1495,7 +1543,7 @@
       "sourceId": "jagonews",
       "sourceName": "জাগো নিউজ ২৪",
       "title": "মানবপাচারের অভিযোগে হালুয়াঘাট সীমান্তে যুবক আটক",
-      "description": "ময়মনসিংহের হালুয়াঘাট সীমান্ত এলাকায় অভিযান চালিয়ে মানবপাচারসহ বিভিন্ন অপরাধে জড়িত থাকার অভিযোগে মো. হরমুজ আলী (৩৬) নামের এক ব্যক্তিকে আটক করেছে বর্ডার গার…",
+      "description": "মানবপাচারের অভিযোগে হালুয়াঘাট সীমান্তে যুবক আটক",
       "url": "https://www.jagonews24.com/country/news/1191019",
       "canonicalUrl": "https://jagonews24.com/country/news/1191019",
       "guid": "https://www.jagonews24.com/country/news/1191019",
@@ -1504,7 +1552,7 @@
       "category": "national",
       "categoryName": "জাতীয়",
       "isBreaking": false,
-      "contentHash": "ff902bd3b596def512a48e10647a3b460e77044b805e24d8c3dd5db1ba085e12"
+      "contentHash": "1162818600b2fac21aa492cb76c116e68e4ab1c7ecfa5d5c1bc78e1d7c445719"
     },
     {
       "id": "5b3ab3b596fa05d5aca7446c",
@@ -47953,54 +48001,6 @@
       "categoryName": "আন্তর্জাতিক",
       "isBreaking": false,
       "contentHash": "35702c1dcb00110a9d779850cdbfb24a14af0182a29efbad386c1e8bfd8daa2e"
-    },
-    {
-      "id": "76b312ef1e5a3decfa190a60",
-      "sourceId": "deshrupantor",
-      "sourceName": "দেশ রূপান্তর",
-      "title": "শিক্ষা ও প্রশিক্ষণে সহযোগিতায় বাংলাদেশ-মালদ্বীপের সমঝোতা স্মারক",
-      "description": "শিক্ষা মন্ত্রণালয় এক সংবাদ বিজ্ঞপ্তিতে এ তথ্য জানিয়েছে। বিস্তারিত",
-      "url": "https://www.deshrupantor.com/742592/%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE-%E0%A6%93-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A7%87-%E0%A6%B8%E0%A6%B9%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A6%BF%E0%A6%A4%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A7%80%E0%A6%AA%E0%A7%87%E0%A6%B0",
-      "canonicalUrl": "https://deshrupantor.com/742592/%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE-%E0%A6%93-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A7%87-%E0%A6%B8%E0%A6%B9%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A6%BF%E0%A6%A4%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A7%80%E0%A6%AA%E0%A7%87%E0%A6%B0",
-      "guid": "https://www.deshrupantor.com/742592/%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE-%E0%A6%93-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A3%E0%A7%87-%E0%A6%B8%E0%A6%B9%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A6%BF%E0%A6%A4%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A7%80%E0%A6%AA%E0%A7%87%E0%A6%B0",
-      "publishedAt": "2026-12-14T10:14:59Z",
-      "firstSeenAt": "2026-12-14T11:55:11.994528Z",
-      "category": "education",
-      "categoryName": "শিক্ষা",
-      "isBreaking": false,
-      "contentHash": "c24c8a1e1668b82eb5db7b78a0aecd020b7ada03da8a25fd2ace239c7ea687f8"
-    },
-    {
-      "id": "a18ed6b6a696ea318fe16a03",
-      "sourceId": "ittefaq",
-      "sourceName": "ইত্তেফাক",
-      "title": "ওসমান হাদি হ'ত্যা মামলায় নেই ৩০২ ধারা, বিচারকসহ ৪ জনকে হাইকোর্টের শোকজ",
-      "description": "ইনকিলাব মঞ্চের মুখপাত্র শহীদ ওসমান হাদি হত্যা মামলায় এক আসামির জামিন নামঞ্জুর করার নিম্ন আদালতের আদেশ এবং হাইকোর্টে করা জামিন আবেদনে দণ্ডবিধির ৩০২ ধারা উল্লেখ…",
-      "url": "https://www.ittefaq.com.bd/826295/%E0%A6%93%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%B9%E0%A6%BE%E0%A6%A6%E0%A6%BF-%E0%A6%B9-%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A6%AE%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%A8%E0%A7%87%E0%A6%87-%E0%A7%A9%E0%A7%A6%E0%A7%A8-%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%BE-%E0%A6%AC%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A6%B8%E0%A6%B9-%E0%A7%AA",
-      "canonicalUrl": "https://ittefaq.com.bd/826295/%E0%A6%93%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%B9%E0%A6%BE%E0%A6%A6%E0%A6%BF-%E0%A6%B9-%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A6%AE%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%A8%E0%A7%87%E0%A6%87-%E0%A7%A9%E0%A7%A6%E0%A7%A8-%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%BE-%E0%A6%AC%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A6%B8%E0%A6%B9-%E0%A7%AA",
-      "guid": "https://www.ittefaq.com.bd/826295/%E0%A6%93%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%B9%E0%A6%BE%E0%A6%A6%E0%A6%BF-%E0%A6%B9-%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A6%AE%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%A8%E0%A7%87%E0%A6%87-%E0%A7%A9%E0%A7%A6%E0%A7%A8-%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%BE-%E0%A6%AC%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A6%B8%E0%A6%B9-%E0%A7%AA",
-      "publishedAt": "2026-12-14T10:14:55Z",
-      "firstSeenAt": "2026-12-14T10:00:14.180385Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "805290ad4f94b6e65354f1d4fa4a45c7cd023ef7093fb69e32387a7d3b3ae9e8"
-    },
-    {
-      "id": "9dae55bf8dff252b794eaabc",
-      "sourceId": "deshrupantor",
-      "sourceName": "দেশ রূপান্তর",
-      "title": "হামাসের হামলা নিয়ে তদন্ত করবে আইজেনকটের সরকার",
-      "description": "২০২৩ সালের ৭ অক্টোবর হামাসের নেতৃত্বে ইসরায়েলে চালানো হামলার আগে নিরাপত্তা ব্যবস্থায় কী ধরনের ব্যর্থতা ছিল, তা তদন্তে রাষ্ট্রীয় কমিশন গঠনের অনুমোদন দিয়েছে…",
-      "url": "https://www.deshrupantor.com/742591/%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A4%E0%A6%A6%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%95%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%9C%E0%A7%87%E0%A6%A8%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0",
-      "canonicalUrl": "https://deshrupantor.com/742591/%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A4%E0%A6%A6%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%95%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%9C%E0%A7%87%E0%A6%A8%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0",
-      "guid": "https://www.deshrupantor.com/742591/%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A4%E0%A6%A6%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%95%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%86%E0%A6%87%E0%A6%9C%E0%A7%87%E0%A6%A8%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0",
-      "publishedAt": "2026-12-14T10:14:48Z",
-      "firstSeenAt": "2026-12-14T11:55:11.994528Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "070be8aa38e8345101a0ccce808129379bfccf92a2f5b27051896b4bebb3568a"
     }
   ],
   "sources": [
@@ -48026,7 +48026,7 @@
       "url": "https://www.ittefaq.com.bd",
       "status": "cached",
       "reason": "HTTPError: 403",
-      "count": 140
+      "count": 139
     },
     {
       "id": "jugantor",
@@ -48098,7 +48098,7 @@
       "url": "https://www.jagonews24.com",
       "status": "ok",
       "reason": "",
-      "count": 732
+      "count": 733
     },
     {
       "id": "banglanews24",
@@ -48146,7 +48146,7 @@
       "url": "https://www.deshrupantor.com",
       "status": "cached",
       "reason": "HTTPError: 403",
-      "count": 367
+      "count": 365
     },
     {
       "id": "ajkerpatrika",
@@ -48250,7 +48250,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 184
+      "count": 186
     },
     {
       "id": "bbcbangla",
