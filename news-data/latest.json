@@ -1,7 +1,119 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T20:40:29.331344Z",
+  "generatedAt": "2026-12-16T21:38:09.118519Z",
   "articles": [
+    {
+      "id": "16a78ed8aad4b1193213ac53",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "New BBC licence fee plan for every household set out by culture secretary",
+      "description": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+      "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cq782p35yp4ko?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko#1",
+      "publishedAt": "2026-12-16T21:27:42Z",
+      "firstSeenAt": "2026-12-16T19:38:53.586605Z",
+      "category": "international",
+      "categoryName": "আন্তর্জাতিক",
+      "isBreaking": false,
+      "contentHash": "3c979b3a79671914ca1a85640225d783d1a71c681ccca9fa63571187265be22b"
+    },
+    {
+      "id": "83bd11529245ff32541b1c25",
+      "sourceId": "prothomalo",
+      "sourceName": "প্রথম আলো",
+      "title": "ভারতে খনি বিস্ফোরণে হতাহতে বাংলাদেশের শোক",
+      "description": "বাংলাদেশ থেকে পাঠানো বার্তায়, খনির ভেতরে আটকে থাকা বা নিখোঁজ ব্যক্তিদের দ্রুত উদ্ধার এবং আহতদের দ্রুত সুস্থতা কামনা করা হয়।",
+      "url": "https://www.prothomalo.com/bangladesh/docgm4pps9",
+      "canonicalUrl": "https://prothomalo.com/bangladesh/docgm4pps9",
+      "guid": "bf01ee68-26e9-409a-917a-df3bf617076f",
+      "publishedAt": "2026-12-16T21:25:45Z",
+      "firstSeenAt": "2026-12-16T21:38:09.118519Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "8c17e6175ba5a5495decf1e7389c3cddfdb12ff392866877734766b3dd224b37"
+    },
+    {
+      "id": "9ed5d735d29821cd0de2e0bc",
+      "sourceId": "jagonews",
+      "sourceName": "জাগো নিউজ ২৪",
+      "title": "‘দুর্নীতি বিরোধী সমাজ প্রতিষ্ঠাই হোক বিজয় দিবসের অঙ্গীকার’",
+      "description": "চট্টগ্রামের পটিয়ায় মহান দিবসে শ্রদ্ধা জানিয়েছে উপজেলা দুর্নীতি প্রতিরোধ কমিটি (দুপ্রক)। ১৬ ডিসেম্বর বুধবার বিজয় দিবসের সকালে পটিয়া উপজেলা স্মৃতিসৌধে পুষ্প…",
+      "url": "https://www.jagonews24.com/national/news/1191033",
+      "canonicalUrl": "https://jagonews24.com/national/news/1191033",
+      "guid": "https://www.jagonews24.com/national/news/1191033",
+      "publishedAt": "2026-12-16T21:22:22Z",
+      "firstSeenAt": "2026-12-16T21:38:09.118519Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "1be47aed30ab6b277a507fd5b86017bd86b1cd263bed8dd121f3f4745872a0e4"
+    },
+    {
+      "id": "9dc7a35f8490b4bf64ebd7e6",
+      "sourceId": "ajkerpatrika",
+      "sourceName": "আজকের পত্রিকা",
+      "title": "আজকের নামাজের সময়সূচি: ১৭ ডিসেম্বর ২০২৬",
+      "description": "নামাজ আমাদের জীবনের এক অবিচ্ছেদ্য অংশ। একজন মুমিনের জন্য নামাজ হলো আধ্যাত্মিক প্রশান্তি ও জীবনের বরকত লাভের সর্বোত্তম মাধ্যম। প্রতিদিন সময়মতো নামাজ আদায় করা…",
+      "url": "https://www.ajkerpatrika.com/islam/ajpjob352pvro",
+      "canonicalUrl": "https://ajkerpatrika.com/islam/ajpjob352pvro",
+      "guid": "https://www.ajkerpatrika.com/islam/ajpjob352pvro",
+      "publishedAt": "2026-12-16T21:00:53Z",
+      "firstSeenAt": "2026-12-16T21:38:09.118519Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "19cf23563988ff906aa06188e267d574ef7b57c9b7ac36b1a3cb00cd245f5902"
+    },
+    {
+      "id": "3f463ce0e2a747a9ab81054c",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "description": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c6j9mkke711no?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/news/articles/c6j9mkke711no#1",
+      "publishedAt": "2026-12-16T20:46:34Z",
+      "firstSeenAt": "2026-12-16T17:33:14.084488Z",
+      "category": "international",
+      "categoryName": "আন্তর্জাতিক",
+      "isBreaking": false,
+      "contentHash": "1e548826ba8281e267a380e96f4939a648fad0a9dbcd2ab1643232941936ac7b"
+    },
+    {
+      "id": "2a2867be4a8251c859bebd52",
+      "sourceId": "prothomalo",
+      "sourceName": "প্রথম আলো",
+      "title": "রুমমেট সাজ্জাদের জবানবন্দি, ‘ক্ষোভ থেকে হাতুড়ি দিয়ে মাথায় আঘাত, পরে শ্বাসরোধে হত্যা’",
+      "description": "পরিকল্পনা অনুযায়ী হাতুড়ি দিয়ে মাথায় আঘাতের পর নাইলনের রশি দিয়ে শ্বাসরোধে এহতাশিমকে হত্যা করেন সাজ্জাদ। এরপর তাঁর মূল্যবান মালামাল নিয়ে ফ্ল্যাটে তালা দিয়…",
+      "url": "https://www.prothomalo.com/bangladesh/crime/nrzgoermpb",
+      "canonicalUrl": "https://prothomalo.com/bangladesh/crime/nrzgoermpb",
+      "guid": "32829503-4d2b-4990-b96c-59b57caad145",
+      "publishedAt": "2026-12-16T20:42:44Z",
+      "firstSeenAt": "2026-12-16T21:38:09.118519Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "8aad214dc9a4a9138d25f05fed45a4c259126d2c59d71a8eb1c7cb7492591e9e"
+    },
+    {
+      "id": "112bd7faf9b2d829c462134f",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Police drop assault investigation into MP",
+      "description": "Cameron Thomas rejoins Lib Dems as police take no further action.",
+      "url": "https://www.bbc.co.uk/news/articles/cx8dvzv938yvo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cx8dvzv938yvo?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/news/articles/cx8dvzv938yvo#5",
+      "publishedAt": "2026-12-16T20:35:21Z",
+      "firstSeenAt": "2026-12-16T21:38:09.118519Z",
+      "category": "international",
+      "categoryName": "আন্তর্জাতিক",
+      "isBreaking": false,
+      "contentHash": "0652cca2853320f8c46c492dc3f2091ed34f1d93ff95c919c898538e048a5276"
+    },
     {
       "id": "79626191702c455d54153f62",
       "sourceId": "bbcnews",
@@ -17,22 +129,6 @@
       "categoryName": "আন্তর্জাতিক",
       "isBreaking": false,
       "contentHash": "9d84558a3128ca68989222bc8119ca611282dfa4a52b0cb010cde5f005fd6982"
-    },
-    {
-      "id": "16a78ed8aad4b1193213ac53",
-      "sourceId": "bbcnews",
-      "sourceName": "BBC News",
-      "title": "New BBC licence fee plan for every household set out by culture secretary",
-      "description": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
-      "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/cq782p35yp4ko?at_campaign=rss&at_medium=RSS",
-      "guid": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko#1",
-      "publishedAt": "2026-12-16T20:13:46Z",
-      "firstSeenAt": "2026-12-16T19:38:53.586605Z",
-      "category": "international",
-      "categoryName": "আন্তর্জাতিক",
-      "isBreaking": false,
-      "contentHash": "3c979b3a79671914ca1a85640225d783d1a71c681ccca9fa63571187265be22b"
     },
     {
       "id": "7b03b20cdab85a506af56e4b",
@@ -193,22 +289,6 @@
       "categoryName": "আন্তর্জাতিক",
       "isBreaking": false,
       "contentHash": "2dcc3aceb6f300507ddcf62b18e7acf3b487c9c85cc5f664f96b9403b3d2cf6b"
-    },
-    {
-      "id": "3f463ce0e2a747a9ab81054c",
-      "sourceId": "bbcnews",
-      "sourceName": "BBC News",
-      "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
-      "description": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/c6j9mkke711no?at_campaign=rss&at_medium=RSS",
-      "guid": "https://www.bbc.co.uk/news/articles/c6j9mkke711no#1",
-      "publishedAt": "2026-12-16T19:24:43Z",
-      "firstSeenAt": "2026-12-16T17:33:14.084488Z",
-      "category": "international",
-      "categoryName": "আন্তর্জাতিক",
-      "isBreaking": false,
-      "contentHash": "21f906558e9e64a5eb30abb9f8eac60f75858354a81a7d4497c4a9e0a2cff3a0"
     },
     {
       "id": "d4cf280dbe40d874a20d9503",
@@ -689,6 +769,70 @@
       "categoryName": "প্রযুক্তি",
       "isBreaking": false,
       "contentHash": "6faabcfbdb40021568d1657d76849f7634fd8eaf8235f804299dfdf0a80a5949"
+    },
+    {
+      "id": "ec9266d76080181c1a2d9ff1",
+      "sourceId": "dailystar",
+      "sourceName": "The Daily Star",
+      "title": "Jamaat’s 1971 role a ‘monumental mistake’",
+      "description": "Jamaat-e-Islami’s support for Pakistan during the 1971 Liberation War was a “monumental mistake” for which it will continue to pay a heavy price, according to…",
+      "url": "https://www.thedailystar.net/news/politics/news/jamaats-1971-role-monumental-mistake-4362926",
+      "canonicalUrl": "https://thedailystar.net/news/politics/news/jamaats-1971-role-monumental-mistake-4362926",
+      "guid": "https://www.thedailystar.net/news/politics/news/jamaats-1971-role-monumental-mistake-4362926",
+      "publishedAt": "2026-12-16T18:00:00Z",
+      "firstSeenAt": "2026-12-16T21:38:09.118519Z",
+      "category": "politics",
+      "categoryName": "রাজনীতি",
+      "isBreaking": false,
+      "contentHash": "ff73899a13878135bca07c032e27d2fbb44f297d5c83d8f552a1c2d7f8ecdc23"
+    },
+    {
+      "id": "6baec767e59f205097c4d997",
+      "sourceId": "dailystar",
+      "sourceName": "The Daily Star",
+      "title": "Equip yourselves with knowledge, tech",
+      "description": "Prime Minister Tarique Rahman yesterday urged the younger generation to equip themselves with knowledge, science, technology, and innovation to protect Banglad…",
+      "url": "https://www.thedailystar.net/news/bangladesh/news/equip-yourselves-knowledge-tech-4362906",
+      "canonicalUrl": "https://thedailystar.net/news/bangladesh/news/equip-yourselves-knowledge-tech-4362906",
+      "guid": "https://www.thedailystar.net/news/bangladesh/news/equip-yourselves-knowledge-tech-4362906",
+      "publishedAt": "2026-12-16T18:00:00Z",
+      "firstSeenAt": "2026-12-16T21:38:09.118519Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "670b54898e316a6289762e96ced18d4659c9ca3cb78a9b1a96f49150900bc5c9"
+    },
+    {
+      "id": "64b8bf3bdee8859ca29bb465",
+      "sourceId": "dailystar",
+      "sourceName": "The Daily Star",
+      "title": "Overcrowded prisons putting inmates at risk",
+      "description": "Bangladesh authorities are depriving prisoners of adequate healthcare and proper living conditions, putting them at risk of disease and death, said the global…",
+      "url": "https://www.thedailystar.net/news/bangladesh/news/overcrowded-prisons-putting-inmates-risk-4362931",
+      "canonicalUrl": "https://thedailystar.net/news/bangladesh/news/overcrowded-prisons-putting-inmates-risk-4362931",
+      "guid": "https://www.thedailystar.net/news/bangladesh/news/overcrowded-prisons-putting-inmates-risk-4362931",
+      "publishedAt": "2026-12-16T18:00:00Z",
+      "firstSeenAt": "2026-12-16T21:38:09.118519Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "a3ad6553585020dd252c3464023167146684be2fb3502113841687e4126f7843"
+    },
+    {
+      "id": "23de6f3ae92790cbf68a2225",
+      "sourceId": "dailystar",
+      "sourceName": "The Daily Star",
+      "title": "Hijra Liberation War hero still awaits recognition",
+      "description": "To his fellow freedom fighters, he is Abdul Halim; to his family, Belal; and to his neighbours in Dhaka today, Master Rony.",
+      "url": "https://www.thedailystar.net/news/bangladesh/news/hijra-liberation-war-hero-still-awaits-recognition-4362936",
+      "canonicalUrl": "https://thedailystar.net/news/bangladesh/news/hijra-liberation-war-hero-still-awaits-recognition-4362936",
+      "guid": "https://www.thedailystar.net/news/bangladesh/news/hijra-liberation-war-hero-still-awaits-recognition-4362936",
+      "publishedAt": "2026-12-16T18:00:00Z",
+      "firstSeenAt": "2026-12-16T21:38:09.118519Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "c0bfc1d0dbcc3aeecad3fdc7c40bbb907d312cb8252a4ebb5b2412815c24c7c1"
     },
     {
       "id": "fda6856e096f212cb6949253",
@@ -1479,7 +1623,7 @@
       "sourceId": "jagonews",
       "sourceName": "জাগো নিউজ ২৪",
       "title": "বাবার মোটরসাইকেলে ফিরছিল মা-মেয়ে, পিকআপের ধাক্কায় দুজনের মৃত্যু",
-      "description": "ময়মনসিংহের গফরগাঁওয়ে মোটরসাইকেলকে পেছন থেকে পিকআপ ভ্যানের ধাক্কায় মা ও মেয়ের মৃত্যু হয়েছে। এ ঘটনায় শিশুটির বাবা আহত হয়েছেন...",
+      "description": "বাবার মোটরসাইকেলে ফিরছিল মা-মেয়ে, পিকআপের ধাক্কায় দুজনের মৃত্যু",
       "url": "https://www.jagonews24.com/country/news/1191018",
       "canonicalUrl": "https://jagonews24.com/country/news/1191018",
       "guid": "https://www.jagonews24.com/country/news/1191018",
@@ -1488,7 +1632,7 @@
       "category": "national",
       "categoryName": "জাতীয়",
       "isBreaking": false,
-      "contentHash": "319857bdba18dabbb4b8190b6f407b97267916775988feebddae7b3989dfe759"
+      "contentHash": "8c065e47a0edb4e70175ecea6499f5b6b99c50187ce0390c44cb768eb7578ffa"
     },
     {
       "id": "0b4aed9a04000bd555293f57",
@@ -47857,150 +48001,6 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "05d565a6929b36fbb39b533d5fbe99a597f9719ad083f156c4c7b380a72afd36"
-    },
-    {
-      "id": "82062643148f0a73ad31fa2a",
-      "sourceId": "dhakatribune",
-      "sourceName": "Dhaka Tribune",
-      "title": "MBBS, BDS admission test on Dec 18: What to bring and when to arrive",
-      "description": "The MBBS and BDS admission test is on December 18. Candidates must enter before 9:30am and bring a colour printout of their admit card. Details",
-      "url": "https://www.dhakatribune.com/bangladesh/education/427528/mbbs-bds-admission-test-dec-18-admit-card-checklis",
-      "canonicalUrl": "https://dhakatribune.com/bangladesh/education/427528/mbbs-bds-admission-test-dec-18-admit-card-checklis",
-      "guid": "https://www.dhakatribune.com/bangladesh/education/427528/mbbs-bds-admission-test-dec-18-admit-card-checklis",
-      "publishedAt": "2026-12-14T10:10:06Z",
-      "firstSeenAt": "2026-12-14T11:55:11.994528Z",
-      "category": "education",
-      "categoryName": "শিক্ষা",
-      "isBreaking": false,
-      "contentHash": "2cb404c53121dd4c786f063e113211c21206dd7833802177b856c26b1c590ade"
-    },
-    {
-      "id": "3c9669c8fd02dc2caaa5d467",
-      "sourceId": "tbs",
-      "sourceName": "The Business Standard",
-      "title": "Faridpur boy's death: Doctor says metal object found in right rib not bullet-like",
-      "description": "A metal object was recovered from the 12-year-old's right rib area, but forensic doctors say the cause of death will be confirmed only after radiological and v…",
-      "url": "https://www.tbsnews.net/bangladesh/faridpur-boys-death-doctor-says-metal-object-found-right-rib-not-bullet-1632926",
-      "canonicalUrl": "https://tbsnews.net/bangladesh/faridpur-boys-death-doctor-says-metal-object-found-right-rib-not-bullet-1632926",
-      "guid": "https://www.tbsnews.net/bangladesh/faridpur-boys-death-doctor-says-metal-object-found-right-rib-not-bullet-1632926",
-      "publishedAt": "2026-12-14T10:10:00Z",
-      "firstSeenAt": "2026-12-14T11:55:11.994528Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "f58915d75b0d103e04616976907956f2772655dbce851fade88e9d7fb6e9e190"
-    },
-    {
-      "id": "196cb98c8c90d7fcdd9ed1b2",
-      "sourceId": "ittefaq",
-      "sourceName": "ইত্তেফাক",
-      "title": "ইসরায়েলে নেতানিয়াহুর সমর্থকদের বিক্ষোভ, পুলিশের সঙ্গে সংঘর্ষে আটক ৩০",
-      "description": "ইসরায়েলের নতুন সরকারের বিরুদ্ধে রাজধানী তেল আবিবে বিক্ষোভ করেছেন সাবেক প্রধানমন্ত্রী বেনিয়ামিন নেতানিয়াহুর হাজারো সমর্থক। বিক্ষোভ চলাকালে পুলিশের সঙ্গে সংঘর…",
-      "url": "https://www.ittefaq.com.bd/826303/%E0%A6%87%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%B9%E0%A7%81%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8B%E0%A6%AD-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0",
-      "canonicalUrl": "https://ittefaq.com.bd/826303/%E0%A6%87%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%B9%E0%A7%81%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8B%E0%A6%AD-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0",
-      "guid": "https://www.ittefaq.com.bd/826303/%E0%A6%87%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%B9%E0%A7%81%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8B%E0%A6%AD-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0",
-      "publishedAt": "2026-12-14T10:09:39Z",
-      "firstSeenAt": "2026-12-14T11:55:11.994528Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "dcd64dc05333c249b5d6f2cbca7a31b30c9685c573ed805ade1b8b5a0d166ad1"
-    },
-    {
-      "id": "8b7f25f6d23d192bf9c3938a",
-      "sourceId": "bbcnews",
-      "sourceName": "BBC News",
-      "title": "Vasseur resigns as Ferrari team boss after difficult season",
-      "description": "Frederic Vasseur resigns as Ferrari team principal with immediate effect.",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_campaign=rss&at_medium=RSS",
-      "guid": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o#8",
-      "publishedAt": "2026-12-14T10:08:56Z",
-      "firstSeenAt": "2026-12-14T10:00:14.180385Z",
-      "category": "sports",
-      "categoryName": "খেলা",
-      "isBreaking": false,
-      "contentHash": "a64cdc79096556107cd520d0364b431fdcdde07c9144ae18a3ebd9ec30518d1c"
-    },
-    {
-      "id": "867ac6d90bd1a6aeb962492f",
-      "sourceId": "jagonews",
-      "sourceName": "জাগো নিউজ ২৪",
-      "title": "মাদারীপুর কারাগারে অসুস্থ হাজতির হাসপাতালে মৃত্যু",
-      "description": "মাদারীপুর কারাগারে অসুস্থ হাজতির হাসপাতালে মৃত্যু",
-      "url": "https://www.jagonews24.com/country/news/1190210",
-      "canonicalUrl": "https://jagonews24.com/country/news/1190210",
-      "guid": "https://www.jagonews24.com/country/news/1190210",
-      "publishedAt": "2026-12-14T10:08:45Z",
-      "firstSeenAt": "2026-12-14T11:55:11.994528Z",
-      "category": "health",
-      "categoryName": "স্বাস্থ্য",
-      "isBreaking": false,
-      "contentHash": "439cc01c54f265fd14e7f4f1e64a547a4a3d2f721a3c89d77c6fa9ddb61bcbd3"
-    },
-    {
-      "id": "3bf9b4afb6b440e5517aae68",
-      "sourceId": "deshrupantor",
-      "sourceName": "দেশ রূপান্তর",
-      "title": "হত্যাচেষ্টা মামলায় গ্রেপ্তার দেখানো হলো শাহজাহান ওমরকে",
-      "description": "গণঅভ্যুত্থানের সময় হত্যাচেষ্টার অভিযোগে করা একটি মামলায় সাবেক সংসদ সদস্য ব্যারিস্টার শাহজাহান ওমরকে গ্রেপ্তার দেখানোর আবেদন মঞ্জুর করেছেন আদালত। গত ৯ ডিসেম্ব…",
-      "url": "https://www.deshrupantor.com/742590/%E0%A6%B9%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9A%E0%A7%87%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BE-%E0%A6%AE%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A7%87%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A7%8B-%E0%A6%B9%E0%A6%B2%E0%A7%8B-%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A6%9C%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%A8",
-      "canonicalUrl": "https://deshrupantor.com/742590/%E0%A6%B9%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9A%E0%A7%87%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BE-%E0%A6%AE%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A7%87%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A7%8B-%E0%A6%B9%E0%A6%B2%E0%A7%8B-%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A6%9C%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%A8",
-      "guid": "https://www.deshrupantor.com/742590/%E0%A6%B9%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9A%E0%A7%87%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BE-%E0%A6%AE%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A7%87%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A7%8B-%E0%A6%B9%E0%A6%B2%E0%A7%8B-%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A6%9C%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%A8",
-      "publishedAt": "2026-12-14T10:07:11Z",
-      "firstSeenAt": "2026-12-14T11:55:11.994528Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "88f95bbf11e0e2ab18f689f161dee4d7f4d6827a8fef04aa9a551fec2ff67f2f"
-    },
-    {
-      "id": "61bbf746f8c0cd725f606823",
-      "sourceId": "jagonews",
-      "sourceName": "জাগো নিউজ ২৪",
-      "title": "বৃষ্টিতে পেছাতে পারে পেঁয়াজ আবাদ, বাড়বে চাষের খরচ",
-      "description": "বৃষ্টিতে পেছাতে পারে পেঁয়াজ আবাদ, বাড়বে চাষের খরচ",
-      "url": "https://www.jagonews24.com/country/news/1190209",
-      "canonicalUrl": "https://jagonews24.com/country/news/1190209",
-      "guid": "https://www.jagonews24.com/country/news/1190209",
-      "publishedAt": "2026-12-14T10:06:57Z",
-      "firstSeenAt": "2026-12-14T11:55:11.994528Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "daf095e61b0af4539e9a4f90531f6f0d3ece73f1fde301e57961d22dc24cb0fe"
-    },
-    {
-      "id": "f466fec2b30aa30b8acd411e",
-      "sourceId": "prothomalo",
-      "sourceName": "প্রথম আলো",
-      "title": "যে ছবি দেখে আজও কাঁদেন সুচন্দা, যেভাবে তৈরি হয়েছিল ‘স্টপ জেনোসাইড’",
-      "description": "একাত্তরে পাকিস্তানি হানাদার বাহিনীর গণহত্যার কথা বিশ্ববাসীকে জানাতে ক্যামেরা হাতে নিয়েছিলেন জহির রায়হান। বানিয়েছিলেন ‘স্টপ জেনোসাইড’। অথচ যুদ্ধের শেষে এসে ত…",
-      "url": "https://www.prothomalo.com/entertainment/dn71qkwz8a",
-      "canonicalUrl": "https://prothomalo.com/entertainment/dn71qkwz8a",
-      "guid": "5b884e58-be14-4653-b3fb-93694f2374ab",
-      "publishedAt": "2026-12-14T10:05:54Z",
-      "firstSeenAt": "2026-12-14T11:55:11.994528Z",
-      "category": "entertainment",
-      "categoryName": "বিনোদন",
-      "isBreaking": false,
-      "contentHash": "b069d5acc0400f3dc9c987c396f8ed97f89f4ae6b358b2d94a149ae421e46df7"
-    },
-    {
-      "id": "ccb9153033d3208a374e9a44",
-      "sourceId": "deshrupantor",
-      "sourceName": "দেশ রূপান্তর",
-      "title": "বেনাপোলে জাল ভ্রমণ করে রাজস্ব ফাঁকি, কর্মকর্তাদের জড়িত থাকার অভিযোগ",
-      "description": "দেশের বৃহত্তম স্থলবন্দর বেনাপোল আন্তর্জাতিক চেকপোস্টে ভ্রমণ করের জাল রসিদ ব্যবহার করে বছরে কোটি টাকার রাজস্ব ফাঁকির অভিযোগ উঠেছে। দীর্ঘদিন ধরে চেকপোস্টকেন্দ্রি…",
-      "url": "https://www.deshrupantor.com/742589/%E0%A6%AC%E0%A7%87%E0%A6%A8%E0%A6%BE%E0%A6%AA%E0%A7%8B%E0%A6%B2%E0%A7%87-%E0%A6%9C%E0%A6%BE%E0%A6%B2-%E0%A6%AD%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%A3-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B8%E0%A7%8D%E0%A6%AC-%E0%A6%AB%E0%A6%BE%E0%A6%81%E0%A6%95%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0",
-      "canonicalUrl": "https://deshrupantor.com/742589/%E0%A6%AC%E0%A7%87%E0%A6%A8%E0%A6%BE%E0%A6%AA%E0%A7%8B%E0%A6%B2%E0%A7%87-%E0%A6%9C%E0%A6%BE%E0%A6%B2-%E0%A6%AD%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%A3-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B8%E0%A7%8D%E0%A6%AC-%E0%A6%AB%E0%A6%BE%E0%A6%81%E0%A6%95%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0",
-      "guid": "https://www.deshrupantor.com/742589/%E0%A6%AC%E0%A7%87%E0%A6%A8%E0%A6%BE%E0%A6%AA%E0%A7%8B%E0%A6%B2%E0%A7%87-%E0%A6%9C%E0%A6%BE%E0%A6%B2-%E0%A6%AD%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%A3-%E0%A6%95%E0%A6%B0%E0%A7%87-%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B8%E0%A7%8D%E0%A6%AC-%E0%A6%AB%E0%A6%BE%E0%A6%81%E0%A6%95%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0",
-      "publishedAt": "2026-12-14T10:05:46Z",
-      "firstSeenAt": "2026-12-14T11:55:11.994528Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "eb6e911bb7c4b4f913963681baf7eb797ac3c21a2e57f35f4f7dfa498c09ff99"
     }
   ],
   "sources": [
@@ -48010,7 +48010,7 @@
       "url": "https://www.prothomalo.com",
       "status": "ok",
       "reason": "",
-      "count": 603
+      "count": 604
     },
     {
       "id": "dailystar",
@@ -48018,7 +48018,7 @@
       "url": "https://www.thedailystar.net",
       "status": "ok",
       "reason": "",
-      "count": 40
+      "count": 44
     },
     {
       "id": "ittefaq",
@@ -48026,7 +48026,7 @@
       "url": "https://www.ittefaq.com.bd",
       "status": "cached",
       "reason": "HTTPError: 403",
-      "count": 141
+      "count": 140
     },
     {
       "id": "jugantor",
@@ -48066,7 +48066,7 @@
       "url": "https://www.dhakatribune.com",
       "status": "cached",
       "reason": "HTTPError: 403",
-      "count": 154
+      "count": 153
     },
     {
       "id": "banglatribune",
@@ -48082,7 +48082,7 @@
       "url": "https://www.tbsnews.net",
       "status": "ok",
       "reason": "",
-      "count": 208
+      "count": 207
     },
     {
       "id": "bdnews24",
@@ -48098,7 +48098,7 @@
       "url": "https://www.jagonews24.com",
       "status": "ok",
       "reason": "",
-      "count": 735
+      "count": 734
     },
     {
       "id": "banglanews24",
@@ -48146,7 +48146,7 @@
       "url": "https://www.deshrupantor.com",
       "status": "cached",
       "reason": "HTTPError: 403",
-      "count": 370
+      "count": 368
     },
     {
       "id": "ajkerpatrika",
@@ -48154,7 +48154,7 @@
       "url": "https://www.ajkerpatrika.com",
       "status": "ok",
       "reason": "",
-      "count": 469
+      "count": 470
     },
     {
       "id": "kalbela",
