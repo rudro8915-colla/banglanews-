@@ -1,7 +1,23 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T21:38:09.118519Z",
+  "generatedAt": "2026-12-16T22:34:50.280044Z",
   "articles": [
+    {
+      "id": "bb6dbbcc1a11efbf527949e5",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+      "description": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+      "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cwjd7m7kyke9o?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o#1",
+      "publishedAt": "2026-12-16T22:31:12Z",
+      "firstSeenAt": "2026-12-16T22:34:50.280044Z",
+      "category": "international",
+      "categoryName": "আন্তর্জাতিক",
+      "isBreaking": false,
+      "contentHash": "d890e2e73a0df718239143d41c90c25f1e5c4a653f0795d7cfcc5dfb4939b984"
+    },
     {
       "id": "16a78ed8aad4b1193213ac53",
       "sourceId": "bbcnews",
@@ -3002,7 +3018,7 @@
       "description": "Fast-track compulsory purchase orders will form part of Andy Burnham's 10-year plan, due to be published on Thursday.",
       "url": "https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo?at_medium=RSS&at_campaign=rss",
       "canonicalUrl": "https://bbc.co.uk/news/articles/c6m2ldj30rmwo?at_campaign=rss&at_medium=RSS",
-      "guid": "https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo#1",
+      "guid": "https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo#5",
       "publishedAt": "2026-12-16T14:34:08Z",
       "firstSeenAt": "2026-12-16T12:51:17.716314Z",
       "category": "international",
@@ -47985,22 +48001,6 @@
       "categoryName": "বিনোদন",
       "isBreaking": false,
       "contentHash": "ea0899f4325a313063cb47e5e3988562a0eaa17b2696706fd59dd40f1ee78d6e"
-    },
-    {
-      "id": "597e68f277d5663e5de2bd33",
-      "sourceId": "deshrupantor",
-      "sourceName": "দেশ রূপান্তর",
-      "title": "চট্টগ্রাম-৬ আসনের এমপি গিয়াস উদ্দিনের বাড়িতে গুলিবর্ষণ",
-      "description": "বিষয়টি নিশ্চিত করে চট্টগ্রাম জেলা পুলিশ সুপার মাসুদ আলম বলেন, ‘রাউজানে গিয়াস উদ্দিন কাদের চৌধুরীর গ্রামের বাড়িতে তিনটি মোটরসাইকেলে এসে ছয় থেকে সাতটি ছররা গ…",
-      "url": "https://www.deshrupantor.com/742552/%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A7%AC-%E0%A6%86%E0%A6%B8%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF-%E0%A6%97%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%B8-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF",
-      "canonicalUrl": "https://deshrupantor.com/742552/%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A7%AC-%E0%A6%86%E0%A6%B8%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF-%E0%A6%97%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%B8-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF",
-      "guid": "https://www.deshrupantor.com/742552/%E0%A6%9A%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A7%AC-%E0%A6%86%E0%A6%B8%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF-%E0%A6%97%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%B8-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF",
-      "publishedAt": "2026-12-14T10:10:08Z",
-      "firstSeenAt": "2026-12-14T07:34:49.100773Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "05d565a6929b36fbb39b533d5fbe99a597f9719ad083f156c4c7b380a72afd36"
     }
   ],
   "sources": [
@@ -48146,7 +48146,7 @@
       "url": "https://www.deshrupantor.com",
       "status": "cached",
       "reason": "HTTPError: 403",
-      "count": 368
+      "count": 367
     },
     {
       "id": "ajkerpatrika",
@@ -48250,7 +48250,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 182
+      "count": 183
     },
     {
       "id": "bbcbangla",
