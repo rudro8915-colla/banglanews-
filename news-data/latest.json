@@ -1,7 +1,23 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T22:34:50.280044Z",
+  "generatedAt": "2026-12-16T23:05:58.075982Z",
   "articles": [
+    {
+      "id": "d7b112700fe195843eae8a78",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Hearn considering offers for Matchroom Sport",
+      "description": "Eddie Hearn says offers about buying a stake in family business Matchroom Sport or a full sale of the company are being taken \"seriously\".",
+      "url": "https://www.bbc.co.uk/sport/articles/c6vg22wv0eqxo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/articles/c6vg22wv0eqxo?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/sport/articles/c6vg22wv0eqxo#9",
+      "publishedAt": "2026-12-16T22:52:08Z",
+      "firstSeenAt": "2026-12-16T23:05:58.075982Z",
+      "category": "sports",
+      "categoryName": "খেলা",
+      "isBreaking": false,
+      "contentHash": "2b0d6ba670e8f7d7adadf0e8cabb6fff15dfbfcd1296f797f7ad9951625af4b8"
+    },
     {
       "id": "bb6dbbcc1a11efbf527949e5",
       "sourceId": "bbcnews",
@@ -785,6 +801,22 @@
       "categoryName": "প্রযুক্তি",
       "isBreaking": false,
       "contentHash": "6faabcfbdb40021568d1657d76849f7634fd8eaf8235f804299dfdf0a80a5949"
+    },
+    {
+      "id": "ff287ba435dbc8b2cbd4f29f",
+      "sourceId": "dailystar",
+      "sourceName": "The Daily Star",
+      "title": "Dhaka, Malé aim for $50m bilateral trade",
+      "description": "Bangladesh and the Maldives have agreed to increase bilateral trade from around $10 million to $50 million over the next five years and strengthen cooperation…",
+      "url": "https://www.thedailystar.net/news/bangladesh/diplomacy/news/dhaka-male-aim-50m-bilateral-trade-4362986",
+      "canonicalUrl": "https://thedailystar.net/news/bangladesh/diplomacy/news/dhaka-male-aim-50m-bilateral-trade-4362986",
+      "guid": "https://www.thedailystar.net/news/bangladesh/diplomacy/news/dhaka-male-aim-50m-bilateral-trade-4362986",
+      "publishedAt": "2026-12-16T18:00:00Z",
+      "firstSeenAt": "2026-12-16T23:05:58.075982Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "07e98692b21c1f985f04423168d5fd32cc083bfe5436d311b9f02f10385f5b72"
     },
     {
       "id": "ec9266d76080181c1a2d9ff1",
@@ -47969,38 +48001,6 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "070be8aa38e8345101a0ccce808129379bfccf92a2f5b27051896b4bebb3568a"
-    },
-    {
-      "id": "51f3c8e549a1bf7dd87649dd",
-      "sourceId": "jagonews",
-      "sourceName": "জাগো নিউজ ২৪",
-      "title": "চিফ প্রসিকিউটরের কার্যালয়ে স্থাপন করা হলো পবিত্র কালেমা তাইয়্যেবা",
-      "description": "চিফ প্রসিকিউটরের কার্যালয়ে স্থাপন করা হলো পবিত্র কালেমা তাইয়্যেবা",
-      "url": "https://www.jagonews24.com/law-courts/news/1190212",
-      "canonicalUrl": "https://jagonews24.com/law-courts/news/1190212",
-      "guid": "https://www.jagonews24.com/law-courts/news/1190212",
-      "publishedAt": "2026-12-14T10:13:45Z",
-      "firstSeenAt": "2026-12-14T11:55:11.994528Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "09baca4268844f53fd98cce5c4ddb53a51df16059c8c66954d49b39a5ec9c8fd"
-    },
-    {
-      "id": "ed1b968e653d80c5e39b135a",
-      "sourceId": "jagonews",
-      "sourceName": "জাগো নিউজ ২৪",
-      "title": "২০০ কোটি ভিউ পাওয়া ‘দার-এ-নিজাত’ এবার আসছে সিনেমা হলে",
-      "description": "২০০ কোটি ভিউ পাওয়া ‘দার-এ-নিজাত’ এবার আসছে সিনেমা হলে",
-      "url": "https://www.jagonews24.com/entertainment/news/1190211",
-      "canonicalUrl": "https://jagonews24.com/entertainment/news/1190211",
-      "guid": "https://www.jagonews24.com/entertainment/news/1190211",
-      "publishedAt": "2026-12-14T10:13:25Z",
-      "firstSeenAt": "2026-12-14T11:55:11.994528Z",
-      "category": "entertainment",
-      "categoryName": "বিনোদন",
-      "isBreaking": false,
-      "contentHash": "ea0899f4325a313063cb47e5e3988562a0eaa17b2696706fd59dd40f1ee78d6e"
     }
   ],
   "sources": [
@@ -48018,7 +48018,7 @@
       "url": "https://www.thedailystar.net",
       "status": "ok",
       "reason": "",
-      "count": 44
+      "count": 45
     },
     {
       "id": "ittefaq",
@@ -48098,7 +48098,7 @@
       "url": "https://www.jagonews24.com",
       "status": "ok",
       "reason": "",
-      "count": 734
+      "count": 732
     },
     {
       "id": "banglanews24",
@@ -48250,7 +48250,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 183
+      "count": 184
     },
     {
       "id": "bbcbangla",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T22:34:50.280044Z",
+  "generatedAt": "2026-12-16T23:05:58.075982Z",
   "sources": [
     {
       "id": "prothomalo",
@@ -16,7 +16,7 @@
       "url": "https://www.thedailystar.net",
       "status": "ok",
       "reason": "",
-      "count": 44
+      "count": 45
     },
     {
       "id": "ittefaq",
@@ -96,7 +96,7 @@
       "url": "https://www.jagonews24.com",
       "status": "ok",
       "reason": "",
-      "count": 734
+      "count": 732
     },
     {
       "id": "banglanews24",
@@ -248,7 +248,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 183
+      "count": 184
     },
     {
       "id": "bbcbangla",
