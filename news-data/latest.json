@@ -1,7 +1,87 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T20:37:50.968494Z",
+  "generatedAt": "2026-12-17T21:37:56.986472Z",
   "articles": [
+    {
+      "id": "77dda588540b06fd264190c1",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "US Commerce Secretary faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "description": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c5dj11rl8jz9o?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o#5",
+      "publishedAt": "2026-12-17T21:20:29Z",
+      "firstSeenAt": "2026-12-17T19:40:39.968960Z",
+      "category": "international",
+      "categoryName": "আন্তর্জাতিক",
+      "isBreaking": false,
+      "contentHash": "67087de7cc6a658041640c0d6f31590eee94c81d90e4ba8b64e670a742720330"
+    },
+    {
+      "id": "c8affce699feea646e583096",
+      "sourceId": "jagonews",
+      "sourceName": "জাগো নিউজ ২৪",
+      "title": "কুলাউড়ায় নিখোঁজের চারদিন পর ডোবায় মিলল কিশোরের মরদেহ",
+      "description": "মৌলভীবাজারের কুলাউড়ায় নিখোঁজের চারদিন পর হাকালুকি হাওরপারের একটি ডোবা থেকে দেলোয়ার হোসেন (১৩) নামে এক কিশোরের মরদেহ উদ্ধার করেছে পুলিশ।",
+      "url": "https://www.jagonews24.com/country/news/1191324",
+      "canonicalUrl": "https://jagonews24.com/country/news/1191324",
+      "guid": "https://www.jagonews24.com/country/news/1191324",
+      "publishedAt": "2026-12-17T21:08:15Z",
+      "firstSeenAt": "2026-12-17T21:37:56.986472Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "3a8a0a4bf7831626816c5d82186bbebde71709dfc57a7681e0cb49fffd4783d3"
+    },
+    {
+      "id": "d7b837acba1c7c1b919cb0af",
+      "sourceId": "ajkerpatrika",
+      "sourceName": "আজকের পত্রিকা",
+      "title": "আজকের নামাজের সময়সূচি: ১৮ ডিসেম্বর ২০২৬",
+      "description": "নামাজ আমাদের জীবনের এক অবিচ্ছেদ্য অংশ। একজন মুমিনের জন্য নামাজ হলো আধ্যাত্মিক প্রশান্তি ও জীবনের বরকত লাভের সর্বোত্তম মাধ্যম। প্রতিদিন সময়মতো নামাজ আদায় করা…",
+      "url": "https://www.ajkerpatrika.com/islam/ajp5s5pq4lsqy",
+      "canonicalUrl": "https://ajkerpatrika.com/islam/ajp5s5pq4lsqy",
+      "guid": "https://www.ajkerpatrika.com/islam/ajp5s5pq4lsqy",
+      "publishedAt": "2026-12-17T21:00:48Z",
+      "firstSeenAt": "2026-12-17T21:37:56.986472Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "2e40abeadfac864bf57f5a478eec0189e090ce9a8c232d55ff9ae58c118fcafa"
+    },
+    {
+      "id": "c7afcd400caed4cb882e7a7d",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+      "description": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c50mddrpy3j4o?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o#1",
+      "publishedAt": "2026-12-17T20:47:12Z",
+      "firstSeenAt": "2026-12-17T20:37:50.968494Z",
+      "category": "international",
+      "categoryName": "আন্তর্জাতিক",
+      "isBreaking": false,
+      "contentHash": "80450cb7fced2c3e1ad69162613cf24638c6209b9e3374257feea0cfb3708d38"
+    },
+    {
+      "id": "3e1b0505b19ff437542f7d4d",
+      "sourceId": "prothomalo",
+      "sourceName": "প্রথম আলো",
+      "title": "বই নিয়ে তারুণ্যের উৎসব",
+      "description": "রাজধানীর বিভিন্ন বেসরকারি বিশ্ববিদ্যালয় ও কলেজের শিক্ষার্থীদের নিয়ে আনন্দঘন পরিবেশে অনুষ্ঠিত হয়েছে বইমেলার উদ্বোধনী পর্ব।",
+      "url": "https://www.prothomalo.com/bangladesh/capital/liyoqbx5eq",
+      "canonicalUrl": "https://prothomalo.com/bangladesh/capital/liyoqbx5eq",
+      "guid": "cb358bb1-d9bf-45bc-abd9-030c7924c3b9",
+      "publishedAt": "2026-12-17T20:38:25Z",
+      "firstSeenAt": "2026-12-17T21:37:56.986472Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "49456001f12a8ff857dc69ef553f380c445b9150c672230e4d1bb5fb0757817e"
+    },
     {
       "id": "945c9b865b7c6ee7bf23ab2e",
       "sourceId": "bbcnews",
@@ -86,7 +166,7 @@
       "id": "e04f0d6978d0ee0dc9c95f60",
       "sourceId": "prothomalo",
       "sourceName": "প্রথম আলো",
-      "title": "‘ছেলেটাকে একবার জড়ায় ধরতে পারলাম না, দেশে ফিরে শুধু ছেলের লাশটা দেখলাম’",
+      "title": "জন্মের পর কোলেও নিতে পারেননি বাবা, দেশে ফিরলেন ছেলের লাশ দাফনের জন্য",
       "description": "হাম ও হাম–পরবর্তী জটিলতায় পাঁচ মাস বয়সী সন্তানের মৃত্যুতে বেদনার কথা জানিয়েছেন ওমানপ্রবাসী বাবা, যিনি ছেলেকে ছুঁয়ে দেখার আগেই তাকে হারিয়ে ফেলেছেন।",
       "url": "https://www.prothomalo.com/bangladesh/y77rlxz554",
       "canonicalUrl": "https://prothomalo.com/bangladesh/y77rlxz554",
@@ -96,7 +176,7 @@
       "category": "national",
       "categoryName": "জাতীয়",
       "isBreaking": false,
-      "contentHash": "b9134bcbbf92d81d2cf39f74e98ea308cbe418b98650027caf86fbc81fed0013"
+      "contentHash": "f916e7cc6f840a03b40ba3d15c0226a7c3a38299320349c9fa0364bba9b71ae2"
     },
     {
       "id": "bd42a5bb0a4b60797a34ed73",
@@ -227,22 +307,6 @@
       "contentHash": "9e5475be14b29ee40b692b07219d46c463aea19ce1bf64fcd90125832ea600dc"
     },
     {
-      "id": "77dda588540b06fd264190c1",
-      "sourceId": "bbcnews",
-      "sourceName": "BBC News",
-      "title": "US Commerce Secretary faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "description": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/c5dj11rl8jz9o?at_campaign=rss&at_medium=RSS",
-      "guid": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o#5",
-      "publishedAt": "2026-12-17T19:29:17Z",
-      "firstSeenAt": "2026-12-17T19:40:39.968960Z",
-      "category": "international",
-      "categoryName": "আন্তর্জাতিক",
-      "isBreaking": false,
-      "contentHash": "67087de7cc6a658041640c0d6f31590eee94c81d90e4ba8b64e670a742720330"
-    },
-    {
       "id": "26fe01b56b7402c1008321dc",
       "sourceId": "prothomalo",
       "sourceName": "প্রথম আলো",
@@ -266,7 +330,7 @@
       "description": "British equestrian stars tell BBC Sport they are \"worried\" that the sport's disciplines have missed out on an automatic spot at the Brisbane 2032 Olympics.",
       "url": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_medium=RSS&at_campaign=rss",
       "canonicalUrl": "https://bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_campaign=rss&at_medium=RSS",
-      "guid": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno#5",
+      "guid": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno#1",
       "publishedAt": "2026-12-17T19:25:59Z",
       "firstSeenAt": "2026-12-17T19:40:39.968960Z",
       "category": "sports",
@@ -435,6 +499,22 @@
       "contentHash": "eade264a1e098d866377daa43ffcb443cc1bac8509d6538162cdc5c8d03a8b1f"
     },
     {
+      "id": "b50307213e4f006a666ed36f",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Olympic gold medallist Dixon dies aged 91",
+      "description": "Winter Olympic gold medallist Robin Dixon, known as Lord Glentoran, dies aged 91.",
+      "url": "https://www.bbc.co.uk/sport/articles/c84gnnv3925lo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/articles/c84gnnv3925lo?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/sport/articles/c84gnnv3925lo#9",
+      "publishedAt": "2026-12-17T18:56:31Z",
+      "firstSeenAt": "2026-12-17T21:37:56.986472Z",
+      "category": "sports",
+      "categoryName": "খেলা",
+      "isBreaking": false,
+      "contentHash": "00ebfe9ef01643b9f47ebc338e2608f5fdb34b23bb5313138489704cb44b64df"
+    },
+    {
       "id": "01019e62600f304c8da7d8cc",
       "sourceId": "jagonews",
       "sourceName": "জাগো নিউজ ২৪",
@@ -513,22 +593,6 @@
       "categoryName": "আন্তর্জাতিক",
       "isBreaking": false,
       "contentHash": "b0cc8c254ab5901c19b219f5fa430ddb2415548d60568a16f37c7fc47e187eef"
-    },
-    {
-      "id": "c7afcd400caed4cb882e7a7d",
-      "sourceId": "bbcnews",
-      "sourceName": "BBC News",
-      "title": "Burnham promises to scrap Lords in policy-packed 10-year plan",
-      "description": "The PM says he is confident he can address concerns raised by the Palace about plans to replace the Lords with an elected senate.",
-      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/c50mddrpy3j4o?at_campaign=rss&at_medium=RSS",
-      "guid": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o#1",
-      "publishedAt": "2026-12-17T18:41:42Z",
-      "firstSeenAt": "2026-12-17T20:37:50.968494Z",
-      "category": "international",
-      "categoryName": "আন্তর্জাতিক",
-      "isBreaking": false,
-      "contentHash": "c56c15c0dee767b5ab8d437140312be890ba7ec4866f3bb589fafc20c588d48d"
     },
     {
       "id": "b36ff50f8f3c001cfa781092",
@@ -801,6 +865,54 @@
       "categoryName": "আন্তর্জাতিক",
       "isBreaking": false,
       "contentHash": "7edf71a962c9dd57c79d5dd1158b59d9ccbabcb4c54116181ce72afff47bdef1"
+    },
+    {
+      "id": "a6ba5d34d67fca6fa5536d02",
+      "sourceId": "dailystar",
+      "sourceName": "The Daily Star",
+      "title": "Role of NGOs in promoting RTI Act remains limited",
+      "description": "NGOs in Bangladesh need to strengthen compliance with the Right to Information (RTI) Act, 2009, within their organisations and play a more active role in raisi…",
+      "url": "https://www.thedailystar.net/news/bangladesh/rights/news/role-ngos-promoting-rti-act-remains-limited-4363746",
+      "canonicalUrl": "https://thedailystar.net/news/bangladesh/rights/news/role-ngos-promoting-rti-act-remains-limited-4363746",
+      "guid": "https://www.thedailystar.net/news/bangladesh/rights/news/role-ngos-promoting-rti-act-remains-limited-4363746",
+      "publishedAt": "2026-12-17T18:00:00Z",
+      "firstSeenAt": "2026-12-17T21:37:56.986472Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "a195d6a77d585ce1288ff63d858cce194ee718a61e52a5c14dc34bbd1e72fadb"
+    },
+    {
+      "id": "586b30677f92801908b84337",
+      "sourceId": "dailystar",
+      "sourceName": "The Daily Star",
+      "title": "Star journo Jamil Khan gets BRAC migration award",
+      "description": "Mohammad Jamil Khan, head of the crime desk at The Daily Star, has won third prize in the national daily category of BRAC’s 11th Migration Media Award.",
+      "url": "https://www.thedailystar.net/news/bangladesh/news/star-journo-jamil-khan-gets-brac-migration-award-4363756",
+      "canonicalUrl": "https://thedailystar.net/news/bangladesh/news/star-journo-jamil-khan-gets-brac-migration-award-4363756",
+      "guid": "https://www.thedailystar.net/news/bangladesh/news/star-journo-jamil-khan-gets-brac-migration-award-4363756",
+      "publishedAt": "2026-12-17T18:00:00Z",
+      "firstSeenAt": "2026-12-17T21:37:56.986472Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "6afe552785d47adf6637970b6587cb1a56969ffb46e8a8231b4dd45782232882"
+    },
+    {
+      "id": "247a2d91c5d7ca19913d417b",
+      "sourceId": "dailystar",
+      "sourceName": "The Daily Star",
+      "title": "Protect Liberation War heritage, uphold history",
+      "description": "Forty-one eminent citizens have urged the government to preserve Liberation War memorials, sculptures, historical sites and buildings impartially, free from po…",
+      "url": "https://www.thedailystar.net/news/bangladesh/news/protect-liberation-war-heritage-uphold-history-4363751",
+      "canonicalUrl": "https://thedailystar.net/news/bangladesh/news/protect-liberation-war-heritage-uphold-history-4363751",
+      "guid": "https://www.thedailystar.net/news/bangladesh/news/protect-liberation-war-heritage-uphold-history-4363751",
+      "publishedAt": "2026-12-17T18:00:00Z",
+      "firstSeenAt": "2026-12-17T21:37:56.986472Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "97c12a434b19ac49ab7c75900044eb6743c7680d84e08b82ebf80db27335d6bc"
     },
     {
       "id": "f9edce6a1b3e5f08d74215b2",
@@ -1959,7 +2071,7 @@
       "sourceId": "jagonews",
       "sourceName": "জাগো নিউজ ২৪",
       "title": "বিষ প্রয়োগে ইউক্রেনীয় সেনাদের হত্যা করতে কিশোরীদের ব্যবহার করছে রাশিয়া",
-      "description": "ইউক্রেনের পুলিশ দাবি করেছে, সামাজিক যোগাযোগমাধ্যম ও ডেটিং অ্যাপের মাধ্যমে অপ্রাপ্তবয়স্ক মেয়েদের সঙ্গে ঘনিষ্ঠ সম্পর্ক তৈরি করার পরে তাদের দিয়ে ইউক্রেনীয় সেন…",
+      "description": "বিষ প্রয়োগে ইউক্রেনীয় সেনাদের হত্যা করতে কিশোরীদের ব্যবহার করছে রাশিয়া",
       "url": "https://www.jagonews24.com/international/news/1191309",
       "canonicalUrl": "https://jagonews24.com/international/news/1191309",
       "guid": "https://www.jagonews24.com/international/news/1191309",
@@ -1968,7 +2080,7 @@
       "category": "international",
       "categoryName": "আন্তর্জাতিক",
       "isBreaking": false,
-      "contentHash": "97342d404ba34f9faf9d15bfe573bb863f70ad39791a024d28f04ac29c71075a"
+      "contentHash": "31f09585e1edad5c02d58fca688d1f8c6fd823af09607bc69483883d604b5785"
     },
     {
       "id": "09a00e80e95eae4c3abd5178",
@@ -2442,7 +2554,7 @@
       "description": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
       "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
       "canonicalUrl": "https://bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_campaign=rss&at_medium=RSS",
-      "guid": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o#1",
+      "guid": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o#5",
       "publishedAt": "2026-12-17T15:34:08Z",
       "firstSeenAt": "2026-12-17T01:51:43.388635Z",
       "category": "international",
@@ -47889,118 +48001,6 @@
       "categoryName": "অর্থনীতি",
       "isBreaking": false,
       "contentHash": "ec84e09c08827482d65d1b41fa41339bebf2c1699b380a2507c2369a05a51cdf"
-    },
-    {
-      "id": "95139a01597e10bae9e3a199",
-      "sourceId": "bbcnews",
-      "sourceName": "BBC News",
-      "title": "Guterres laments deepening conflict and division in farewell to United Nations",
-      "description": "There is still no successor for the Secretary General, who leaves the role at the end of this month.",
-      "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/c615e85zzq7lo?at_campaign=rss&at_medium=RSS",
-      "guid": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo#4",
-      "publishedAt": "2026-12-15T02:18:29Z",
-      "firstSeenAt": "2026-12-15T04:37:04.273180Z",
-      "category": "international",
-      "categoryName": "আন্তর্জাতিক",
-      "isBreaking": false,
-      "contentHash": "032042b7f9b833d257e11774828bb05e98fd613c4f0262c7ee9d135fca3b9ad5"
-    },
-    {
-      "id": "41e6cef040bdc5d7ce28f07d",
-      "sourceId": "prothomalo",
-      "sourceName": "প্রথম আলো",
-      "title": "হ্যারি পটারের প্রকাশককে ৭২ লাখ পাউন্ড ক্ষতিপূরণ দিল অ্যানথ্রপিক",
-      "description": "এআই মডেল প্রশিক্ষণে অনুমতি ছাড়া বই ব্যবহারের অভিযোগে যুক্তরাষ্ট্রের প্রযুক্তিপ্রতিষ্ঠান অ্যানথ্রপিকের কাছ থেকে প্রথম দফায় ৭২ লাখ পাউন্ড (৯৩ লাখ ডলার) ক্ষতিপূ…",
-      "url": "https://www.prothomalo.com/onnoalo/books/wx0w9ej424",
-      "canonicalUrl": "https://prothomalo.com/onnoalo/books/wx0w9ej424",
-      "guid": "7cbc9393-8e81-4346-9e6f-31d6830eb194",
-      "publishedAt": "2026-12-15T02:16:00Z",
-      "firstSeenAt": "2026-12-15T02:44:43.102060Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "b4aa4147f6d785faffbb31ace858852cd6c9110aa0539200793b4e7ca4f3f547"
-    },
-    {
-      "id": "6ac7366fc26bdb8a903fbd20",
-      "sourceId": "ajkerpatrika",
-      "sourceName": "আজকের পত্রিকা",
-      "title": "লেবুতে জাহিদের সাফল্য",
-      "description": "এ বছর স্ট্যান্ডার্ড চার্টার্ড-চ্যানেল আই অ্যাগ্রো অ্যাওয়ার্ডে সেরা কৃষক পুরুষ ক্যাটাগরিতে পুরস্কৃত হয়েছেন ভালুকার জাহিদ হাসান। লেবু চাষ ও লেবুর চারা তৈরি করে…",
-      "url": "https://www.ajkerpatrika.com/op-ed/column/ajpmh9gllq3fw",
-      "canonicalUrl": "https://ajkerpatrika.com/op-ed/column/ajpmh9gllq3fw",
-      "guid": "https://www.ajkerpatrika.com/op-ed/column/ajpmh9gllq3fw",
-      "publishedAt": "2026-12-15T02:15:52Z",
-      "firstSeenAt": "2026-12-15T02:44:43.102060Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "398925ec27007820b7d935a46cf120f83ee508221c0407579e47c3e9acb4b718"
-    },
-    {
-      "id": "a2e740b81f7d1a04b06fa4d3",
-      "sourceId": "ajkerpatrika",
-      "sourceName": "আজকের পত্রিকা",
-      "title": "হেলিকপ্টার",
-      "description": "দ্বিতীয় বিশ্বযুদ্ধে জাপানের হিরোশিমা ও নাগাসাকিতে যে পারমাণবিক বোমা বিস্ফোরণ করা হয়েছিল, সেগুলো আকাশপথে বহন করেছিল মার্কিন বোমারু বিমান। ১২ ডিসেম্বর ফরিদপুরে…",
-      "url": "https://www.ajkerpatrika.com/op-ed/editorial/ajp866bnmv0l8",
-      "canonicalUrl": "https://ajkerpatrika.com/op-ed/editorial/ajp866bnmv0l8",
-      "guid": "https://www.ajkerpatrika.com/op-ed/editorial/ajp866bnmv0l8",
-      "publishedAt": "2026-12-15T02:12:44Z",
-      "firstSeenAt": "2026-12-15T02:44:43.102060Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "dda767144bde81572f107527fe0c3ea566db105adb7b906a30afdd3f255eaab1"
-    },
-    {
-      "id": "86a901b7fe3fb2278a461a27",
-      "sourceId": "deshrupantor",
-      "sourceName": "দেশ রূপান্তর",
-      "title": "যুদ্ধের ক্ষত বয়ে চলা মুখ",
-      "description": "কিছু ছবি আছে, যাদের সামনে শব্দেরা নতজানু হয়ে পড়ে। সেখানে সংলাপ নেই; আছে কয়েকটি মুখ, আর তাদের ভেতর জমে থাকা অসহনীয় নীরবতা। ১৯৭১ সালের ডিসেম্বর। চারদিকে তখনো…",
-      "url": "https://www.deshrupantor.com/742725/%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4-%E0%A6%AC%E0%A7%9F%E0%A7%87-%E0%A6%9A%E0%A6%B2%E0%A6%BE-%E0%A6%AE%E0%A7%81%E0%A6%96",
-      "canonicalUrl": "https://deshrupantor.com/742725/%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4-%E0%A6%AC%E0%A7%9F%E0%A7%87-%E0%A6%9A%E0%A6%B2%E0%A6%BE-%E0%A6%AE%E0%A7%81%E0%A6%96",
-      "guid": "https://www.deshrupantor.com/742725/%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4-%E0%A6%AC%E0%A7%9F%E0%A7%87-%E0%A6%9A%E0%A6%B2%E0%A6%BE-%E0%A6%AE%E0%A7%81%E0%A6%96",
-      "publishedAt": "2026-12-15T02:11:22Z",
-      "firstSeenAt": "2026-12-15T00:46:11.688436Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "308bcbb35ca5e59634634676b9db5a3108c0ec23e7c1062bfe405c188eb95ca9"
-    },
-    {
-      "id": "dc91db0c75853ae13a6574b2",
-      "sourceId": "deshrupantor",
-      "sourceName": "দেশ রূপান্তর",
-      "title": "দ্রুত সময়ে সমঝোতায় পৌঁছাতে চায় সরকার",
-      "description": "বাংলাদেশের রপ্তানি বাজার সম্প্রসারণ ও এলডিসি উত্তরণ-পরবর্তী বাণিজ্য সুবিধা ধরে রাখতে ইউরোপীয় ইউনিয়নের (ইইউ) সঙ্গে মুক্ত বাণিজ্য চুক্তি (এফটিএ) নিয়ে আলোচনা শ…",
-      "url": "https://www.deshrupantor.com/742726/%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A7%81%E0%A6%A4-%E0%A6%B8%E0%A6%AE%E0%A7%9F%E0%A7%87-%E0%A6%B8%E0%A6%AE%E0%A6%9D%E0%A7%8B%E0%A6%A4%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A7%87%E0%A7%97%E0%A6%81%E0%A6%9B%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%9A%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0",
-      "canonicalUrl": "https://deshrupantor.com/742726/%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A7%81%E0%A6%A4-%E0%A6%B8%E0%A6%AE%E0%A7%9F%E0%A7%87-%E0%A6%B8%E0%A6%AE%E0%A6%9D%E0%A7%8B%E0%A6%A4%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A7%87%E0%A7%97%E0%A6%81%E0%A6%9B%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%9A%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0",
-      "guid": "https://www.deshrupantor.com/742726/%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A7%81%E0%A6%A4-%E0%A6%B8%E0%A6%AE%E0%A7%9F%E0%A7%87-%E0%A6%B8%E0%A6%AE%E0%A6%9D%E0%A7%8B%E0%A6%A4%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A7%87%E0%A7%97%E0%A6%81%E0%A6%9B%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%9A%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0",
-      "publishedAt": "2026-12-15T02:09:42Z",
-      "firstSeenAt": "2026-12-15T00:46:11.688436Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "ec527276cd919feff4090e78e49dbd7bd55f57d98e8588c2858e2999b33091ea"
-    },
-    {
-      "id": "d0cf73ed592dafcff5ba1d4a",
-      "sourceId": "ajkerpatrika",
-      "sourceName": "আজকের পত্রিকা",
-      "title": "হজ ও ওমরাহর মধ্যে পার্থক্য কী",
-      "description": "হজ ও ওমরাহ মুসলমানদের কাছে অত্যন্ত মর্যাদাপূর্ণ দুই ইবাদত। উভয় ইবাদতেই পবিত্র কাবা শরিফ তাওয়াফ, সাফা-মারওয়া সায়ি এবং ইহরাম পালনের বিধান রয়েছে। তবে হজ ও ওম…",
-      "url": "https://www.ajkerpatrika.com/islam/ajpgjgdwwoh7c",
-      "canonicalUrl": "https://ajkerpatrika.com/islam/ajpgjgdwwoh7c",
-      "guid": "https://www.ajkerpatrika.com/islam/ajpgjgdwwoh7c",
-      "publishedAt": "2026-12-15T02:08:32Z",
-      "firstSeenAt": "2026-12-15T02:44:43.102060Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "0a688f977e132df9b34e9a0a05239f1dd85035a485b99ab783a0f81e481705e9"
     }
   ],
   "sources": [
@@ -48018,7 +48018,7 @@
       "url": "https://www.thedailystar.net",
       "status": "ok",
       "reason": "",
-      "count": 33
+      "count": 36
     },
     {
       "id": "ittefaq",
@@ -48098,7 +48098,7 @@
       "url": "https://www.jagonews24.com",
       "status": "ok",
       "reason": "",
-      "count": 804
+      "count": 805
     },
     {
       "id": "banglanews24",
@@ -48146,7 +48146,7 @@
       "url": "https://www.deshrupantor.com",
       "status": "cached",
       "reason": "HTTPError: 403",
-      "count": 205
+      "count": 203
     },
     {
       "id": "ajkerpatrika",
@@ -48154,7 +48154,7 @@
       "url": "https://www.ajkerpatrika.com",
       "status": "ok",
       "reason": "",
-      "count": 601
+      "count": 599
     },
     {
       "id": "kalbela",
