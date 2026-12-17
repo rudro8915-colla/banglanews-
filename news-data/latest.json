@@ -1,7 +1,39 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T22:35:30.356540Z",
+  "generatedAt": "2026-12-17T23:04:38.765034Z",
   "articles": [
+    {
+      "id": "8670c59868331c0db6c805ab",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+      "description": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
+      "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/ck4gnnew6yd1o?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o#5",
+      "publishedAt": "2026-12-17T22:53:10Z",
+      "firstSeenAt": "2026-12-17T22:35:30.356540Z",
+      "category": "international",
+      "categoryName": "আন্তর্জাতিক",
+      "isBreaking": false,
+      "contentHash": "db410ec76e270740e7f130e36ca1bcb6ce2bfad070cd85fc9ac7bf643144ceb5"
+    },
+    {
+      "id": "8a2b9e90072cf1f903543e5e",
+      "sourceId": "jagonews",
+      "sourceName": "জাগো নিউজ ২৪",
+      "title": "একদরের দোকানে দরদামে বিক্রি, ১০ হাজার টাকা জরিমানা",
+      "description": "যশোরে একদরের দোকানে দরদাম করে পণ্য বিক্রির অভিযোগে ‘নকশী কাঁথা’ নামের একটি প্রতিষ্ঠানকে ১০ হাজার টাকা জরিমানা করেছে ভোক্তা অধিদপ্তর।",
+      "url": "https://www.jagonews24.com/country/news/1191326",
+      "canonicalUrl": "https://jagonews24.com/country/news/1191326",
+      "guid": "https://www.jagonews24.com/country/news/1191326",
+      "publishedAt": "2026-12-17T22:35:48Z",
+      "firstSeenAt": "2026-12-17T23:04:38.765034Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "3a3b9124c4d9db49f8e1b22bb148bc223f183e5dadde23a102dd5b46b5fa9c96"
+    },
     {
       "id": "c2aaf3b3818a4f1bc97b87d3",
       "sourceId": "bbcnews",
@@ -67,27 +99,11 @@
       "contentHash": "db22a9c6dd3b00cf01ae08dc6eeaf8d9bfc882c5fc1d6798c4b10f999bca47e1"
     },
     {
-      "id": "8670c59868331c0db6c805ab",
-      "sourceId": "bbcnews",
-      "sourceName": "BBC News",
-      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-      "description": "The 15-year-old girl was one of three teenagers charged in connection with the fatal beating of chef Jacky Liang aboard a New York City subway train.",
-      "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/ck4gnnew6yd1o?at_campaign=rss&at_medium=RSS",
-      "guid": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o#5",
-      "publishedAt": "2026-12-17T21:51:51Z",
-      "firstSeenAt": "2026-12-17T22:35:30.356540Z",
-      "category": "international",
-      "categoryName": "আন্তর্জাতিক",
-      "isBreaking": false,
-      "contentHash": "2c49535fbc40428f76155ecc4362e3881594795de75e87193d232b7fee47c172"
-    },
-    {
       "id": "77dda588540b06fd264190c1",
       "sourceId": "bbcnews",
       "sourceName": "BBC News",
       "title": "US Commerce Secretary faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "description": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "description": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
       "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
       "canonicalUrl": "https://bbc.co.uk/news/articles/c5dj11rl8jz9o?at_campaign=rss&at_medium=RSS",
       "guid": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o#5",
@@ -96,7 +112,7 @@
       "category": "international",
       "categoryName": "আন্তর্জাতিক",
       "isBreaking": false,
-      "contentHash": "67087de7cc6a658041640c0d6f31590eee94c81d90e4ba8b64e670a742720330"
+      "contentHash": "0fb6e9590a9022cf9a8bc642e91d7e6da963aeac93599316c26bea4d00d2efb2"
     },
     {
       "id": "c8affce699feea646e583096",
@@ -1799,7 +1815,7 @@
       "sourceId": "jagonews",
       "sourceName": "জাগো নিউজ ২৪",
       "title": "‘আসাম এখন দ্বিতীয় ফিলিস্তিন’, বিধায়কের মন্তব্যে ভারতে তোলপাড়",
-      "description": "আসামকে ‘দ্বিতীয় ফিলিস্তিন’ বলে মন্তব্য করেছেন কংগ্রেস বিধায়ক জুবায়ের আনাম মজুমদার। এ নিয়ে বিজেপি ও কংগ্রেসের মধ্যে শুরু হয়েছে পাল্টাপাল্টি বক্তব্য।",
+      "description": "‘আসাম এখন দ্বিতীয় ফিলিস্তিন’, বিধায়কের মন্তব্যে ভারতে তোলপাড়",
       "url": "https://www.jagonews24.com/international/news/1191311",
       "canonicalUrl": "https://jagonews24.com/international/news/1191311",
       "guid": "https://www.jagonews24.com/international/news/1191311",
@@ -1808,7 +1824,7 @@
       "category": "international",
       "categoryName": "আন্তর্জাতিক",
       "isBreaking": false,
-      "contentHash": "75f8e38d6827db52da6f6c0434f7346451569b06a3360d7792d3221c8abf4c29"
+      "contentHash": "0086b2be45e6d9789ecafc6c707fd9f8ec93cdd750062f4b3db42e49b7421b38"
     },
     {
       "id": "fc606b9fc7fc029d3e7329a1",
@@ -47985,22 +48001,6 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "46268ce0e9826984644e1fd80e39d1ad1bc36bb5095e109bb59a6a6380e7d76a"
-    },
-    {
-      "id": "bf539355f4b856fe31629cda",
-      "sourceId": "prothomalo",
-      "sourceName": "প্রথম আলো",
-      "title": "সোনা বন্ধক রেখে ভারতের অর্থনীতি বাঁচানোর গল্প নিয়ে সিনেমা ‘গভর্নর’",
-      "description": "কোনো দেশের অর্থনীতি যখন দেউলিয়া হওয়ার দ্বারপ্রান্তে, তখন কেন্দ্রীয় ব্যাংকের গভর্নরের দায়িত্ব কতটা কঠিন হতে পারে, সেটা এক বড় প্রশ্ন। বৈদেশিক মুদ্রার রিজার্…",
-      "url": "https://www.prothomalo.com/business/analysis/wtwpzbs1is",
-      "canonicalUrl": "https://prothomalo.com/business/analysis/wtwpzbs1is",
-      "guid": "b6e7b4ac-c0b7-4ec8-9f2b-330ff9e4f6b2",
-      "publishedAt": "2026-12-15T02:30:00Z",
-      "firstSeenAt": "2026-12-15T02:44:43.102060Z",
-      "category": "entertainment",
-      "categoryName": "বিনোদন",
-      "isBreaking": false,
-      "contentHash": "d5117f80c28d90f88a761b80d5d2244aede1f4f2e38d32be65c4b1bab36c86f4"
     }
   ],
   "sources": [
@@ -48010,7 +48010,7 @@
       "url": "https://www.prothomalo.com",
       "status": "ok",
       "reason": "",
-      "count": 683
+      "count": 682
     },
     {
       "id": "dailystar",
@@ -48098,7 +48098,7 @@
       "url": "https://www.jagonews24.com",
       "status": "ok",
       "reason": "",
-      "count": 803
+      "count": 804
     },
     {
       "id": "banglanews24",
