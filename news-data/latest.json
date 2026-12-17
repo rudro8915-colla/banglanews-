@@ -1,7 +1,71 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T23:04:38.765034Z",
+  "generatedAt": "2026-12-17T23:34:12.090568Z",
   "articles": [
+    {
+      "id": "77dda588540b06fd264190c1",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "US Commerce Secretary faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "description": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c5dj11rl8jz9o?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o#5",
+      "publishedAt": "2026-12-17T23:22:33Z",
+      "firstSeenAt": "2026-12-17T19:40:39.968960Z",
+      "category": "international",
+      "categoryName": "আন্তর্জাতিক",
+      "isBreaking": false,
+      "contentHash": "0fb6e9590a9022cf9a8bc642e91d7e6da963aeac93599316c26bea4d00d2efb2"
+    },
+    {
+      "id": "3f619cd7afb2834436ee420d",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Third seed Price knocked out of World Championship",
+      "description": "Gerwyn Price suffers the biggest shock of the PDC World Championship so far - suffering an opening-round exit after an under-par performance against Australian…",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o#9",
+      "publishedAt": "2026-12-17T23:16:12Z",
+      "firstSeenAt": "2026-12-17T17:33:10.430135Z",
+      "category": "sports",
+      "categoryName": "খেলা",
+      "isBreaking": false,
+      "contentHash": "83b6c771a3ecebe496a0931bbad41139507a9a786714426b057b6a6e5c23d7e9"
+    },
+    {
+      "id": "e9c931ecbe70b5642b0f371e",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Vrancken's Hearts keep believing to secure landmark win",
+      "description": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o#9",
+      "publishedAt": "2026-12-17T23:14:55Z",
+      "firstSeenAt": "2026-12-17T23:34:12.090568Z",
+      "category": "sports",
+      "categoryName": "খেলা",
+      "isBreaking": false,
+      "contentHash": "23477389b8fd2d08c0f9441e2ed3e5d1ff760b93625e67b2acd42a94d7e6ca72"
+    },
+    {
+      "id": "ec4a441cdba7940c7ff67438",
+      "sourceId": "jagonews",
+      "sourceName": "জাগো নিউজ ২৪",
+      "title": "‘ফ্যাসিস্টের লোকজন দেশের অগ্রযাত্রা ব্যাহত করার ষড়যন্ত্র করছে’",
+      "description": "ফ্যাসিস্টের লোকজন দেশের অগ্রযাত্রা ব্যাহত করতে ষড়যন্ত্র করছে বলে মন্তব্য করেছেন ব্রাহ্মণবাড়িয়ার বিএনপি নেতা খালেদ মাহবুব শ্যামল।",
+      "url": "https://www.jagonews24.com/country/news/1191327",
+      "canonicalUrl": "https://jagonews24.com/country/news/1191327",
+      "guid": "https://www.jagonews24.com/country/news/1191327",
+      "publishedAt": "2026-12-17T23:07:33Z",
+      "firstSeenAt": "2026-12-17T23:34:12.090568Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "116de2602000ba48b5b17ef274588449094a9ff48ad5400f6d63ee1ec6e25470"
+    },
     {
       "id": "8670c59868331c0db6c805ab",
       "sourceId": "bbcnews",
@@ -51,22 +115,6 @@
       "contentHash": "2b57ebbc1e717527d5b1617a21361b8e27daa6e56c35cf28173e33d724ec291b"
     },
     {
-      "id": "3f619cd7afb2834436ee420d",
-      "sourceId": "bbcnews",
-      "sourceName": "BBC News",
-      "title": "Third seed Price knocked out of World Championship",
-      "description": "Gerwyn Price suffers the biggest shock of the PDC World Championship so far - suffering an opening-round exit after an under-par performance against Australian…",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_campaign=rss&at_medium=RSS",
-      "guid": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o#9",
-      "publishedAt": "2026-12-17T22:29:33Z",
-      "firstSeenAt": "2026-12-17T17:33:10.430135Z",
-      "category": "sports",
-      "categoryName": "খেলা",
-      "isBreaking": false,
-      "contentHash": "83b6c771a3ecebe496a0931bbad41139507a9a786714426b057b6a6e5c23d7e9"
-    },
-    {
       "id": "90462804f9af8eed3ec910bb",
       "sourceId": "bbcnews",
       "sourceName": "BBC News",
@@ -97,22 +145,6 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "db22a9c6dd3b00cf01ae08dc6eeaf8d9bfc882c5fc1d6798c4b10f999bca47e1"
-    },
-    {
-      "id": "77dda588540b06fd264190c1",
-      "sourceId": "bbcnews",
-      "sourceName": "BBC News",
-      "title": "US Commerce Secretary faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "description": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/c5dj11rl8jz9o?at_campaign=rss&at_medium=RSS",
-      "guid": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o#5",
-      "publishedAt": "2026-12-17T21:20:29Z",
-      "firstSeenAt": "2026-12-17T19:40:39.968960Z",
-      "category": "international",
-      "categoryName": "আন্তর্জাতিক",
-      "isBreaking": false,
-      "contentHash": "0fb6e9590a9022cf9a8bc642e91d7e6da963aeac93599316c26bea4d00d2efb2"
     },
     {
       "id": "c8affce699feea646e583096",
@@ -1751,7 +1783,7 @@
       "sourceId": "jagonews",
       "sourceName": "জাগো নিউজ ২৪",
       "title": "নরকিয়ার গতিতে শেষ বিকেলে ইংল্যান্ডের ধস, একাই ৬ উইকেট",
-      "description": "দিনের শুরুতে বিনা উইকেটে ১৭৩ রান তুলে দাপট দেখাচ্ছিল ইংল্যান্ড। ওভারপ্রতি চার রানের বেশি গতিতে এগিয়ে যাচ্ছিল দলটি। কিন্তু দিনের শেষ ভাগে পুরোপুরি ভেঙে পড়ে ইং…",
+      "description": "নরকিয়ার গতিতে শেষ বিকেলে ইংল্যান্ডের ধস, একাই ৬ উইকেট",
       "url": "https://www.jagonews24.com/sports/cricket/1191312",
       "canonicalUrl": "https://jagonews24.com/sports/cricket/1191312",
       "guid": "https://www.jagonews24.com/sports/cricket/1191312",
@@ -1760,7 +1792,7 @@
       "category": "sports",
       "categoryName": "খেলা",
       "isBreaking": false,
-      "contentHash": "56183e75516b3ca00a92e9e7621448d60eae9e15c67c079a63facee8e8e72739"
+      "contentHash": "e9e64a547ea480ad192b6def56deda4031decd72c8e600ca5a8627a1d8b162fb"
     },
     {
       "id": "c67af3277908aa92c8ac2407",
@@ -1974,8 +2006,8 @@
       "id": "4b97fcb8d45a9417bbc4e6c3",
       "sourceId": "bbcnews",
       "sourceName": "BBC News",
-      "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
-      "description": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming…",
+      "title": "Better than Sven's start but ultras unhappy - meet Serie A's shock leaders",
+      "description": "With fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for…",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
       "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_campaign=rss&at_medium=RSS",
       "guid": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko#9",
@@ -1984,7 +2016,7 @@
       "category": "sports",
       "categoryName": "খেলা",
       "isBreaking": false,
-      "contentHash": "0b9c20222bd86aeffecade7d4f06902b558271033fa6dc5f6e52e57757c79bfb"
+      "contentHash": "3b6c9496f0dcf9a054870a3ac1e4c14550b1f37e9aa2160b6c791e430b6ebe03"
     },
     {
       "id": "572f658a8553b3f6da369612",
@@ -47969,38 +48001,6 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "9a4bbe621dae8b64bf1b6832546c7f517c9319ffb08fb602f803426ac6eb75d3"
-    },
-    {
-      "id": "e05763057b6b60e4ae49b916",
-      "sourceId": "ittefaq",
-      "sourceName": "ইত্তেফাক",
-      "title": "বাংলাদেশ ক্রিকেটে সিমন্স অধ্যায়ের সমাপ্তি",
-      "description": "দক্ষিণ আফ্রিকা সফর শেষ হওয়ার মধ্য দিয়ে বাংলাদেশ জাতীয় দলের প্রধান কোচ হিসেবে ফিল সিমন্সের অধ্যায়েরও সমাপ্তি ঘটল। ২০২৪ সালের অক্টোবর বাংলাদেশ জাতীয় দলের প্…",
-      "url": "https://www.ittefaq.com.bd/826402/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A7%87%E0%A6%9F%E0%A7%87-%E0%A6%B8%E0%A6%BF%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%B8-%E0%A6%85%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BF",
-      "canonicalUrl": "https://ittefaq.com.bd/826402/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A7%87%E0%A6%9F%E0%A7%87-%E0%A6%B8%E0%A6%BF%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%B8-%E0%A6%85%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BF",
-      "guid": "https://www.ittefaq.com.bd/826402/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A7%87%E0%A6%9F%E0%A7%87-%E0%A6%B8%E0%A6%BF%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%B8-%E0%A6%85%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BF",
-      "publishedAt": "2026-12-15T02:34:40Z",
-      "firstSeenAt": "2026-12-15T02:44:43.102060Z",
-      "category": "sports",
-      "categoryName": "খেলা",
-      "isBreaking": false,
-      "contentHash": "54d2231e28e9aa6aa365d76545e9bb0a9b1df450ec90d1dc8fc8ec52881c9d88"
-    },
-    {
-      "id": "3c387fd0e4ad154eee8dd905",
-      "sourceId": "ajkerpatrika",
-      "sourceName": "আজকের পত্রিকা",
-      "title": "মোহাম্মদপুরে ফ্ল্যাট থেকে জাবির সাবেক ছাত্রদল নেতার লাশ উদ্ধার",
-      "description": "পিয়াসের এক সহপাঠী সামাজিক যোগাযোগমাধ্যমে দেওয়া এক পোস্টে লিখেছেন, গত তিন দিন ধরে পরিবারের সদস্যদের সঙ্গে তার কোনো যোগাযোগ ছিল না। মোহাম্মদপুরের চন্দ্রিমা মডে…",
-      "url": "https://www.ajkerpatrika.com/bangladesh/dhaka/ajpwc49lno7ga",
-      "canonicalUrl": "https://ajkerpatrika.com/bangladesh/dhaka/ajpwc49lno7ga",
-      "guid": "https://www.ajkerpatrika.com/bangladesh/dhaka/ajpwc49lno7ga",
-      "publishedAt": "2026-12-15T02:32:51Z",
-      "firstSeenAt": "2026-12-15T02:44:43.102060Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "46268ce0e9826984644e1fd80e39d1ad1bc36bb5095e109bb59a6a6380e7d76a"
     }
   ],
   "sources": [
@@ -48026,7 +48026,7 @@
       "url": "https://www.ittefaq.com.bd",
       "status": "cached",
       "reason": "HTTPError: 403",
-      "count": 40
+      "count": 39
     },
     {
       "id": "jugantor",
@@ -48098,7 +48098,7 @@
       "url": "https://www.jagonews24.com",
       "status": "ok",
       "reason": "",
-      "count": 804
+      "count": 805
     },
     {
       "id": "banglanews24",
@@ -48154,7 +48154,7 @@
       "url": "https://www.ajkerpatrika.com",
       "status": "ok",
       "reason": "",
-      "count": 597
+      "count": 596
     },
     {
       "id": "kalbela",
@@ -48250,7 +48250,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 238
+      "count": 239
     },
     {
       "id": "bbcbangla",
