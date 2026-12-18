@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T18:01:42.118951Z",
+  "generatedAt": "2026-12-18T18:44:42.871103Z",
   "sources": [
     {
       "id": "prothomalo",
@@ -8,7 +8,7 @@
       "url": "https://www.prothomalo.com",
       "status": "ok",
       "reason": "",
-      "count": 722
+      "count": 725
     },
     {
       "id": "dailystar",
@@ -64,7 +64,7 @@
       "url": "https://www.dhakatribune.com",
       "status": "cached",
       "reason": "HTTPError: 403",
-      "count": 34
+      "count": 33
     },
     {
       "id": "banglatribune",
@@ -80,7 +80,7 @@
       "url": "https://www.tbsnews.net",
       "status": "ok",
       "reason": "",
-      "count": 237
+      "count": 238
     },
     {
       "id": "bdnews24",
@@ -144,7 +144,7 @@
       "url": "https://www.deshrupantor.com",
       "status": "cached",
       "reason": "HTTPError: 403",
-      "count": 78
+      "count": 72
     },
     {
       "id": "ajkerpatrika",
@@ -152,7 +152,7 @@
       "url": "https://www.ajkerpatrika.com",
       "status": "ok",
       "reason": "",
-      "count": 702
+      "count": 700
     },
     {
       "id": "kalbela",
@@ -224,7 +224,7 @@
       "url": "https://dainikazadi.net",
       "status": "ok",
       "reason": "",
-      "count": 77
+      "count": 80
     },
     {
       "id": "sylheterdak",
@@ -248,7 +248,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 283
+      "count": 285
     },
     {
       "id": "bbcbangla",
