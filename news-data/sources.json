@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T09:45:33.237688Z",
+  "generatedAt": "2026-12-18T10:42:08.605157Z",
   "sources": [
     {
       "id": "prothomalo",
@@ -8,7 +8,7 @@
       "url": "https://www.prothomalo.com",
       "status": "ok",
       "reason": "",
-      "count": 707
+      "count": 705
     },
     {
       "id": "dailystar",
@@ -64,7 +64,7 @@
       "url": "https://www.dhakatribune.com",
       "status": "cached",
       "reason": "HTTPError: 403",
-      "count": 67
+      "count": 64
     },
     {
       "id": "banglatribune",
@@ -80,7 +80,7 @@
       "url": "https://www.tbsnews.net",
       "status": "ok",
       "reason": "",
-      "count": 227
+      "count": 230
     },
     {
       "id": "bdnews24",
@@ -96,7 +96,7 @@
       "url": "https://www.jagonews24.com",
       "status": "ok",
       "reason": "",
-      "count": 819
+      "count": 822
     },
     {
       "id": "banglanews24",
@@ -144,7 +144,7 @@
       "url": "https://www.deshrupantor.com",
       "status": "cached",
       "reason": "HTTPError: 403",
-      "count": 148
+      "count": 139
     },
     {
       "id": "ajkerpatrika",
@@ -152,7 +152,7 @@
       "url": "https://www.ajkerpatrika.com",
       "status": "ok",
       "reason": "",
-      "count": 629
+      "count": 639
     },
     {
       "id": "kalbela",
@@ -224,15 +224,15 @@
       "url": "https://dainikazadi.net",
       "status": "ok",
       "reason": "",
-      "count": 77
+      "count": 75
     },
     {
       "id": "sylheterdak",
       "name": "সিলেটের ডাক",
       "url": "https://sylheterdak.com.bd",
-      "status": "cached",
-      "reason": "URLError",
-      "count": 17
+      "status": "ok",
+      "reason": "",
+      "count": 16
     },
     {
       "id": "sangbad",
@@ -248,7 +248,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 261
+      "count": 262
     },
     {
       "id": "bbcbangla",
