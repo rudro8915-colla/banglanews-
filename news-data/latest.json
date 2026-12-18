@@ -1,7 +1,39 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T19:42:46.596571Z",
+  "generatedAt": "2026-12-18T20:34:56.287924Z",
   "articles": [
+    {
+      "id": "e6b598670e04941f202b80f5",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Sir Ranulph Fiennes' wife has power of attorney suspended over 'welfare concerns'",
+      "description": "Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.",
+      "url": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cr4gngq496nyo?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo#1",
+      "publishedAt": "2026-12-18T20:19:17Z",
+      "firstSeenAt": "2026-12-18T16:36:51.252898Z",
+      "category": "international",
+      "categoryName": "আন্তর্জাতিক",
+      "isBreaking": false,
+      "contentHash": "75d2c06d93f4fabbb21e1956d83398480f72daf7209d9917cb288cb84bb9aab5"
+    },
+    {
+      "id": "b18b28d5a0b75a98849c80b3",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
+      "description": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko#8",
+      "publishedAt": "2026-12-18T20:14:31Z",
+      "firstSeenAt": "2026-12-18T18:44:42.871103Z",
+      "category": "sports",
+      "categoryName": "খেলা",
+      "isBreaking": false,
+      "contentHash": "c54656b6dcd1dd147187e33ba5fccac5136aa5ccd7bfef85578dc754198b3e11"
+    },
     {
       "id": "fbe8f66fe61bf1089fc89639",
       "sourceId": "bbcnews",
@@ -11,12 +43,108 @@
       "url": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss",
       "canonicalUrl": "https://bbc.co.uk/news/articles/cw3dgde9kxrxo?at_campaign=rss&at_medium=RSS",
       "guid": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo#1",
-      "publishedAt": "2026-12-18T19:25:35Z",
+      "publishedAt": "2026-12-18T20:00:37Z",
       "firstSeenAt": "2026-12-18T17:14:16.322778Z",
       "category": "international",
       "categoryName": "আন্তর্জাতিক",
       "isBreaking": false,
       "contentHash": "2a45986cf7a8cdccb9e7f3c118d7be94e71c20f4c7ae3f35447599aff0265f6a"
+    },
+    {
+      "id": "f472d72fe04a015482294200",
+      "sourceId": "prothomalo",
+      "sourceName": "প্রথম আলো",
+      "title": "প্রথম আলোয় হামলাকারীদের বেশির ভাগ শনাক্ত হয়নি",
+      "description": "হামলার পর প্রথম দিকের গ্রেপ্তার অভিযানের পর নতুন করে হামলাকারীদের শনাক্ত ও গ্রেপ্তারে উল্লেখযোগ্য অগ্রগতি নেই।",
+      "url": "https://www.prothomalo.com/bangladesh/bw2um4kfmr",
+      "canonicalUrl": "https://prothomalo.com/bangladesh/bw2um4kfmr",
+      "guid": "8463b2e9-700b-45f9-b306-b7be574329f0",
+      "publishedAt": "2026-12-18T20:00:00Z",
+      "firstSeenAt": "2026-12-18T20:34:56.287924Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "4c98abaf004ee0a795be3aaf63592cd6624bec43ad8815fd78b02e67c997573a"
+    },
+    {
+      "id": "96eeb27bf52e6f56d55347fa",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Government publishes data on foreign national convictions after legal challenge",
+      "description": "The department warned the data has \"considerable limitations\" and should not be used to compare offending rates between nationalities.",
+      "url": "https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c6jd7d52y3v5o?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o#1",
+      "publishedAt": "2026-12-18T19:55:04Z",
+      "firstSeenAt": "2026-12-18T20:34:56.287924Z",
+      "category": "international",
+      "categoryName": "আন্তর্জাতিক",
+      "isBreaking": false,
+      "contentHash": "f0233d5cca49a78d84a40005fe9ef0c193229cf2ed058da300eab22933052394"
+    },
+    {
+      "id": "23575d9da740188a8500abe9",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "description": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c6greryl1xlvo?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo#1",
+      "publishedAt": "2026-12-18T19:55:02Z",
+      "firstSeenAt": "2026-12-18T20:34:56.287924Z",
+      "category": "international",
+      "categoryName": "আন্তর্জাতিক",
+      "isBreaking": false,
+      "contentHash": "2d0b9b783178e2fc7dd67aa625a102dbb32cdc293007e1c123c17b1354eac6ff"
+    },
+    {
+      "id": "2e4ba8b49c1d18c2bbf351ce",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Fresh talks on future of Chagos Islands set for new year",
+      "description": "Officials from the UK and Mauritius met this week as they seek to find a \"diplomatic solution\".",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c6wy4y9ekyypo?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo#4",
+      "publishedAt": "2026-12-18T19:50:41Z",
+      "firstSeenAt": "2026-12-18T20:34:56.287924Z",
+      "category": "international",
+      "categoryName": "আন্তর্জাতিক",
+      "isBreaking": false,
+      "contentHash": "4341ab8d0656b139f7ce1c29731154b94d9e3b29e68224e8ce19982a9ec81677"
+    },
+    {
+      "id": "adf7f4a895f0458867242dd8",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "A day later, England show glimpses of new era",
+      "description": "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says S…",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo#8",
+      "publishedAt": "2026-12-18T19:41:25Z",
+      "firstSeenAt": "2026-12-18T20:34:56.287924Z",
+      "category": "sports",
+      "categoryName": "খেলা",
+      "isBreaking": false,
+      "contentHash": "bee43357f52dddc54298c9ee06c49f8980493f20f353a189d0d7846aa8d30038"
+    },
+    {
+      "id": "675dc54dcb488976d8f7ff43",
+      "sourceId": "prothomalo",
+      "sourceName": "প্রথম আলো",
+      "title": "অধ্যাপক মাহবুব উল্লাহ ও স্যামসন এইচ চৌধুরীকে সম্মাননা",
+      "description": "বণিক বার্তা ও বিআইডিএসের যৌথ আয়োজনে গুণীজন সংবর্ধনা ২০২৬ অনুষ্ঠিত হয়েছে। এতে সম্মানিত হয়েছেন জাতীয় অধ্যাপক ড. মাহবুব উল্লাহ ও প্রয়াত শিল্পোদ্যোক্তা স্যামস…",
+      "url": "https://www.prothomalo.com/bangladesh/capital/xyms9308b8",
+      "canonicalUrl": "https://prothomalo.com/bangladesh/capital/xyms9308b8",
+      "guid": "e1548423-575d-41d8-b619-8bfac8a387ae",
+      "publishedAt": "2026-12-18T19:34:04Z",
+      "firstSeenAt": "2026-12-18T20:34:56.287924Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "ff34c06a4059334f7cbb793b19097f8040a326409ecfa164a8d4bdbdb3c346fd"
     },
     {
       "id": "49b5babf39b0fc21768a7159",
@@ -33,22 +161,6 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "c07b0333ddb5946dc927789d0bff58f2936dae29b5acec0be9b3dcb51d63fc4c"
-    },
-    {
-      "id": "e6b598670e04941f202b80f5",
-      "sourceId": "bbcnews",
-      "sourceName": "BBC News",
-      "title": "Sir Ranulph Fiennes' wife has power of attorney suspended over 'welfare concerns'",
-      "description": "Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.",
-      "url": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/cr4gngq496nyo?at_campaign=rss&at_medium=RSS",
-      "guid": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo#1",
-      "publishedAt": "2026-12-18T19:08:09Z",
-      "firstSeenAt": "2026-12-18T16:36:51.252898Z",
-      "category": "international",
-      "categoryName": "আন্তর্জাতিক",
-      "isBreaking": false,
-      "contentHash": "75d2c06d93f4fabbb21e1956d83398480f72daf7209d9917cb288cb84bb9aab5"
     },
     {
       "id": "41e3761fdf90d60062222884",
@@ -323,22 +435,6 @@
       "contentHash": "14cfbed81e241edda38886c5bc0010a6239ca04ec4fbbeafb405910ee8d5bffd"
     },
     {
-      "id": "b18b28d5a0b75a98849c80b3",
-      "sourceId": "bbcnews",
-      "sourceName": "BBC News",
-      "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
-      "description": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_campaign=rss&at_medium=RSS",
-      "guid": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko#8",
-      "publishedAt": "2026-12-18T18:24:59Z",
-      "firstSeenAt": "2026-12-18T18:44:42.871103Z",
-      "category": "sports",
-      "categoryName": "খেলা",
-      "isBreaking": false,
-      "contentHash": "c54656b6dcd1dd147187e33ba5fccac5136aa5ccd7bfef85578dc754198b3e11"
-    },
-    {
       "id": "20bb4e7c60a0228417e4838c",
       "sourceId": "bbcnews",
       "sourceName": "BBC News",
@@ -522,7 +618,7 @@
       "description": "Two Afghan men who sexually attacked on a girl on a train have been jailed and face being deported.",
       "url": "https://www.bbc.co.uk/news/articles/crz9dd9n2ndpo?at_medium=RSS&at_campaign=rss",
       "canonicalUrl": "https://bbc.co.uk/news/articles/crz9dd9n2ndpo?at_campaign=rss&at_medium=RSS",
-      "guid": "https://www.bbc.co.uk/news/articles/crz9dd9n2ndpo#1",
+      "guid": "https://www.bbc.co.uk/news/articles/crz9dd9n2ndpo#4",
       "publishedAt": "2026-12-18T18:04:32Z",
       "firstSeenAt": "2026-12-18T17:14:16.322778Z",
       "category": "international",
@@ -5754,7 +5850,7 @@
       "description": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
       "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
       "canonicalUrl": "https://bbc.co.uk/news/articles/ckvg22dl1nq2o?at_campaign=rss&at_medium=RSS",
-      "guid": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o#1",
+      "guid": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o#4",
       "publishedAt": "2026-12-18T10:28:56Z",
       "firstSeenAt": "2026-12-18T08:49:03.925241Z",
       "category": "international",
@@ -47905,102 +48001,6 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "5c6a80c63873ccdb961377dd7d35cf81a22de40e035af90d2fdaed38f4e47a77"
-    },
-    {
-      "id": "13d8cd2e7d995ca5102c5abd",
-      "sourceId": "prothomalo",
-      "sourceName": "প্রথম আলো",
-      "title": "রামদা হাতে বাসে বিএনপির নেতা–কর্মীদের খুঁজছেন কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা–কর্মীরা, ভিডিও ভাইরাল",
-      "description": "মিছিল চলাকালে বিভিন্ন স্থানে যাত্রীবাহী বাস থামিয়ে তাতে ওঠেন কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা–কর্মীরা। বাসের ভেতরে বিএনপির নেতা–কর্মী রয়েছেন কি না, তল্লা…",
-      "url": "https://www.prothomalo.com/bangladesh/district/6tped53yn4",
-      "canonicalUrl": "https://prothomalo.com/bangladesh/district/6tped53yn4",
-      "guid": "8223cc8f-5a7f-4f13-8236-1a7a56f66462",
-      "publishedAt": "2026-12-15T12:38:32Z",
-      "firstSeenAt": "2026-12-15T14:25:15.871119Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "ed5b634ddfac03b5e1c063f6d19ef6ecbb79bb48c1ad1453cfcae30e7326f7db"
-    },
-    {
-      "id": "52b6daa09b98873cf3048b38",
-      "sourceId": "dhakatribune",
-      "sourceName": "Dhaka Tribune",
-      "title": "National Martyrs’ Memorial ready for Victory Day",
-      "description": "Landscaping complete as authorities prepare for state ceremonies and public tributes Details",
-      "url": "https://www.dhakatribune.com/bangladesh/427650/national-martyrs%E2%80%99-memorial-ready-for-victory-day",
-      "canonicalUrl": "https://dhakatribune.com/bangladesh/427650/national-martyrs%E2%80%99-memorial-ready-for-victory-day",
-      "guid": "https://www.dhakatribune.com/bangladesh/427650/national-martyrs%E2%80%99-memorial-ready-for-victory-day",
-      "publishedAt": "2026-12-15T12:38:21Z",
-      "firstSeenAt": "2026-12-15T14:25:15.871119Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "e337d61d9d82ecd768961d8dc06ac07e19d6987d53b2b4972c34074095065c44"
-    },
-    {
-      "id": "dbf49a234204557b13769a6b",
-      "sourceId": "jagonews",
-      "sourceName": "জাগো নিউজ ২৪",
-      "title": "ফুলে ফুলে বিজয়ের প্রস্তুতি",
-      "description": "ফুলে ফুলে বিজয়ের প্রস্তুতি",
-      "url": "https://www.jagonews24.com/national/news/1190662",
-      "canonicalUrl": "https://jagonews24.com/national/news/1190662",
-      "guid": "https://www.jagonews24.com/national/news/1190662",
-      "publishedAt": "2026-12-15T12:37:28Z",
-      "firstSeenAt": "2026-12-15T14:25:15.871119Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "f97bbf2b21e859154e640a41c4ade6ecd4241f0854a1fd741beac2fdd5653e75"
-    },
-    {
-      "id": "20f0a6fe27c8213131482b61",
-      "sourceId": "deshrupantor",
-      "sourceName": "দেশ রূপান্তর",
-      "title": "ধীরগতির প্রকল্পে তিন মাসের আলটিমেটাম ইউজিসি চেয়ারম্যানের",
-      "description": "দেশের পাবলিক বিশ্ববিদ্যালয়গুলোতে বাস্তবায়নাধীন ধীরগতির উন্নয়ন প্রকল্পে আগামী তিন মাসের মধ্যে দৃশ্যমান অগ্রগতি অর্জনের নির্দেশ দিয়েছেন বিশ্ববিদ্যালয় মঞ্জুর…",
-      "url": "https://www.deshrupantor.com/742893/%E0%A6%A7%E0%A7%80%E0%A6%B0%E0%A6%97%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A7%87-%E0%A6%A4%E0%A6%BF%E0%A6%A8-%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B2%E0%A6%9F%E0%A6%BF%E0%A6%AE%E0%A7%87%E0%A6%9F%E0%A6%BE%E0%A6%AE-%E0%A6%87%E0%A6%89%E0%A6%9C%E0%A6%BF%E0%A6%B8%E0%A6%BF",
-      "canonicalUrl": "https://deshrupantor.com/742893/%E0%A6%A7%E0%A7%80%E0%A6%B0%E0%A6%97%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A7%87-%E0%A6%A4%E0%A6%BF%E0%A6%A8-%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B2%E0%A6%9F%E0%A6%BF%E0%A6%AE%E0%A7%87%E0%A6%9F%E0%A6%BE%E0%A6%AE-%E0%A6%87%E0%A6%89%E0%A6%9C%E0%A6%BF%E0%A6%B8%E0%A6%BF",
-      "guid": "https://www.deshrupantor.com/742893/%E0%A6%A7%E0%A7%80%E0%A6%B0%E0%A6%97%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A7%87-%E0%A6%A4%E0%A6%BF%E0%A6%A8-%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B2%E0%A6%9F%E0%A6%BF%E0%A6%AE%E0%A7%87%E0%A6%9F%E0%A6%BE%E0%A6%AE-%E0%A6%87%E0%A6%89%E0%A6%9C%E0%A6%BF%E0%A6%B8%E0%A6%BF",
-      "publishedAt": "2026-12-15T12:36:36Z",
-      "firstSeenAt": "2026-12-15T14:25:15.871119Z",
-      "category": "education",
-      "categoryName": "শিক্ষা",
-      "isBreaking": false,
-      "contentHash": "23fd9e7d48d14e262ef7fe153c480032bd4e1fa9da5e245f2331896efe07ce65"
-    },
-    {
-      "id": "9edfb5111684631630922c2a",
-      "sourceId": "jagonews",
-      "sourceName": "জাগো নিউজ ২৪",
-      "title": "রাজধানীর উত্তরায় উন্মুক্ত হচ্ছে ৪৪ কাঠার খেলার মাঠ",
-      "description": "রাজধানীর উত্তরায় উন্মুক্ত হচ্ছে ৪৪ কাঠার খেলার মাঠ",
-      "url": "https://www.jagonews24.com/law-courts/news/1190661",
-      "canonicalUrl": "https://jagonews24.com/law-courts/news/1190661",
-      "guid": "https://www.jagonews24.com/law-courts/news/1190661",
-      "publishedAt": "2026-12-15T12:35:24Z",
-      "firstSeenAt": "2026-12-15T14:25:15.871119Z",
-      "category": "sports",
-      "categoryName": "খেলা",
-      "isBreaking": false,
-      "contentHash": "b9152712974a655389f6784ae23d2b3e36341747438a381ff7b3612aef82f376"
-    },
-    {
-      "id": "61b34e97614ff15cc1501e35",
-      "sourceId": "jagonews",
-      "sourceName": "জাগো নিউজ ২৪",
-      "title": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ লালন কাজীর মৃত্যু",
-      "description": "গোপালগঞ্জে ককটেল বিস্ফোরণে দগ্ধ লালন কাজীর মৃত্যু",
-      "url": "https://www.jagonews24.com/country/news/1190660",
-      "canonicalUrl": "https://jagonews24.com/country/news/1190660",
-      "guid": "https://www.jagonews24.com/country/news/1190660",
-      "publishedAt": "2026-12-15T12:34:46Z",
-      "firstSeenAt": "2026-12-15T14:25:15.871119Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "2c7ee4942398584fd232af7f82595263af2f2b205531a59bd4d3d7c729e2c3ab"
     }
   ],
   "sources": [
@@ -48010,7 +48010,7 @@
       "url": "https://www.prothomalo.com",
       "status": "ok",
       "reason": "",
-      "count": 726
+      "count": 727
     },
     {
       "id": "dailystar",
@@ -48066,7 +48066,7 @@
       "url": "https://www.dhakatribune.com",
       "status": "cached",
       "reason": "HTTPError: 403",
-      "count": 33
+      "count": 32
     },
     {
       "id": "banglatribune",
@@ -48098,7 +48098,7 @@
       "url": "https://www.jagonews24.com",
       "status": "ok",
       "reason": "",
-      "count": 800
+      "count": 797
     },
     {
       "id": "banglanews24",
@@ -48146,7 +48146,7 @@
       "url": "https://www.deshrupantor.com",
       "status": "cached",
       "reason": "HTTPError: 403",
-      "count": 69
+      "count": 68
     },
     {
       "id": "ajkerpatrika",
@@ -48232,8 +48232,8 @@
       "id": "sylheterdak",
       "name": "সিলেটের ডাক",
       "url": "https://sylheterdak.com.bd",
-      "status": "ok",
-      "reason": "",
+      "status": "cached",
+      "reason": "URLError",
       "count": 16
     },
     {
@@ -48250,7 +48250,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 284
+      "count": 288
     },
     {
       "id": "bbcbangla",
