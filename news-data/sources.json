@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T00:53:46.829651Z",
+  "generatedAt": "2026-12-18T01:51:58.607118Z",
   "sources": [
     {
       "id": "prothomalo",
       "name": "প্রথম আলো",
       "url": "https://www.prothomalo.com",
-      "status": "cached",
-      "reason": "ValueError",
-      "count": 675
+      "status": "ok",
+      "reason": "",
+      "count": 677
     },
     {
       "id": "dailystar",
@@ -24,7 +24,7 @@
       "url": "https://www.ittefaq.com.bd",
       "status": "cached",
       "reason": "HTTPError: 403",
-      "count": 34
+      "count": 32
     },
     {
       "id": "jugantor",
@@ -96,7 +96,7 @@
       "url": "https://www.jagonews24.com",
       "status": "ok",
       "reason": "",
-      "count": 800
+      "count": 797
     },
     {
       "id": "banglanews24",
@@ -152,7 +152,7 @@
       "url": "https://www.ajkerpatrika.com",
       "status": "ok",
       "reason": "",
-      "count": 594
+      "count": 595
     },
     {
       "id": "kalbela",
@@ -248,7 +248,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 246
+      "count": 248
     },
     {
       "id": "bbcbangla",
