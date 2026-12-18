@@ -1,7 +1,55 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T22:05:01.894800Z",
+  "generatedAt": "2026-12-18T22:36:25.031215Z",
   "articles": [
+    {
+      "id": "156a98e85e20e617185eac87",
+      "sourceId": "jagonews",
+      "sourceName": "জাগো নিউজ ২৪",
+      "title": "খালেদা জিয়া একজন ব্যক্তির নাম নয়, এটি ইতিহাসের একটি উজ্জ্বল অধ্যায়",
+      "description": "বিএনপির ভারপ্রাপ্ত মহাসচিব রুহুল কবির রিজভী বলেছেন, খালেদা জিয়া শুধু একজন ব্যক্তির নাম নয়, এটি ইতিহাসের একটি উজ্জ্বল...",
+      "url": "https://www.jagonews24.com/campus/news/1191573",
+      "canonicalUrl": "https://jagonews24.com/campus/news/1191573",
+      "guid": "https://www.jagonews24.com/campus/news/1191573",
+      "publishedAt": "2026-12-18T22:31:15Z",
+      "firstSeenAt": "2026-12-18T22:36:25.031215Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "38b0ee2ac4fd902c1e40d6e6e8310b0caa45fcaecc8a7d1bc6193943fd3bf7c2"
+    },
+    {
+      "id": "8ea077240cb5053f9e0676a4",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Russell leads Bath to record away win at Newcastle",
+      "description": "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o#8",
+      "publishedAt": "2026-12-18T22:27:36Z",
+      "firstSeenAt": "2026-12-18T22:36:25.031215Z",
+      "category": "sports",
+      "categoryName": "খেলা",
+      "isBreaking": false,
+      "contentHash": "5447cdf44b0ecfc1ce89f4fb36323d64fd70db3200f5efbe70cb3a64651b7dea"
+    },
+    {
+      "id": "670ee8fc5001215a9eb7c6f2",
+      "sourceId": "prothomalo",
+      "sourceName": "প্রথম আলো",
+      "title": "এই ধ্বংসযজ্ঞ ঠেকাতে পারিনি, স্বীকার করতে দ্বিধা নেই: সাবেক আইজিপি বাহারুল আলম",
+      "description": "প্রথম আলো ও দ্য ডেইলি স্টার কার্যালয়ে হামলা ও ধ্বংসযজ্ঞ ঠেকাতে না পারার কথা স্বীকার করেছেন তৎকালীন পুলিশের মহাপরিদর্শক (আইজিপি) বাহারুল আলম। হামলার এক বছর পর…",
+      "url": "https://www.prothomalo.com/bangladesh/v97p2vazp1",
+      "canonicalUrl": "https://prothomalo.com/bangladesh/v97p2vazp1",
+      "guid": "39c6fcf5-eb2d-4298-a6ae-fc43018c5bcd",
+      "publishedAt": "2026-12-18T22:00:00Z",
+      "firstSeenAt": "2026-12-18T22:36:25.031215Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "7cf1b577e21349bbd0661b9dda60700c151d79b61f00ff0c572ffb1f87419cf6"
+    },
     {
       "id": "9bdee9c6b99495d08e851d83",
       "sourceId": "bbcnews",
@@ -38,8 +86,8 @@
       "id": "2917c348b60930504349ef5c",
       "sourceId": "bbcnews",
       "sourceName": "BBC News",
-      "title": "Debutant Coates, 20, beats two-time winner Wright",
-      "description": "Debutant Henry Coates produces a scintillating display to beat two-time winner Peter Wright at the PDC World Championship.",
+      "title": "Van Gerwen through and Coates beats Wright",
+      "description": "Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright.",
       "url": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss",
       "canonicalUrl": "https://bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_campaign=rss&at_medium=RSS",
       "guid": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo#8",
@@ -48,7 +96,7 @@
       "category": "sports",
       "categoryName": "খেলা",
       "isBreaking": false,
-      "contentHash": "5d7f23e4121a67e3c878d452cd7cae594ba889f029837ae97bc9e4e3594eee5c"
+      "contentHash": "fcf4ecfbc29bfed2f9dd6a6d9487b2e35078a2c7f9d0a972ba7e142c4b368786"
     },
     {
       "id": "fbe8f66fe61bf1089fc89639",
@@ -659,6 +707,54 @@
       "contentHash": "6f2fdd1631cdc1ced24fa6f2a9ad75b6d9b2b870c1ee9b232cf8594dcb303561"
     },
     {
+      "id": "fd9b2162d748f82d02413ffd",
+      "sourceId": "dailystar",
+      "sourceName": "The Daily Star",
+      "title": "BB dissolves Padma Bank board, places administrator",
+      "description": "Bangladesh Bank has appointed its Executive Director Md Moksuduzzaman as administrator of Padma Bank, dissolving the troubled lender’s board of directors.",
+      "url": "https://www.thedailystar.net/news/bangladesh/news/bb-dissolves-padma-bank-board-places-administrator-4364361",
+      "canonicalUrl": "https://thedailystar.net/news/bangladesh/news/bb-dissolves-padma-bank-board-places-administrator-4364361",
+      "guid": "https://www.thedailystar.net/news/bangladesh/news/bb-dissolves-padma-bank-board-places-administrator-4364361",
+      "publishedAt": "2026-12-18T18:00:00Z",
+      "firstSeenAt": "2026-12-18T22:36:25.031215Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "7f3c023cd1d02c010fb0c8e850c19338b96c376e6632dff5f1f7b8d77abac1e5"
+    },
+    {
+      "id": "c0cda16357e223fead879d19",
+      "sourceId": "dailystar",
+      "sourceName": "The Daily Star",
+      "title": "Interim govt looked on as two dailies burned",
+      "description": "It was a night when every top government and security official The Daily Star was able to reach promised big, but delivered little.",
+      "url": "https://www.thedailystar.net/news/crime-justice/news/interim-govt-looked-two-dailies-burned-4364351",
+      "canonicalUrl": "https://thedailystar.net/news/crime-justice/news/interim-govt-looked-two-dailies-burned-4364351",
+      "guid": "https://www.thedailystar.net/news/crime-justice/news/interim-govt-looked-two-dailies-burned-4364351",
+      "publishedAt": "2026-12-18T18:00:00Z",
+      "firstSeenAt": "2026-12-18T22:36:25.031215Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "31b8b5fe25d30cb9c616987e207ad076e65d0d71e0b12603fc28be2e135d62aa"
+    },
+    {
+      "id": "23fa96f9b69326337b31ec78",
+      "sourceId": "dailystar",
+      "sourceName": "The Daily Star",
+      "title": "Jatra, rural fair halted after objections",
+      "description": "An 11-day rural fair and cultural programme scheduled to begin today was halted following objections by local Jamaat-e-Islami, Islami Jubo Andolan Bangladesh,…",
+      "url": "https://www.thedailystar.net/news/bangladesh/news/jatra-rural-fair-halted-after-objections-4364356",
+      "canonicalUrl": "https://thedailystar.net/news/bangladesh/news/jatra-rural-fair-halted-after-objections-4364356",
+      "guid": "https://www.thedailystar.net/news/bangladesh/news/jatra-rural-fair-halted-after-objections-4364356",
+      "publishedAt": "2026-12-18T18:00:00Z",
+      "firstSeenAt": "2026-12-18T22:36:25.031215Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "7830407255cdf2ec011289feac056bd8f52bff1dfb902c86dd56548a726d604d"
+    },
+    {
       "id": "f4bb41d16924be4b2ba2b94a",
       "sourceId": "dailystar",
       "sourceName": "The Daily Star",
@@ -769,6 +865,22 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "6d7f08b21a88bb7784bbaa77b84bff13d2d07b8463681d57a68b7a9d64298ca9"
+    },
+    {
+      "id": "2ccc33dcead45bb27af53bd5",
+      "sourceId": "dailystar",
+      "sourceName": "The Daily Star",
+      "title": "Mohammad Asafuddowlah passes away",
+      "description": "Mohammad Asafuddowlah, former bureaucrat and renowned cultural personality, died at his residence in Dhaka yesterday. He was 90.",
+      "url": "https://www.thedailystar.net/news/bangladesh/obituary/news/mohammad-asafuddowlah-passes-away-4364376",
+      "canonicalUrl": "https://thedailystar.net/news/bangladesh/obituary/news/mohammad-asafuddowlah-passes-away-4364376",
+      "guid": "https://www.thedailystar.net/news/bangladesh/obituary/news/mohammad-asafuddowlah-passes-away-4364376",
+      "publishedAt": "2026-12-18T18:00:00Z",
+      "firstSeenAt": "2026-12-18T12:49:13.524905Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "b93ba22befe37160dc1ae0327e3a6cdbae60c954b11dbb0b1e6779f9fdbeef89"
     },
     {
       "id": "5e2e66a6f890fdf4899e3c6e",
@@ -1463,7 +1575,7 @@
       "sourceId": "jagonews",
       "sourceName": "জাগো নিউজ ২৪",
       "title": "সীতাকুণ্ডে একদিনে ৪ মরদেহ উদ্ধার",
-      "description": "চট্টগ্রামের সীতাকুণ্ডে পৃথক চারটি স্থান থেকে একদিনে চারজনের মরদেহ উদ্ধার করেছে পুলিশ। বৃহস্পতিবার (১৭ ডিসেম্বর) দিনগত রাত থেকে শুক্রবার সন্ধ্যা পর্যন্ত...",
+      "description": "সীতাকুণ্ডে একদিনে ৪ মরদেহ উদ্ধার",
       "url": "https://www.jagonews24.com/country/news/1191558",
       "canonicalUrl": "https://jagonews24.com/country/news/1191558",
       "guid": "https://www.jagonews24.com/country/news/1191558",
@@ -1472,7 +1584,7 @@
       "category": "national",
       "categoryName": "জাতীয়",
       "isBreaking": false,
-      "contentHash": "8dcf2a31a4c6672ac85f3610fe79737cd9c23173ceb3baaf3295b183e2c25c38"
+      "contentHash": "0434f2e525a5d840282b0b62d45b52c513e58e45de66e153d2a60b36265e06d0"
     },
     {
       "id": "fcb22c619d79eb9185ede595",
@@ -5121,22 +5233,6 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "a43f30a211724eaf7dc5be20fc72ee02bc59f8eca96f43fc43c0f20dff3385e8"
-    },
-    {
-      "id": "2ccc33dcead45bb27af53bd5",
-      "sourceId": "dailystar",
-      "sourceName": "The Daily Star",
-      "title": "Mohammad Asafuddowlah passes away",
-      "description": "He was a veteran Bangladeshi bureaucrat, lyricist, composer, poet, and the founding editor of the English daily The Bangladesh Today",
-      "url": "https://www.thedailystar.net/news/bangladesh/obituary/news/mohammad-asafuddowlah-passes-away-4363996",
-      "canonicalUrl": "https://thedailystar.net/news/bangladesh/obituary/news/mohammad-asafuddowlah-passes-away-4363996",
-      "guid": "https://www.thedailystar.net/news/bangladesh/obituary/news/mohammad-asafuddowlah-passes-away-4363996",
-      "publishedAt": "2026-12-18T11:28:25Z",
-      "firstSeenAt": "2026-12-18T12:49:13.524905Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "85310c092e5b6250534562f7b9d5941575256f676475d84f39350321aec1a755"
     },
     {
       "id": "78427510f9d2eeebf226bd87",
@@ -47905,102 +48001,6 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "cf3cafe00e1f90c5d4b5dcb3847f4380bf43e6cd148304d0795ad1e66cfd13db"
-    },
-    {
-      "id": "3d98695570dd6a4b4316ab07",
-      "sourceId": "deshrupantor",
-      "sourceName": "দেশ রূপান্তর",
-      "title": "কুমিল্লায় দুই কিশোরী নিখোঁজ, উদ্ধারে পুলিশের অভিযান",
-      "description": "কুমিল্লার সদর দক্ষিণ উপজেলায় স্কুলে যাওয়ার কথা বলে বাড়ি থেকে বের হওয়ার পর ১০ দিন ধরে নিখোঁজ রয়েছে দুই কিশোরী। তাদের একজন ষষ্ঠ শ্রেণির শিক্ষার্থী। স্বজনদের…",
-      "url": "https://www.deshrupantor.com/742899/%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%95%E0%A6%BF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%80-%E0%A6%A8%E0%A6%BF%E0%A6%96%E0%A7%8B%E0%A6%81%E0%A6%9C-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0",
-      "canonicalUrl": "https://deshrupantor.com/742899/%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%95%E0%A6%BF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%80-%E0%A6%A8%E0%A6%BF%E0%A6%96%E0%A7%8B%E0%A6%81%E0%A6%9C-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0",
-      "guid": "https://www.deshrupantor.com/742899/%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%95%E0%A6%BF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%80-%E0%A6%A8%E0%A6%BF%E0%A6%96%E0%A7%8B%E0%A6%81%E0%A6%9C-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0",
-      "publishedAt": "2026-12-15T12:47:17Z",
-      "firstSeenAt": "2026-12-15T14:25:15.871119Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "e0250de0e64875c2d911a6c0ae9b32ccbb48884f24b4ccb4029fe6b826682c18"
-    },
-    {
-      "id": "3d593ede41b4cab35a564592",
-      "sourceId": "prothomalo",
-      "sourceName": "প্রথম আলো",
-      "title": "সরকার ব্যবস্থা না নিলে আওয়ামী লীগ বাংলাদেশকে শ্মশানে পরিণত করবে",
-      "description": "জাতীয় নাগরিক পার্টির (এনসিপি) জ্যেষ্ঠ যুগ্ম সদস্যসচিব সারজিস আলমকে হত্যার উদ্দেশ্যে তাঁর পঞ্চগড়ের বাড়িতে আগুন দেওয়া হয়েছে বলে অভিযোগ করেছেন দলটির সদস্যসচি…",
-      "url": "https://www.prothomalo.com/politics/1cpc6zh1dw",
-      "canonicalUrl": "https://prothomalo.com/politics/1cpc6zh1dw",
-      "guid": "83755b0b-4750-470b-a1ab-145eeb345f89",
-      "publishedAt": "2026-12-15T12:46:52Z",
-      "firstSeenAt": "2026-12-15T14:25:15.871119Z",
-      "category": "politics",
-      "categoryName": "রাজনীতি",
-      "isBreaking": false,
-      "contentHash": "0dd5dfe6d8c32f2d4983d6b0eb0c12a8c4dc8980fbf84bc7d43a20f5c54a9e36"
-    },
-    {
-      "id": "7619aa764ea6c33046c5fc17",
-      "sourceId": "dhakatribune",
-      "sourceName": "Dhaka Tribune",
-      "title": "13th parliament’s fifth session to begin January 4",
-      "description": "President summons session at 4pm under Article 72(1) of the Constitution; previous session ended on November 18 after eight sittings Details",
-      "url": "https://www.dhakatribune.com/bangladesh/parliament/427644/13th-parliament%E2%80%99s-fifth-session-to-begin-january-4",
-      "canonicalUrl": "https://dhakatribune.com/bangladesh/parliament/427644/13th-parliament%E2%80%99s-fifth-session-to-begin-january-4",
-      "guid": "https://www.dhakatribune.com/bangladesh/parliament/427644/13th-parliament%E2%80%99s-fifth-session-to-begin-january-4",
-      "publishedAt": "2026-12-15T12:46:01Z",
-      "firstSeenAt": "2026-12-15T12:30:34.941179Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "a731d1ac23a177a40833b6248d94f346aeea28f07cf5c2826c2639ed54310d97"
-    },
-    {
-      "id": "377b618e843db242584fcb46",
-      "sourceId": "prothomalo",
-      "sourceName": "প্রথম আলো",
-      "title": "জি-২০ সম্মেলনে একসঙ্গে হাঁটলেন তিন নেতা ট্রাম্প, সি ও মোদি",
-      "description": "যুক্তরাষ্ট্রের মিয়ামিতে অনুষ্ঠিত জি-২০ শীর্ষ সম্মেলনে ১৪ ডিসেম্বর প্রথম সারিতে হাঁটতে দেখা যায় মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প, চীনের প্রেসিডেন্ট সি চিন…",
-      "url": "https://www.prothomalo.com/video/international/hnnba1ps1l",
-      "canonicalUrl": "https://prothomalo.com/video/international/hnnba1ps1l",
-      "guid": "a4ca3445-59c8-4a17-b385-852d2630922a",
-      "publishedAt": "2026-12-15T12:45:00Z",
-      "firstSeenAt": "2026-12-15T14:25:15.871119Z",
-      "category": "international",
-      "categoryName": "আন্তর্জাতিক",
-      "isBreaking": false,
-      "contentHash": "135c850172535a67bdc7a2cf45e6b2615a4ec182aa7b48fd02055ad3ff560599"
-    },
-    {
-      "id": "dfec05a4342a4acedc0c9ced",
-      "sourceId": "dhakatribune",
-      "sourceName": "Dhaka Tribune",
-      "title": "UN: Nearly 300 killed in nine days in Haiti gangs crackdown",
-      "description": "Actual casualty figures are likely higher, according to the United Nations Haitian police and Salvadoran soldiers participated in the security operation Details",
-      "url": "https://www.dhakatribune.com/world/asia/427652/un-nearly-300-killed-in-nine-days-in-haiti-gangs",
-      "canonicalUrl": "https://dhakatribune.com/world/asia/427652/un-nearly-300-killed-in-nine-days-in-haiti-gangs",
-      "guid": "https://www.dhakatribune.com/world/asia/427652/un-nearly-300-killed-in-nine-days-in-haiti-gangs",
-      "publishedAt": "2026-12-15T12:44:53Z",
-      "firstSeenAt": "2026-12-15T14:25:15.871119Z",
-      "category": "international",
-      "categoryName": "আন্তর্জাতিক",
-      "isBreaking": false,
-      "contentHash": "f3e2351f10217920665495fdbe4c676327fd8a352fd8672ef023d6187cd69f34"
-    },
-    {
-      "id": "ff26f0980bc3ad6656642fd1",
-      "sourceId": "jagonews",
-      "sourceName": "জাগো নিউজ ২৪",
-      "title": "জাবিতে ভর্তি আবেদনের সময় বাড়ল",
-      "description": "জাবিতে ভর্তি আবেদনের সময় বাড়ল",
-      "url": "https://www.jagonews24.com/campus/news/1190666",
-      "canonicalUrl": "https://jagonews24.com/campus/news/1190666",
-      "guid": "https://www.jagonews24.com/campus/news/1190666",
-      "publishedAt": "2026-12-15T12:44:08Z",
-      "firstSeenAt": "2026-12-15T14:25:15.871119Z",
-      "category": "education",
-      "categoryName": "শিক্ষা",
-      "isBreaking": false,
-      "contentHash": "b1ba0e773e7f6cc021cc4c7314971057584340326e6088b7818943974a091ae0"
     }
   ],
   "sources": [
@@ -48010,7 +48010,7 @@
       "url": "https://www.prothomalo.com",
       "status": "ok",
       "reason": "",
-      "count": 724
+      "count": 723
     },
     {
       "id": "dailystar",
@@ -48018,7 +48018,7 @@
       "url": "https://www.thedailystar.net",
       "status": "ok",
       "reason": "",
-      "count": 53
+      "count": 56
     },
     {
       "id": "ittefaq",
@@ -48066,7 +48066,7 @@
       "url": "https://www.dhakatribune.com",
       "status": "cached",
       "reason": "HTTPError: 403",
-      "count": 32
+      "count": 30
     },
     {
       "id": "banglatribune",
@@ -48146,7 +48146,7 @@
       "url": "https://www.deshrupantor.com",
       "status": "cached",
       "reason": "HTTPError: 403",
-      "count": 65
+      "count": 64
     },
     {
       "id": "ajkerpatrika",
@@ -48250,7 +48250,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 289
+      "count": 290
     },
     {
       "id": "bbcbangla",
