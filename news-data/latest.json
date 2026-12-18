@@ -1,7 +1,23 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T20:34:56.287924Z",
+  "generatedAt": "2026-12-18T21:09:57.307271Z",
   "articles": [
+    {
+      "id": "57c3a318688f34c105a33546",
+      "sourceId": "ajkerpatrika",
+      "sourceName": "আজকের পত্রিকা",
+      "title": "আজকের নামাজের সময়সূচি: ১৯ ডিসেম্বর ২০২৬",
+      "description": "নামাজ আমাদের জীবনের এক অবিচ্ছেদ্য অংশ। একজন মুমিনের জন্য নামাজ হলো আধ্যাত্মিক প্রশান্তি ও জীবনের বরকত লাভের সর্বোত্তম মাধ্যম। প্রতিদিন সময়মতো নামাজ আদায় করা…",
+      "url": "https://www.ajkerpatrika.com/islam/ajpo78q23703p",
+      "canonicalUrl": "https://ajkerpatrika.com/islam/ajpo78q23703p",
+      "guid": "https://www.ajkerpatrika.com/islam/ajpo78q23703p",
+      "publishedAt": "2026-12-18T21:00:55Z",
+      "firstSeenAt": "2026-12-18T21:09:57.307271Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "e025fd306ee66fb0578add694099f671afa2f1439c4ea8d9dde687642046ce12"
+    },
     {
       "id": "e6b598670e04941f202b80f5",
       "sourceId": "bbcnews",
@@ -47985,22 +48001,6 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "761227d9da84221ecc0ccaf251152ab769c5f75f7088a29a38becce16ad8de22"
-    },
-    {
-      "id": "4ce571b7b542283dbce1927f",
-      "sourceId": "prothomalo",
-      "sourceName": "প্রথম আলো",
-      "title": "‘রাষ্ট্র কি আমার সন্তানকে ফিরিয়ে দিতে পারবে’—কাঠগড়ায় কাঁদতে কাঁদতে বিচারককে বলেন যুব মহিলা লীগ নেত্রী শারমিন",
-      "description": "‘আমি রাষ্ট্রের কাছে জামিন চাই না। এই রাষ্ট্রের কাছে আমার কিছুই চাওয়ার নেই। রাষ্ট্র কি আমার সন্তানকে ফিরিয়ে দিতে পারবে? এই রাষ্ট্র আমার সন্তানকে মেরে ফেলেছে’—…",
-      "url": "https://www.prothomalo.com/bangladesh/capital/j8mdrehukd",
-      "canonicalUrl": "https://prothomalo.com/bangladesh/capital/j8mdrehukd",
-      "guid": "e0030a23-0684-446d-9046-b813a0ac73aa",
-      "publishedAt": "2026-12-15T12:38:32Z",
-      "firstSeenAt": "2026-12-15T14:25:15.871119Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "5c6a80c63873ccdb961377dd7d35cf81a22de40e035af90d2fdaed38f4e47a77"
     }
   ],
   "sources": [
@@ -48010,7 +48010,7 @@
       "url": "https://www.prothomalo.com",
       "status": "ok",
       "reason": "",
-      "count": 727
+      "count": 726
     },
     {
       "id": "dailystar",
@@ -48154,7 +48154,7 @@
       "url": "https://www.ajkerpatrika.com",
       "status": "ok",
       "reason": "",
-      "count": 705
+      "count": 706
     },
     {
       "id": "kalbela",
