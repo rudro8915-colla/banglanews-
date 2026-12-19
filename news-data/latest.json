@@ -1,7 +1,55 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T19:59:33.104232Z",
+  "generatedAt": "2026-12-19T20:32:04.712675Z",
   "articles": [
+    {
+      "id": "214396cc4a08f62c68a2acd0",
+      "sourceId": "jagonews",
+      "sourceName": "জাগো নিউজ ২৪",
+      "title": "নতুন শিক্ষাবর্ষের পাঠ্যবই উদ্ধারের ঘটনায় মামলা, গ্রেফতার ৬",
+      "description": "নতুন শিক্ষাবর্ষের পাঠ্যবই উদ্ধারের ঘটনায় মামলা, গ্রেফতার ৬",
+      "url": "https://www.jagonews24.com/country/news/1191881",
+      "canonicalUrl": "https://jagonews24.com/country/news/1191881",
+      "guid": "https://www.jagonews24.com/country/news/1191881",
+      "publishedAt": "2026-12-19T20:31:12Z",
+      "firstSeenAt": "2026-12-19T20:32:04.712675Z",
+      "category": "education",
+      "categoryName": "শিক্ষা",
+      "isBreaking": false,
+      "contentHash": "b561ef975b4f5dee9a33b4d778d28cf2089fa657a125d80d8f6a83f2ffe2e38d"
+    },
+    {
+      "id": "a20e563b7985adc76956ba56",
+      "sourceId": "jagonews",
+      "sourceName": "জাগো নিউজ ২৪",
+      "title": "এলএলবি পরীক্ষায় নকল, ভিসির পরিদর্শনে এবার বহিষ্কার ১৮",
+      "description": "জাতীয় বিশ্ববিদ্যালয়ের অধীনে অনুষ্ঠিত এলএলবি প্রথম বর্ষের পরীক্ষায় ফের নকল ও অব্যবস্থাপনা ধরা পড়েছে। এবার রাজধানীর সেন্ট্রাল উইমেন কলেজ কেন্দ্রে...",
+      "url": "https://www.jagonews24.com/education/news/1191880",
+      "canonicalUrl": "https://jagonews24.com/education/news/1191880",
+      "guid": "https://www.jagonews24.com/education/news/1191880",
+      "publishedAt": "2026-12-19T20:10:54Z",
+      "firstSeenAt": "2026-12-19T20:32:04.712675Z",
+      "category": "education",
+      "categoryName": "শিক্ষা",
+      "isBreaking": false,
+      "contentHash": "da9547d7fda4e233cffc9f8b8b18cb5718725a5fa70c8ef5f878d1a20f74fa59"
+    },
+    {
+      "id": "143fff3459e465a64c5a9ad8",
+      "sourceId": "tbs",
+      "sourceName": "The Business Standard",
+      "title": "Nasa astronaut captures Bangladesh's rivers shimmering like silver from space",
+      "description": "Don Pettit says an almost perfectly circular reflection of the Moon caught his eye.",
+      "url": "https://www.tbsnews.net/bangladesh/nasa-astronaut-captures-bangladeshs-rivers-shimmering-silver-space-1637821",
+      "canonicalUrl": "https://tbsnews.net/bangladesh/nasa-astronaut-captures-bangladeshs-rivers-shimmering-silver-space-1637821",
+      "guid": "https://www.tbsnews.net/bangladesh/nasa-astronaut-captures-bangladeshs-rivers-shimmering-silver-space-1637821",
+      "publishedAt": "2026-12-19T20:00:00Z",
+      "firstSeenAt": "2026-12-19T20:32:04.712675Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "07a6411defe1b5202e4bb1f66289e34fe339a075a9c791404a1c31d805011887"
+    },
     {
       "id": "e925492bd41b194667b023d5",
       "sourceId": "jagonews",
@@ -17,6 +65,22 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "bbbcd451e200d389a58e0121290bdcf8e80711eadfc93d0d761ec406ca929808"
+    },
+    {
+      "id": "ebcc987493343abfdabf8a5c",
+      "sourceId": "prothomalo",
+      "sourceName": "প্রথম আলো",
+      "title": "গাজীপুরে কাগজের মিলে লুকিয়ে রাখা সরকারি পাঠ্যবই উদ্ধারের ঘটনায় গ্রেপ্তার ৬",
+      "description": "গত বৃহস্পতিবার সন্ধ্যায় শ্রীপুরের তেলিহাটি ইউনিয়নের তালতলী এলাকার একটি কাগজের মিলে পরিবেশ অধিদপ্তরের ভ্রাম্যমাণ আদালত পরিচালনার সময় এসব সরকারি পাঠ্যবই মজুত…",
+      "url": "https://www.prothomalo.com/bangladesh/crime/8iai72hrde",
+      "canonicalUrl": "https://prothomalo.com/bangladesh/crime/8iai72hrde",
+      "guid": "330e1ef5-0b04-4c78-84e6-4054a6283f4f",
+      "publishedAt": "2026-12-19T19:52:59Z",
+      "firstSeenAt": "2026-12-19T20:32:04.712675Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "e6aece4992a53f126b5ef46412eda21f49632d37cc1fdf497c2d8b1b47708383"
     },
     {
       "id": "05e3e14fdbcfa17104624aa1",
@@ -1431,7 +1495,7 @@
       "sourceId": "jagonews",
       "sourceName": "জাগো নিউজ ২৪",
       "title": "অভিনয়ে সফল নন গোবিন্দর মেয়ে, এখন কী করছেন টিনা?",
-      "description": "বলিউডে তারকা-সন্তানদের অভিষেক নতুন কিছু নয়। বাবা-মায়ের পরিচিতি অনেক সময় অভিনয়জগতে তাদের পথচলা সহজ করে দেয়। তবে তারকা পরিবারের...",
+      "description": "অভিনয়ে সফল নন গোবিন্দর মেয়ে, এখন কী করছেন টিনা?",
       "url": "https://www.jagonews24.com/entertainment/news/1191865",
       "canonicalUrl": "https://jagonews24.com/entertainment/news/1191865",
       "guid": "https://www.jagonews24.com/entertainment/news/1191865",
@@ -1440,7 +1504,7 @@
       "category": "entertainment",
       "categoryName": "বিনোদন",
       "isBreaking": false,
-      "contentHash": "e0678675f2640491a4f6132918360f6e0eece4884db8df3f5a75a0dbd7b5aaa8"
+      "contentHash": "38b44ada6c428c7d5dfae9b63ab39fbda50e59d90f56203c1f2eae5d87e2d055"
     },
     {
       "id": "7fa14eeefff690eb6c6f1649",
@@ -3722,7 +3786,7 @@
       "description": "The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.",
       "url": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
       "canonicalUrl": "https://bbc.co.uk/news/videos/cm0rkr4zz71ko?at_campaign=rss&at_medium=RSS",
-      "guid": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko#3",
+      "guid": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko#1",
       "publishedAt": "2026-12-19T13:17:05Z",
       "firstSeenAt": "2026-12-19T13:38:48.380924Z",
       "category": "international",
@@ -47937,70 +48001,6 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "f071439e50640d59f86e4f72cda1507ab85d214f1e7e404ebfa8a81f63845f46"
-    },
-    {
-      "id": "5685ef9ce8669ec872eb5978",
-      "sourceId": "jagonews",
-      "sourceName": "জাগো নিউজ ২৪",
-      "title": "ইসলামি ব্যাংকিংয়ে ঋণ পরিশোধে ব্যর্থ হলে গ্যারান্টরের বিরুদ্ধেও মামলা",
-      "description": "ইসলামি ব্যাংকিংয়ে ঋণ পরিশোধে ব্যর্থ হলে গ্যারান্টরের বিরুদ্ধেও মামলা",
-      "url": "https://www.jagonews24.com/economy/news/1190917",
-      "canonicalUrl": "https://jagonews24.com/economy/news/1190917",
-      "guid": "https://www.jagonews24.com/economy/news/1190917",
-      "publishedAt": "2026-12-16T09:49:03Z",
-      "firstSeenAt": "2026-12-16T09:51:38.965377Z",
-      "category": "economy",
-      "categoryName": "অর্থনীতি",
-      "isBreaking": false,
-      "contentHash": "6cc7ac74fc7e7745c39ba2c85ba0bc2400e2bbb63eebd30c746024627121db5b"
-    },
-    {
-      "id": "2f32fe0933ea979d90967f94",
-      "sourceId": "prothomalo",
-      "sourceName": "প্রথম আলো",
-      "title": "‘চেহারার ভাঁজগুলো একসঙ্গে উপভোগ করতে চাই’ বিবাহবার্ষিকীতে শশীর আবেগঘন পোস্ট",
-      "description": "২০২৪ সালের ১৬ ডিসেম্বর বিজয় দিবসে বিয়ের খবর জানিয়েছিলেন শারমীন জোহা শশী। বরের নাম খালিদ হোসাইন।",
-      "url": "https://www.prothomalo.com/entertainment/dhallywood/1qczz87p3f",
-      "canonicalUrl": "https://prothomalo.com/entertainment/dhallywood/1qczz87p3f",
-      "guid": "e950607f-20ce-4227-8f93-033ec6887866",
-      "publishedAt": "2026-12-16T09:47:27Z",
-      "firstSeenAt": "2026-12-16T10:49:20.551626Z",
-      "category": "entertainment",
-      "categoryName": "বিনোদন",
-      "isBreaking": false,
-      "contentHash": "5c0247f134a86328735ad4f62ee7578c970e0cbf9782e5f13659334f6fe3d066"
-    },
-    {
-      "id": "361042ee7e1894255a774fa4",
-      "sourceId": "ajkerpatrika",
-      "sourceName": "আজকের পত্রিকা",
-      "title": "বিজয়স্তম্ভে ফুল দেওয়া নিয়ে বিএনপির দুই পক্ষের সংঘর্ষ",
-      "description": "কুড়িগ্রামের নাগেশ্বরীর কচাকাটায় মহান বিজয় দিবসে বিজয়স্তম্ভে ফুল দেওয়া নিয়ে বিএনপির দুই পক্ষের মধ্যে ধস্তাধস্তি ও মারধরের ঘটনা ঘটেছে। এ সময় চারজনকে আটক ক…",
-      "url": "https://www.ajkerpatrika.com/bangladesh/kurigram/ajpe285uq71gr",
-      "canonicalUrl": "https://ajkerpatrika.com/bangladesh/kurigram/ajpe285uq71gr",
-      "guid": "https://www.ajkerpatrika.com/bangladesh/kurigram/ajpe285uq71gr",
-      "publishedAt": "2026-12-16T09:47:00Z",
-      "firstSeenAt": "2026-12-16T09:51:38.965377Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "142b4f719f027573a9bb9b17240a8696f6e087d4bd1cd618b4da0a1b21fb390e"
-    },
-    {
-      "id": "84a1753a65f2f4f3e4e256e3",
-      "sourceId": "prothomalo",
-      "sourceName": "প্রথম আলো",
-      "title": "জগন্নাথ বিশ্ববিদ্যালয়ে গোলাম আযমের ব্যঙ্গচিত্র, আঁকার পর মুছে ফেলা হলো পাকিস্তানের পতাকা",
-      "description": "জগন্নাথ বিশ্ববিদ্যালয়ের প্রধান ফটকের সামনে বিজয় দিবসে আঁকা পাকিস্তানের পতাকা ছাত্রদলের অনুরোধে রাতেই মুছে ফেলা হয়। তবে গোলাম আযমের ব্যঙ্গচিত্রটি রয়ে যায়।",
-      "url": "https://www.prothomalo.com/bangladesh/capital/xj7k7m78so",
-      "canonicalUrl": "https://prothomalo.com/bangladesh/capital/xj7k7m78so",
-      "guid": "f00113a5-634b-4d8e-8545-652935715a47",
-      "publishedAt": "2026-12-16T09:46:41Z",
-      "firstSeenAt": "2026-12-16T10:49:20.551626Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "1b6d1aefc6a5e4ba35c6b63f1efc8628aea14408a8f8e20a8fb18caad1c8cb2f"
     }
   ],
   "sources": [
@@ -48010,7 +48010,7 @@
       "url": "https://www.prothomalo.com",
       "status": "ok",
       "reason": "",
-      "count": 761
+      "count": 760
     },
     {
       "id": "dailystar",
@@ -48082,7 +48082,7 @@
       "url": "https://www.tbsnews.net",
       "status": "ok",
       "reason": "",
-      "count": 231
+      "count": 232
     },
     {
       "id": "bdnews24",
@@ -48098,7 +48098,7 @@
       "url": "https://www.jagonews24.com",
       "status": "ok",
       "reason": "",
-      "count": 829
+      "count": 830
     },
     {
       "id": "banglanews24",
@@ -48154,7 +48154,7 @@
       "url": "https://www.ajkerpatrika.com",
       "status": "ok",
       "reason": "",
-      "count": 746
+      "count": 745
     },
     {
       "id": "kalbela",
