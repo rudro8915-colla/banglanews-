@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T22:29:18.486651Z",
+  "generatedAt": "2026-12-19T22:58:40.539235Z",
   "sources": [
     {
       "id": "prothomalo",
@@ -152,7 +152,7 @@
       "url": "https://www.ajkerpatrika.com",
       "status": "ok",
       "reason": "",
-      "count": 751
+      "count": 750
     },
     {
       "id": "kalbela",
@@ -248,7 +248,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 272
+      "count": 273
     },
     {
       "id": "bbcbangla",

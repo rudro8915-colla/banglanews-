@@ -1,7 +1,23 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T22:29:18.486651Z",
+  "generatedAt": "2026-12-19T22:58:40.539235Z",
   "articles": [
+    {
+      "id": "771decd49be3d3e0fd2142e9",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
+      "description": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniar…",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo#9",
+      "publishedAt": "2026-12-19T22:30:48Z",
+      "firstSeenAt": "2026-12-19T22:58:40.539235Z",
+      "category": "sports",
+      "categoryName": "খেলা",
+      "isBreaking": false,
+      "contentHash": "69b26c70cb6a9256c04dc7ee810a7b720a98c43afb88c237c03628b65fa32e20"
+    },
     {
       "id": "43d2ae5f0a994ab1ad6218e3",
       "sourceId": "bbcnews",
@@ -47985,22 +48001,6 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "d476e51303990a262112985909407de686cbddf07cde253601ea8cd3d864416c"
-    },
-    {
-      "id": "3390a2c926d815dac2df9357",
-      "sourceId": "ajkerpatrika",
-      "sourceName": "আজকের পত্রিকা",
-      "title": "পেটিকোটের কোঁচড় থেকে ৯০০ পিস ইয়াবা উদ্ধারের দাবি, নারী গ্রেপ্তার",
-      "description": "কিশোরগঞ্জের কুলিয়ারচরে বিশেষ অভিযানে পেটিকোটের কোঁচড় থেকে ৯০০ পিস ইয়াবা ও ২১ হাজার টাকা উদ্ধারের দাবি করেছে পুলিশ। এ ঘটনায় আরজু বেগম নামে এক নারীকে গ্রেপ্ত…",
-      "url": "https://www.ajkerpatrika.com/bangladesh/kishoreganj/ajp2stp51mlt7",
-      "canonicalUrl": "https://ajkerpatrika.com/bangladesh/kishoreganj/ajp2stp51mlt7",
-      "guid": "https://www.ajkerpatrika.com/bangladesh/kishoreganj/ajp2stp51mlt7",
-      "publishedAt": "2026-12-16T10:13:30Z",
-      "firstSeenAt": "2026-12-16T10:49:20.551626Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "ed2f10e755e843741e44db35efb9c89849527f4b3b5b0f393464ebdd387e96c3"
     }
   ],
   "sources": [
@@ -48154,7 +48154,7 @@
       "url": "https://www.ajkerpatrika.com",
       "status": "ok",
       "reason": "",
-      "count": 751
+      "count": 750
     },
     {
       "id": "kalbela",
@@ -48250,7 +48250,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 272
+      "count": 273
     },
     {
       "id": "bbcbangla",
