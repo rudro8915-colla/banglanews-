@@ -2,8 +2,9 @@
   "schemaVersion": 1,
   "category": "national",
   "label": "জাতীয়",
-  "generatedAt": "2026-12-19T22:58:40.539235Z",
+  "generatedAt": "2026-12-19T23:27:04.545972Z",
   "articleIds": [
+    "4258f4b36376dc5ab640b564",
     "967f860f55d90281e1571819",
     "06f43d1acfbae04a718ed211",
     "42f7fc435ac58b5e27a6050b",
@@ -35,6 +36,7 @@
     "d0cb98d677ef3fe42242ada8",
     "895749bd5b2635d839859dba",
     "5513ce3820263882b6721c43",
+    "ea0e69eccf5e16d3f22a945a",
     "eafa16f4ac568b0e456f3631",
     "13a5adf0a8d31a747c9851e0",
     "00c346ffdd6d4df29e0a5234",
@@ -1677,9 +1679,6 @@
     "709dbbf6174016a2c21774b9",
     "379942e1de94e15b1a3bc98b",
     "030e54ed68d1746ccab54c30",
-    "db0ea674944dd42dbf3fe6b4",
-    "c07f7777c310b6c8a474d7c6",
-    "f5b02cd2bf20ba0a9bd1482b",
-    "38f545b98072d561efe10563"
+    "db0ea674944dd42dbf3fe6b4"
   ]
 }

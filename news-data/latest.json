@@ -1,7 +1,55 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T22:58:40.539235Z",
+  "generatedAt": "2026-12-19T23:27:04.545972Z",
   "articles": [
+    {
+      "id": "fc8bc11cf8c37b63bebbdaf7",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Match of the Day",
+      "description": "Five games from the Premier League, including high-flying Hull’s trip to Manchester City.",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035znn?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/iplayer/episode/m0035znn?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/iplayer/episode/m0035znn#9",
+      "publishedAt": "2026-12-19T23:37:55Z",
+      "firstSeenAt": "2026-12-19T23:27:04.545972Z",
+      "category": "international",
+      "categoryName": "আন্তর্জাতিক",
+      "isBreaking": false,
+      "contentHash": "33d4a1c9e56a36bdaadbe56d39dbb1e450809d4173b990e9f1ec753bf3d977ab"
+    },
+    {
+      "id": "4258f4b36376dc5ab640b564",
+      "sourceId": "jagonews",
+      "sourceName": "জাগো নিউজ ২৪",
+      "title": "রাতভর পাহাড়ি সীমান্ত পাহারায় বিজিবির সঙ্গে স্থানীয়রাও",
+      "description": "সীমান্তে অবৈধ অনুপ্রবেশ, পুশ-ইন, মাদক ও পণ্য চোরাচালানসহ নানা অপতৎপরতা ঠেকাতে রাতের বেলায় নজরদারি জোরদার করেছে বর্ডার গার্ড বাংলাদেশ...",
+      "url": "https://www.jagonews24.com/country/news/1191884",
+      "canonicalUrl": "https://jagonews24.com/country/news/1191884",
+      "guid": "https://www.jagonews24.com/country/news/1191884",
+      "publishedAt": "2026-12-19T23:15:17Z",
+      "firstSeenAt": "2026-12-19T23:27:04.545972Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "11904230a1325e1b438bb44214193142f34bceb417ad32024d2f03a4685452ba"
+    },
+    {
+      "id": "a8f83f03f50418f09fa91c5a",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "description": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cwgklldrp8lko?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko#2",
+      "publishedAt": "2026-12-19T23:05:29Z",
+      "firstSeenAt": "2026-12-19T23:27:04.545972Z",
+      "category": "international",
+      "categoryName": "আন্তর্জাতিক",
+      "isBreaking": false,
+      "contentHash": "4ea9c502aeecb08ba103cc1a32baa643c820489b056644f03d8aa60c8137984c"
+    },
     {
       "id": "771decd49be3d3e0fd2142e9",
       "sourceId": "bbcnews",
@@ -801,6 +849,22 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "9d18c5d7a823bf449083a714f4e1d0744488be1ebef9d29b55397f79e7bbd2d4"
+    },
+    {
+      "id": "ea0e69eccf5e16d3f22a945a",
+      "sourceId": "dailystar",
+      "sourceName": "The Daily Star",
+      "title": "Unite to protect independence, sovereignty",
+      "description": "Retired armed forces officers yesterday called for national unity to protect the country’s independence and sovereignty amid what they described as growing int…",
+      "url": "https://www.thedailystar.net/news/bangladesh/news/unite-protect-independence-sovereignty-4365056",
+      "canonicalUrl": "https://thedailystar.net/news/bangladesh/news/unite-protect-independence-sovereignty-4365056",
+      "guid": "https://www.thedailystar.net/news/bangladesh/news/unite-protect-independence-sovereignty-4365056",
+      "publishedAt": "2026-12-19T18:00:00Z",
+      "firstSeenAt": "2026-12-19T23:27:04.545972Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "b84084893e5c73c592d245f148f32a151c0043de9a3d0533d338bc6de900df63"
     },
     {
       "id": "eafa16f4ac568b0e456f3631",
@@ -1719,7 +1783,7 @@
       "sourceId": "jagonews",
       "sourceName": "জাগো নিউজ ২৪",
       "title": "শাবনূরের জন্মদিনে মৌসুমীর বিশেষ পরিকল্পনা, কী বললেন অভিনেত্রী?",
-      "description": "ঢালিউডের দুই জনপ্রিয় চিত্রনায়িকা মৌসুমী ও শাবনূর। দীর্ঘদিন পর আবারও একসঙ্গে দেখা গেল এই দুই তারকাকে। উপলক্ষ ছিল শাবনূরের জন্মদিন। প্রিয়...",
+      "description": "শাবনূরের জন্মদিনে মৌসুমীর বিশেষ পরিকল্পনা, কী বললেন অভিনেত্রী?",
       "url": "https://www.jagonews24.com/entertainment/news/1191869",
       "canonicalUrl": "https://jagonews24.com/entertainment/news/1191869",
       "guid": "https://www.jagonews24.com/entertainment/news/1191869",
@@ -1728,7 +1792,7 @@
       "category": "entertainment",
       "categoryName": "বিনোদন",
       "isBreaking": false,
-      "contentHash": "674967fd8f4cc85ef294d3e5ceb7d940ee1a20de00a35d882b4d753a890ee408"
+      "contentHash": "60c1657100b9f582c8cef90286af5442b22c04d5e0c3f2fa195b3e67402eb39c"
     },
     {
       "id": "b1ffb31623465431d023db1a",
@@ -47937,70 +48001,6 @@
       "categoryName": "রাজনীতি",
       "isBreaking": false,
       "contentHash": "50317e5f96f57253efbe97cb131298045f27731d7d59566325198a5e673d2a92"
-    },
-    {
-      "id": "bf2050c8f1bf5ce6064d5edf",
-      "sourceId": "jagonews",
-      "sourceName": "জাগো নিউজ ২৪",
-      "title": "আইপিএলে শেষ মুহূর্তে পাঁচ বাংলাদেশি, পেছনের গল্প জানালেন তামিম",
-      "description": "আইপিএলে শেষ মুহূর্তে পাঁচ বাংলাদেশি, পেছনের গল্প জানালেন তামিম",
-      "url": "https://www.jagonews24.com/sports/cricket/1190925",
-      "canonicalUrl": "https://jagonews24.com/sports/cricket/1190925",
-      "guid": "https://www.jagonews24.com/sports/cricket/1190925",
-      "publishedAt": "2026-12-16T10:17:45Z",
-      "firstSeenAt": "2026-12-16T10:49:20.551626Z",
-      "category": "sports",
-      "categoryName": "খেলা",
-      "isBreaking": false,
-      "contentHash": "2b4d7ed20d7bf051c05d6d368850bfc8aead480156da20d2eb3f6521703297af"
-    },
-    {
-      "id": "c07f7777c310b6c8a474d7c6",
-      "sourceId": "ajkerpatrika",
-      "sourceName": "আজকের পত্রিকা",
-      "title": "বসার আসন না পেয়ে বিজয় দিবসে উপজেলা প্রশাসনের অনুষ্ঠান বর্জন জামায়াতের",
-      "description": "কুষ্টিয়ার ভেড়ামারায় মহান বিজয় দিবসের অনুষ্ঠানে বসার আসন না পেয়ে অনুষ্ঠান বর্জন করেছেন উপজেলা জামায়াতে ইসলামীর নেতারা। সংসদ সদস্যের প্রতিনিধি হিসেবে অনুষ্…",
-      "url": "https://www.ajkerpatrika.com/bangladesh/kushtia/ajp6ws2ldq1ok",
-      "canonicalUrl": "https://ajkerpatrika.com/bangladesh/kushtia/ajp6ws2ldq1ok",
-      "guid": "https://www.ajkerpatrika.com/bangladesh/kushtia/ajp6ws2ldq1ok",
-      "publishedAt": "2026-12-16T10:16:23Z",
-      "firstSeenAt": "2026-12-16T10:49:20.551626Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "a097d984229f4d94c985a7f6e73b52a858c058b1c238bb1858d1c39a19d15057"
-    },
-    {
-      "id": "f5b02cd2bf20ba0a9bd1482b",
-      "sourceId": "prothomalo",
-      "sourceName": "প্রথম আলো",
-      "title": "মবের নতুন চেহারা কি ‘দলীয় পুলিশগিরি’",
-      "description": "অন্তর্বর্তী আমলের মব সহিংসতা কি এখন ‘পলিটিক্যাল ভিজিল্যান্টিজম’ অর্থাৎ ‘দলীয় পুলিশগিরি’তে পরিণত হচ্ছে?",
-      "url": "https://www.prothomalo.com/opinion/column/e4l0e8c5pn",
-      "canonicalUrl": "https://prothomalo.com/opinion/column/e4l0e8c5pn",
-      "guid": "69a1c1fb-ba17-408e-ba1d-2f2b4350cc9b",
-      "publishedAt": "2026-12-16T10:14:00Z",
-      "firstSeenAt": "2026-12-16T10:49:20.551626Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "f6bfba4758cc0fa1102d7dd99db54950a34f23a48ed4960c9eeb6f67a0453083"
-    },
-    {
-      "id": "38f545b98072d561efe10563",
-      "sourceId": "prothomalo",
-      "sourceName": "প্রথম আলো",
-      "title": "সাভারে স্মৃতিসৌধে মানুষের ঢল, বীর শহীদদের প্রতি শ্রদ্ধা",
-      "description": "মহান বিজয় দিবসে সাভারের জাতীয় স্মৃতিসৌধে বীর শহীদদের প্রতি বিভিন্ন শ্রেণি-পেশার মানুষের শ্রদ্ধা নিবেদন।",
-      "url": "https://www.prothomalo.com/bangladesh/district/ik522bc6x4",
-      "canonicalUrl": "https://prothomalo.com/bangladesh/district/ik522bc6x4",
-      "guid": "5535cdc5-43e0-4985-87ca-eafcb51628c3",
-      "publishedAt": "2026-12-16T10:13:57Z",
-      "firstSeenAt": "2026-12-16T10:49:20.551626Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "d476e51303990a262112985909407de686cbddf07cde253601ea8cd3d864416c"
     }
   ],
   "sources": [
@@ -48010,7 +48010,7 @@
       "url": "https://www.prothomalo.com",
       "status": "ok",
       "reason": "",
-      "count": 749
+      "count": 747
     },
     {
       "id": "dailystar",
@@ -48018,7 +48018,7 @@
       "url": "https://www.thedailystar.net",
       "status": "ok",
       "reason": "",
-      "count": 54
+      "count": 55
     },
     {
       "id": "ittefaq",
@@ -48154,7 +48154,7 @@
       "url": "https://www.ajkerpatrika.com",
       "status": "ok",
       "reason": "",
-      "count": 750
+      "count": 749
     },
     {
       "id": "kalbela",
@@ -48250,7 +48250,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 273
+      "count": 275
     },
     {
       "id": "bbcbangla",
