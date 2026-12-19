@@ -1,7 +1,119 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T00:00:17.407777Z",
+  "generatedAt": "2026-12-19T00:53:03.899710Z",
   "articles": [
+    {
+      "id": "04962a6cfa18a81a155187b7",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "description": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cm8686wjj5z7o?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o#1",
+      "publishedAt": "2026-12-19T00:33:50Z",
+      "firstSeenAt": "2026-12-18T23:06:59.771014Z",
+      "category": "international",
+      "categoryName": "আন্তর্জাতিক",
+      "isBreaking": false,
+      "contentHash": "57069b5eaf68a8f7abe8cc379db8a6c313895ac6898b2c50314477a305d31348"
+    },
+    {
+      "id": "25cb9494e8b8d9d40aa2ddb5",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
+      "description": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.",
+      "url": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/cmlydvp4wdw5o?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o#1",
+      "publishedAt": "2026-12-19T00:27:37Z",
+      "firstSeenAt": "2026-12-19T00:53:03.899710Z",
+      "category": "international",
+      "categoryName": "আন্তর্জাতিক",
+      "isBreaking": false,
+      "contentHash": "dcee876af17929ca99751f280ab5b16adb7197b892af4f0ba1578a5afb867675"
+    },
+    {
+      "id": "26df356a5d51a395eddcdbcd",
+      "sourceId": "jagonews",
+      "sourceName": "জাগো নিউজ ২৪",
+      "title": "লোহাগড়ায় দু’পক্ষের সংঘর্ষে নিহত ২",
+      "description": "নড়াইলের লোহাগড়া উপজেলায় আধিপত্য বিস্তারের জেরে দু’পক্ষের সংঘর্ষে রবিউল মুন্সি (৪৫), মফিজ মোল্যা (৫০) নামে দুই ব্যক্তি নিহত হয়েছেন। এ ঘটনায় উভয়পক্ষের বেশ…",
+      "url": "https://www.jagonews24.com/country/news/1191578",
+      "canonicalUrl": "https://jagonews24.com/country/news/1191578",
+      "guid": "https://www.jagonews24.com/country/news/1191578",
+      "publishedAt": "2026-12-19T00:22:06Z",
+      "firstSeenAt": "2026-12-19T00:53:03.899710Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "b62cedf82e5cd017b312d0c4ab4a7d8ec91f0778a289d86802d101ed64e8935a"
+    },
+    {
+      "id": "ac9b21bc25f63b204c90553c",
+      "sourceId": "jagonews",
+      "sourceName": "জাগো নিউজ ২৪",
+      "title": "মানিকগঞ্জে একের পর এক ককটেল বিস্ফোরণ, বাসে আগুন",
+      "description": "মানিকগঞ্জের বিভিন্ন স্থানে একের পর এক ককটেল বিস্ফোরণের ঘটনা ঘটেছে। শুক্রবার (১৮ ডিসেম্বর) সন্ধ্যা থেকে গভীর রাত পর্যন্ত জেলার সদর...",
+      "url": "https://www.jagonews24.com/country/news/1191577",
+      "canonicalUrl": "https://jagonews24.com/country/news/1191577",
+      "guid": "https://www.jagonews24.com/country/news/1191577",
+      "publishedAt": "2026-12-19T00:17:07Z",
+      "firstSeenAt": "2026-12-19T00:53:03.899710Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "05995766a9d8db0d437f19d2c5932619bf8ccd974c4a0aab43b15e5059c85812"
+    },
+    {
+      "id": "6c9b9da4cd53f38774f62ebe",
+      "sourceId": "azadi",
+      "sourceName": "দৈনিক আজাদী",
+      "title": "নানা কর্মসূচিতে মহান বিজয় দিবস উদযাপন",
+      "description": "যথাযোগ্য মর্যাদা, গভীর শ্রদ্ধা ও উৎসবমুখর পরিবেশে চট্টগ্রাম নগরী ও জেলা–উপজেলায় পালিত হয়েছে মহান বিজয় দিবস। এ উপলক্ষে আলোচনা সভা, বিজয় র‌্যালি ও খাবার বিতর…",
+      "url": "https://dainikazadi.net/%e0%a6%a8%e0%a6%be%e0%a6%a8%e0%a6%be-%e0%a6%95%e0%a6%b0%e0%a7%8d%e0%a6%ae%e0%a6%b8%e0%a7%82%e0%a6%9a%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%ae%e0%a6%b9%e0%a6%be%e0%a6%a8-%e0%a6%ac%e0%a6%bf%e0%a6%9c/",
+      "canonicalUrl": "https://dainikazadi.net/%e0%a6%a8%e0%a6%be%e0%a6%a8%e0%a6%be-%e0%a6%95%e0%a6%b0%e0%a7%8d%e0%a6%ae%e0%a6%b8%e0%a7%82%e0%a6%9a%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%ae%e0%a6%b9%e0%a6%be%e0%a6%a8-%e0%a6%ac%e0%a6%bf%e0%a6%9c",
+      "guid": "https://dainikazadi.net/?p=897293",
+      "publishedAt": "2026-12-19T00:10:29Z",
+      "firstSeenAt": "2026-12-19T00:53:03.899710Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "21e030de158bb8be79f180f3729b4c4ac669c4f89113fa86a6d3f6d1b8c8a176"
+    },
+    {
+      "id": "9ae36f79f9adcf4f137ec5bf",
+      "sourceId": "azadi",
+      "sourceName": "দৈনিক আজাদী",
+      "title": "গ্রিন বার্ডস ইন্টারন্যাশনাল স্কুলে সভা",
+      "description": "আনন্দ, উচ্ছ্বাস ও উৎসবমুখর পরিবেশে ১৭ ডিসেম্বর অনুষ্ঠিত হলো গ্রিন বার্ডস ইন্টারন্যাশনাল স্কুলের সভা ও বার্ষিক ফল প্রকাশ উৎসব। গ্রিন বাডস ইন্টারন্যাশনাল স্কুলের…",
+      "url": "https://dainikazadi.net/%e0%a6%97%e0%a7%8d%e0%a6%b0%e0%a6%bf%e0%a6%a8-%e0%a6%ac%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%a1%e0%a6%b8-%e0%a6%87%e0%a6%a8%e0%a7%8d%e0%a6%9f%e0%a6%be%e0%a6%b0%e0%a6%a8%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%b6/",
+      "canonicalUrl": "https://dainikazadi.net/%e0%a6%97%e0%a7%8d%e0%a6%b0%e0%a6%bf%e0%a6%a8-%e0%a6%ac%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%a1%e0%a6%b8-%e0%a6%87%e0%a6%a8%e0%a7%8d%e0%a6%9f%e0%a6%be%e0%a6%b0%e0%a6%a8%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%b6",
+      "guid": "https://dainikazadi.net/?p=897291",
+      "publishedAt": "2026-12-18T23:59:55Z",
+      "firstSeenAt": "2026-12-19T00:53:03.899710Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "ac1d8af94ef3bd10b15e05917917b40bf7f8371833c75892487ec7c9182418f8"
+    },
+    {
+      "id": "96630bb8ac713109c2a64b2d",
+      "sourceId": "azadi",
+      "sourceName": "দৈনিক আজাদী",
+      "title": "রাবেয়া বসরী বালিকা উচ্চ বিদ্যালয়ে নক্ষত্র বৃত্তি পরীক্ষা",
+      "description": "ফুটন্ত ফুলের আসর চট্টগ্রাম মহানগরের আয়োজনে ‘মেধার আলোয় গড়ি আগামী নক্ষত্র’ প্রতিপাদ্যকে ধারণ করে নক্ষত্র বৃত্তি পরীক্ষা গতকাল বিভিন্ন কেন্দ্রে একযোগে অনুষ্ঠি…",
+      "url": "https://dainikazadi.net/%e0%a6%b0%e0%a6%be%e0%a6%ac%e0%a7%87%e0%a7%9f%e0%a6%be-%e0%a6%ac%e0%a6%b8%e0%a6%b0%e0%a7%80-%e0%a6%ac%e0%a6%be%e0%a6%b2%e0%a6%bf%e0%a6%95%e0%a6%be-%e0%a6%89%e0%a6%9a%e0%a7%8d%e0%a6%9a-%e0%a6%ac/",
+      "canonicalUrl": "https://dainikazadi.net/%e0%a6%b0%e0%a6%be%e0%a6%ac%e0%a7%87%e0%a7%9f%e0%a6%be-%e0%a6%ac%e0%a6%b8%e0%a6%b0%e0%a7%80-%e0%a6%ac%e0%a6%be%e0%a6%b2%e0%a6%bf%e0%a6%95%e0%a6%be-%e0%a6%89%e0%a6%9a%e0%a7%8d%e0%a6%9a-%e0%a6%ac",
+      "guid": "https://dainikazadi.net/?p=897254",
+      "publishedAt": "2026-12-18T23:59:29Z",
+      "firstSeenAt": "2026-12-19T00:53:03.899710Z",
+      "category": "education",
+      "categoryName": "শিক্ষা",
+      "isBreaking": false,
+      "contentHash": "e4d58ada241d224468d3d2d33b5f15d9c2e4f0d935223437eaacb239e8b9fd56"
+    },
     {
       "id": "c7cacfb18cf33e2832af33be",
       "sourceId": "azadi",
@@ -33,22 +145,6 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "92cc7250f9ddbfcb2b7d401669367c887ceb1640b7c243dc0b04d7e65a31ca66"
-    },
-    {
-      "id": "04962a6cfa18a81a155187b7",
-      "sourceId": "bbcnews",
-      "sourceName": "BBC News",
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "description": "The newly unsealed court testimony also details the suspect's alleged motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/cm8686wjj5z7o?at_campaign=rss&at_medium=RSS",
-      "guid": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o#1",
-      "publishedAt": "2026-12-18T23:55:21Z",
-      "firstSeenAt": "2026-12-18T23:06:59.771014Z",
-      "category": "international",
-      "categoryName": "আন্তর্জাতিক",
-      "isBreaking": false,
-      "contentHash": "80f51fa808af5401bd368eeeafde303c6344e1cabcd536b960c7dbf16f365b89"
     },
     {
       "id": "cf72dbcd862f4058308c44a1",
@@ -257,6 +353,22 @@
       "categoryName": "খেলা",
       "isBreaking": false,
       "contentHash": "5447cdf44b0ecfc1ce89f4fb36323d64fd70db3200f5efbe70cb3a64651b7dea"
+    },
+    {
+      "id": "1bd3011dfbcf3d1225bc28ae",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+      "description": "The Hong Kong activist's letters to friends have become a way to hold onto the city as his world stopped.",
+      "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/crkgvv488pj9o?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o#2",
+      "publishedAt": "2026-12-18T23:01:59Z",
+      "firstSeenAt": "2026-12-19T00:53:03.899710Z",
+      "category": "international",
+      "categoryName": "আন্তর্জাতিক",
+      "isBreaking": false,
+      "contentHash": "91800edc25ab4f91c830c5b0c052bbd923eac9cd566f751404a516e53c3bf95d"
     },
     {
       "id": "f8401979621c2d5c71388091",
@@ -522,7 +634,7 @@
       "description": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
       "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
       "canonicalUrl": "https://bbc.co.uk/news/articles/c6greryl1xlvo?at_campaign=rss&at_medium=RSS",
-      "guid": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo#1",
+      "guid": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo#4",
       "publishedAt": "2026-12-18T19:55:02Z",
       "firstSeenAt": "2026-12-18T20:34:56.287924Z",
       "category": "international",
@@ -1559,7 +1671,7 @@
       "sourceId": "jagonews",
       "sourceName": "জাগো নিউজ ২৪",
       "title": "খাতায় লেখা উত্তর বলতে না পেরে ধরা, ২ চাকরিপ্রার্থী কারাগারে",
-      "description": "ভাইভা বোর্ডে তাদের লিখিত পরীক্ষার খাতায় লেখা উত্তর থেকেই প্রশ্ন করা হয়। কিন্তু নিজেদের খাতার উত্তরই বলতে পারেননি তারা। পরে হাতের লেখা ও সই মিলিয়ে দেখা হলে ধ…",
+      "description": "খাতায় লেখা উত্তর বলতে না পেরে ধরা, ২ চাকরিপ্রার্থী কারাগারে",
       "url": "https://www.jagonews24.com/country/news/1191563",
       "canonicalUrl": "https://jagonews24.com/country/news/1191563",
       "guid": "https://www.jagonews24.com/country/news/1191563",
@@ -1568,7 +1680,7 @@
       "category": "national",
       "categoryName": "জাতীয়",
       "isBreaking": false,
-      "contentHash": "d9a8af6062864377c3fb0bf37ec00e63ac878e2dd3bb9b6e5ba418ce903cd6a8"
+      "contentHash": "244abdebf419c93c55d0a0524f58b389fe5d1a5c56d5efe6dbe4bccff3b689f2"
     },
     {
       "id": "f180ad8c078d339e95d35551",
@@ -1671,7 +1783,7 @@
       "sourceId": "jagonews",
       "sourceName": "জাগো নিউজ ২৪",
       "title": "ভিকারুননিসায় ভর্তি পরীক্ষা রোববার, মানতে হবে ৬ নির্দেশনা",
-      "description": "রাজধানীর ভিকারুননিসা নূন স্কুল অ্যান্ড কলেজের বিভিন্ন শাখায় ২০২৭ শিক্ষাবর্ষে দ্বিতীয় থেকে নবম শ্রেণির শূন্য আসনে ভর্তি পরীক্ষা অনুষ্ঠিত হবে...",
+      "description": "ভিকারুননিসায় ভর্তি পরীক্ষা রোববার, মানতে হবে ৬ নির্দেশনা",
       "url": "https://www.jagonews24.com/education/news/1191562",
       "canonicalUrl": "https://jagonews24.com/education/news/1191562",
       "guid": "https://www.jagonews24.com/education/news/1191562",
@@ -1680,7 +1792,7 @@
       "category": "education",
       "categoryName": "শিক্ষা",
       "isBreaking": false,
-      "contentHash": "0007706ae66d4d73a2f1fdc3a8bf3a6a3c0d9528d27f06a9d9ba43671ce2615d"
+      "contentHash": "e39fca89397b4b4af8c144230c060c1265b4416218a219f87ae573f59fcf7d1b"
     },
     {
       "id": "c0fe92e9d30a793dc0022ea5",
@@ -47889,118 +48001,6 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "66ec41058731f10ea6808412528622b8356111ea86620c1fde453b742addd8ee"
-    },
-    {
-      "id": "a938ce3bde90a73e9d06f5bb",
-      "sourceId": "deshrupantor",
-      "sourceName": "দেশ রূপান্তর",
-      "title": "বিজয় দিবসে রাজধানীতে নানা সাংস্কৃতিক আয়োজন",
-      "description": "মহান বিজয় দিবস উপলক্ষে বুধবার (১৬ ডিসেম্বর) রাজধানীতে থাকছে নানা সাংস্কৃতিক আয়োজন। সংগীত, নৃত্য, আবৃত্তি, কবিতা পাঠ, আলোচনা, যাত্রাপালা, পুতুলনাচ, মূকাভিনয়,…",
-      "url": "https://www.deshrupantor.com/742905/%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%9F-%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8%E0%A7%87-%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%A8%E0%A6%BE%E0%A6%A8%E0%A6%BE-%E0%A6%B8%E0%A6%BE%E0%A6%82%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%95-%E0%A6%86%E0%A7%9F%E0%A7%8B%E0%A6%9C%E0%A6%A8",
-      "canonicalUrl": "https://deshrupantor.com/742905/%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%9F-%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8%E0%A7%87-%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%A8%E0%A6%BE%E0%A6%A8%E0%A6%BE-%E0%A6%B8%E0%A6%BE%E0%A6%82%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%95-%E0%A6%86%E0%A7%9F%E0%A7%8B%E0%A6%9C%E0%A6%A8",
-      "guid": "https://www.deshrupantor.com/742905/%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%9F-%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8%E0%A7%87-%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%A8%E0%A6%BE%E0%A6%A8%E0%A6%BE-%E0%A6%B8%E0%A6%BE%E0%A6%82%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%95-%E0%A6%86%E0%A7%9F%E0%A7%8B%E0%A6%9C%E0%A6%A8",
-      "publishedAt": "2026-12-15T13:05:37Z",
-      "firstSeenAt": "2026-12-15T14:25:15.871119Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "7d4db5c4ee00c77cda3b1d1d6e45d2a8c617cf9a2399c72e7ec59b2137eff189"
-    },
-    {
-      "id": "34a4fd47cca8a70159a48559",
-      "sourceId": "tbs",
-      "sourceName": "The Business Standard",
-      "title": "PM to launch free textbook distribution on 24 Dec, disbursement of teachers' dues on 26 Dec: Milon",
-      "description": "The nationwide student stipend programme, set to launch on 30 December, is expected to benefit around 96 lakh students.",
-      "url": "https://www.tbsnews.net/bangladesh/pm-launch-free-textbook-distribution-24-dec-disbursement-teachers-dues-26-dec-milon",
-      "canonicalUrl": "https://tbsnews.net/bangladesh/pm-launch-free-textbook-distribution-24-dec-disbursement-teachers-dues-26-dec-milon",
-      "guid": "https://www.tbsnews.net/bangladesh/pm-launch-free-textbook-distribution-24-dec-disbursement-teachers-dues-26-dec-milon",
-      "publishedAt": "2026-12-15T13:05:00Z",
-      "firstSeenAt": "2026-12-15T14:25:15.871119Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "e3498a087e2d6319d980026b59d2215a03d209fbc264c94d1f966e16100dbeff"
-    },
-    {
-      "id": "633ee590bb693c5a7192608c",
-      "sourceId": "deshrupantor",
-      "sourceName": "দেশ রূপান্তর",
-      "title": "মেয়ের ভালোবাসাই বদলে দিল বাবা অনিকের জীবন",
-      "description": "চুরির অপবাদে খুঁটির সঙ্গে বেঁধে নির্যাতন করা হয়েছিল বাবাকে। খবর পেয়ে ছুটে এসে ক্ষুধার্ত বাবাকে চা-রুটি ভিজিয়ে খাইয়েছিল ছোট্ট মেয়ে তুবা। বাবার প্রতি সন্তান…",
-      "url": "https://www.deshrupantor.com/742908/%E0%A6%AE%E0%A7%87%E0%A7%9F%E0%A7%87%E0%A6%B0-%E0%A6%AD%E0%A6%BE%E0%A6%B2%E0%A7%8B%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%87-%E0%A6%AC%E0%A6%A6%E0%A6%B2%E0%A7%87-%E0%A6%A6%E0%A6%BF%E0%A6%B2-%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%BE-%E0%A6%85%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A6%A8%C2%A0",
-      "canonicalUrl": "https://deshrupantor.com/742908/%E0%A6%AE%E0%A7%87%E0%A7%9F%E0%A7%87%E0%A6%B0-%E0%A6%AD%E0%A6%BE%E0%A6%B2%E0%A7%8B%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%87-%E0%A6%AC%E0%A6%A6%E0%A6%B2%E0%A7%87-%E0%A6%A6%E0%A6%BF%E0%A6%B2-%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%BE-%E0%A6%85%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A6%A8%C2%A0",
-      "guid": "https://www.deshrupantor.com/742908/%E0%A6%AE%E0%A7%87%E0%A7%9F%E0%A7%87%E0%A6%B0-%E0%A6%AD%E0%A6%BE%E0%A6%B2%E0%A7%8B%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%87-%E0%A6%AC%E0%A6%A6%E0%A6%B2%E0%A7%87-%E0%A6%A6%E0%A6%BF%E0%A6%B2-%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%BE-%E0%A6%85%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A6%A8%C2%A0",
-      "publishedAt": "2026-12-15T13:04:53Z",
-      "firstSeenAt": "2026-12-15T14:25:15.871119Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "5c5192780ef5448f97e74913ef8d7178ae937d9e61de96e67e97e386a6c7cef6"
-    },
-    {
-      "id": "7babed00ee19717ad9b0f268",
-      "sourceId": "bbcnews",
-      "sourceName": "BBC News",
-      "title": "Clare Balding named as new Desert Island Discs presenter",
-      "description": "The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.",
-      "url": "https://www.bbc.co.uk/news/articles/cmkg5kngejlwo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://bbc.co.uk/news/articles/cmkg5kngejlwo?at_campaign=rss&at_medium=RSS",
-      "guid": "https://www.bbc.co.uk/news/articles/cmkg5kngejlwo#4",
-      "publishedAt": "2026-12-15T13:04:13Z",
-      "firstSeenAt": "2026-12-15T12:30:34.941179Z",
-      "category": "international",
-      "categoryName": "আন্তর্জাতিক",
-      "isBreaking": false,
-      "contentHash": "9230ade5d2730021bd52a137837981e4adb3fe4acc324271fcebab10229643c2"
-    },
-    {
-      "id": "292499ada7829aa506efd754",
-      "sourceId": "deshrupantor",
-      "sourceName": "দেশ রূপান্তর",
-      "title": "মুচলেকা দিয়ে ৪ মাসের মধ্যে ভবন ছাড়বে টাঙ্গাইলের মেডিনোভা",
-      "description": "দীর্ঘদিনের বিরোধ ও অভিযোগ-পাল্টা অভিযোগের অবসান ঘটিয়ে অবশেষে টাঙ্গাইলের শামসুদ্দোহা-রিজিয়া ভবন ছেড়ে দিতে সম্মত হয়েছে মেডিনোভা মেডিকেল সার্ভিসেস। লিখিত মুচল…",
-      "url": "https://www.deshrupantor.com/742907/%E0%A6%AE%E0%A7%81%E0%A6%9A%E0%A6%B2%E0%A7%87%E0%A6%95%E0%A6%BE-%E0%A6%A6%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A7%AA-%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%AD%E0%A6%AC%E0%A6%A8-%E0%A6%9B%E0%A6%BE%E0%A7%9C%E0%A6%AC%E0%A7%87-%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%B0",
-      "canonicalUrl": "https://deshrupantor.com/742907/%E0%A6%AE%E0%A7%81%E0%A6%9A%E0%A6%B2%E0%A7%87%E0%A6%95%E0%A6%BE-%E0%A6%A6%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A7%AA-%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%AD%E0%A6%AC%E0%A6%A8-%E0%A6%9B%E0%A6%BE%E0%A7%9C%E0%A6%AC%E0%A7%87-%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%B0",
-      "guid": "https://www.deshrupantor.com/742907/%E0%A6%AE%E0%A7%81%E0%A6%9A%E0%A6%B2%E0%A7%87%E0%A6%95%E0%A6%BE-%E0%A6%A6%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A7%AA-%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%AD%E0%A6%AC%E0%A6%A8-%E0%A6%9B%E0%A6%BE%E0%A7%9C%E0%A6%AC%E0%A7%87-%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%B0",
-      "publishedAt": "2026-12-15T13:03:00Z",
-      "firstSeenAt": "2026-12-15T14:25:15.871119Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "1466e9da49bdd9db7e32282b0e3543f0e31205385580e28ea34734af25f51b6a"
-    },
-    {
-      "id": "c51c2f011d004143247e76ee",
-      "sourceId": "deshrupantor",
-      "sourceName": "দেশ রূপান্তর",
-      "title": "ভালো দাম পেয়ে হাসি ফুটেছে ফুলচাষিদের মুখে",
-      "description": "বিজয় দিবসকে সামনে রেখে জমজমাট হয়ে উঠেছে ফুলের রাজধানীখ্যাত যশোরের গদখালীর ফুলবাজার। প্রতিদিন ভোর থেকেই ক্রেতা-বিক্রেতার পদচারণায় মুখর হয়ে উঠছে বাজার। আবহাও…",
-      "url": "https://www.deshrupantor.com/742901/%E0%A6%AD%E0%A6%BE%E0%A6%B2%E0%A7%8B-%E0%A6%A6%E0%A6%BE%E0%A6%AE-%E0%A6%AA%E0%A7%87%E0%A7%9F%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF-%E0%A6%AB%E0%A7%81%E0%A6%9F%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%9A%E0%A6%BE%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%87",
-      "canonicalUrl": "https://deshrupantor.com/742901/%E0%A6%AD%E0%A6%BE%E0%A6%B2%E0%A7%8B-%E0%A6%A6%E0%A6%BE%E0%A6%AE-%E0%A6%AA%E0%A7%87%E0%A7%9F%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF-%E0%A6%AB%E0%A7%81%E0%A6%9F%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%9A%E0%A6%BE%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%87",
-      "guid": "https://www.deshrupantor.com/742901/%E0%A6%AD%E0%A6%BE%E0%A6%B2%E0%A7%8B-%E0%A6%A6%E0%A6%BE%E0%A6%AE-%E0%A6%AA%E0%A7%87%E0%A7%9F%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF-%E0%A6%AB%E0%A7%81%E0%A6%9F%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%9A%E0%A6%BE%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%87",
-      "publishedAt": "2026-12-15T13:02:29Z",
-      "firstSeenAt": "2026-12-15T14:25:15.871119Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "517f9edcb0b4e651acf67363b760ef71c97d6e4afe031c10f70fe26d8617185f"
-    },
-    {
-      "id": "8d14bee04ff9c48eac7e6557",
-      "sourceId": "prothomalo",
-      "sourceName": "প্রথম আলো",
-      "title": "বাংলাদেশ ল্যাম্পসের ১০ শতাংশ নগদ লভ্যাংশ ঘোষণা",
-      "description": "শেয়ারধারীদের জন্য ১০ শতাংশ নগদ লভ্যাংশ ঘোষণা করেছে বৈদ্যুতিক বাতি ও সরঞ্জাম উৎপাদন কোম্পানি বাংলাদেশ ল্যাম্পস। আজ মঙ্গলবার ডিজিটাল প্ল্যাটফর্মে অনুষ্ঠিত কোম্প…",
-      "url": "https://www.prothomalo.com/business/corporate/qjxx5slbcl",
-      "canonicalUrl": "https://prothomalo.com/business/corporate/qjxx5slbcl",
-      "guid": "cc674880-5449-41fb-8365-37fb8bd4c2b7",
-      "publishedAt": "2026-12-15T13:02:00Z",
-      "firstSeenAt": "2026-12-15T14:25:15.871119Z",
-      "category": "economy",
-      "categoryName": "অর্থনীতি",
-      "isBreaking": false,
-      "contentHash": "c9984812216ad38808dac3cb50bedbe5f2d9954f676177d0d94e28433c06a241"
     }
   ],
   "sources": [
@@ -48010,7 +48010,7 @@
       "url": "https://www.prothomalo.com",
       "status": "ok",
       "reason": "",
-      "count": 721
+      "count": 720
     },
     {
       "id": "dailystar",
@@ -48082,7 +48082,7 @@
       "url": "https://www.tbsnews.net",
       "status": "ok",
       "reason": "",
-      "count": 233
+      "count": 232
     },
     {
       "id": "bdnews24",
@@ -48098,7 +48098,7 @@
       "url": "https://www.jagonews24.com",
       "status": "ok",
       "reason": "",
-      "count": 790
+      "count": 792
     },
     {
       "id": "banglanews24",
@@ -48146,7 +48146,7 @@
       "url": "https://www.deshrupantor.com",
       "status": "cached",
       "reason": "HTTPError: 403",
-      "count": 58
+      "count": 54
     },
     {
       "id": "ajkerpatrika",
@@ -48226,14 +48226,14 @@
       "url": "https://dainikazadi.net",
       "status": "ok",
       "reason": "",
-      "count": 93
+      "count": 96
     },
     {
       "id": "sylheterdak",
       "name": "সিলেটের ডাক",
       "url": "https://sylheterdak.com.bd",
-      "status": "cached",
-      "reason": "URLError",
+      "status": "ok",
+      "reason": "",
       "count": 16
     },
     {
@@ -48250,7 +48250,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 291
+      "count": 292
     },
     {
       "id": "bbcbangla",
