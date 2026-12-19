@@ -1,13 +1,61 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T20:32:04.712675Z",
+  "generatedAt": "2026-12-19T20:59:54.735865Z",
   "articles": [
+    {
+      "id": "7b55393598051ca39f3a6e4a",
+      "sourceId": "jagonews",
+      "sourceName": "জাগো নিউজ ২৪",
+      "title": "১ জানুয়ারি থেকে আরও ২৩ রুটে চালু হচ্ছে কোম্পানিভিত্তিক বাস সেবা",
+      "description": "ঢাকা মহানগরীর গণপরিবহনে শৃঙ্খলা প্রতিষ্ঠা ও যাত্রীসেবার মান উন্নয়নের লক্ষ্যে ‘এক রুট, এক কোম্পানি’ পদ্ধতিতে বাস পরিচালনা কার্যক্রমের আওতায় আগামী...",
+      "url": "https://www.jagonews24.com/national/news/1191882",
+      "canonicalUrl": "https://jagonews24.com/national/news/1191882",
+      "guid": "https://www.jagonews24.com/national/news/1191882",
+      "publishedAt": "2026-12-19T20:49:13Z",
+      "firstSeenAt": "2026-12-19T20:59:54.735865Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "4af6906ab915cf37eca273027f56c63a1411f7179c0d0be4d2142cac05c4f688"
+    },
+    {
+      "id": "8d28ce53a924d997253b51c3",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "description": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information…",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c6wy4y2m19vdo?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo#1",
+      "publishedAt": "2026-12-19T20:38:17Z",
+      "firstSeenAt": "2026-12-19T20:59:54.735865Z",
+      "category": "international",
+      "categoryName": "আন্তর্জাতিক",
+      "isBreaking": false,
+      "contentHash": "f436565fc08b188a87987332036d4d513287a48ddf640c6362816a2cc845df8b"
+    },
+    {
+      "id": "a464f86b16068dabb885e1d6",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Steve McClaren takes interim charge of Rotherham after Bruce sacking",
+      "description": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o#9",
+      "publishedAt": "2026-12-19T20:35:02Z",
+      "firstSeenAt": "2026-12-19T20:59:54.735865Z",
+      "category": "sports",
+      "categoryName": "খেলা",
+      "isBreaking": false,
+      "contentHash": "22f61cee7987fd8f8b963ee3cf5a58b11bb264069ebf631ee08a995a317bbe46"
+    },
     {
       "id": "214396cc4a08f62c68a2acd0",
       "sourceId": "jagonews",
       "sourceName": "জাগো নিউজ ২৪",
       "title": "নতুন শিক্ষাবর্ষের পাঠ্যবই উদ্ধারের ঘটনায় মামলা, গ্রেফতার ৬",
-      "description": "নতুন শিক্ষাবর্ষের পাঠ্যবই উদ্ধারের ঘটনায় মামলা, গ্রেফতার ৬",
+      "description": "গাজীপুরের একটি পেপার মিলের গুদাম থেকে প্রাথমিক ও মাধ্যমিক বিদ্যালয়ের শিক্ষার্থীদের ২০২৭ শিক্ষাবর্ষে বিনামূল্যে বিতরণের ৮ হাজার কেজি বই উদ্ধারের...",
       "url": "https://www.jagonews24.com/country/news/1191881",
       "canonicalUrl": "https://jagonews24.com/country/news/1191881",
       "guid": "https://www.jagonews24.com/country/news/1191881",
@@ -16,7 +64,7 @@
       "category": "education",
       "categoryName": "শিক্ষা",
       "isBreaking": false,
-      "contentHash": "b561ef975b4f5dee9a33b4d778d28cf2089fa657a125d80d8f6a83f2ffe2e38d"
+      "contentHash": "c2332b7cd4f2e319dbeb3e3e48ae91f49a78c5e2621d35b2dc118eda0ec01bb6"
     },
     {
       "id": "a20e563b7985adc76956ba56",
@@ -1383,7 +1431,7 @@
       "sourceId": "jagonews",
       "sourceName": "জাগো নিউজ ২৪",
       "title": "কোহলির ৫৭তম ওয়ানডে সেঞ্চুরি, দাপুটে জয়ে সিরিজ ভারতের",
-      "description": "বয়সটা ৩৮ পেরিয়েছে। কে বলবে! বিরাট কোহলি আগের মতোই রানমেশিনই রয়ে গেছেন। ওয়ানডে সেঞ্চুরিতে ক্রমেই নিজেকে ধরাছোঁয়ার বাইরে নিয়ে যাচ্ছেন ভারতীয় কিংবদন্তি...",
+      "description": "কোহলির ৫৭তম ওয়ানডে সেঞ্চুরি, দাপুটে জয়ে সিরিজ ভারতের",
       "url": "https://www.jagonews24.com/sports/cricket/1191867",
       "canonicalUrl": "https://jagonews24.com/sports/cricket/1191867",
       "guid": "https://www.jagonews24.com/sports/cricket/1191867",
@@ -1392,7 +1440,7 @@
       "category": "sports",
       "categoryName": "খেলা",
       "isBreaking": false,
-      "contentHash": "11d1406a7df774619ab943cbb0eaa9c27aa98511a33cde00073bb542fd1d8cfb"
+      "contentHash": "db12088399b5a7f3f16869a148d9128c9bb868edd63719a7d9535903e3b612ce"
     },
     {
       "id": "dc891aa9af1fee28f57be7ae",
@@ -1447,7 +1495,7 @@
       "sourceId": "jagonews",
       "sourceName": "জাগো নিউজ ২৪",
       "title": "সংঘর্ষের পর ঢাকা-বরিশাল সড়কে যানবাহনের দীর্ঘ সারি, দুর্ভোগে যাত্রীরা",
-      "description": "মাদারীপুরের রাজৈরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের কর্মী-সমর্থকদের সঙ্গে বিজিবি ও পুলিশের সংঘর্ষের পরও ঢাকা-বরিশাল মহাসড়কে যান চলাচল স্বাভাবিক হয়নি। সড়ক আটক…",
+      "description": "সংঘর্ষের পর ঢাকা-বরিশাল সড়কে যানবাহনের দীর্ঘ সারি, দুর্ভোগে যাত্রীরা",
       "url": "https://www.jagonews24.com/country/news/1191866",
       "canonicalUrl": "https://jagonews24.com/country/news/1191866",
       "guid": "https://www.jagonews24.com/country/news/1191866",
@@ -1456,7 +1504,7 @@
       "category": "national",
       "categoryName": "জাতীয়",
       "isBreaking": false,
-      "contentHash": "c3be8390309df8d76fea2cf76b81c18b5093ba9eba16ea9a2e328b9d3145819e"
+      "contentHash": "84fd9ef5eda6a65e22c2994901255b13f99d8375736dad81b870fae20bdd1fd8"
     },
     {
       "id": "f143839a4cf100b58511ee3c",
@@ -2458,7 +2506,7 @@
       "description": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
       "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
       "canonicalUrl": "https://bbc.co.uk/news/articles/c60747znxpkro?at_campaign=rss&at_medium=RSS",
-      "guid": "https://www.bbc.co.uk/news/articles/c60747znxpkro#1",
+      "guid": "https://www.bbc.co.uk/news/articles/c60747znxpkro#3",
       "publishedAt": "2026-12-19T14:49:15Z",
       "firstSeenAt": "2026-12-19T03:39:53.242272Z",
       "category": "international",
@@ -47953,54 +48001,6 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "2784e4f07cb6203e81fa2b9182b93f8fc9ba785f8d98a7179b88af640897f16e"
-    },
-    {
-      "id": "a684fb685a6f4158036dc902",
-      "sourceId": "prothomalo",
-      "sourceName": "প্রথম আলো",
-      "title": "ভাবুক সম্রাট",
-      "description": "বিজয় মশাল জ্বলুক সবার প্রাণে, আলোকিত হোক হৃদয়ে হৃদয়ে।",
-      "url": "https://www.prothomalo.com/fun/6472gudjil",
-      "canonicalUrl": "https://prothomalo.com/fun/6472gudjil",
-      "guid": "02f77b6e-f41e-48f0-91e3-4b98c6e1ed36",
-      "publishedAt": "2026-12-16T09:51:59Z",
-      "firstSeenAt": "2026-12-16T10:49:20.551626Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "e648421c4948ed4b228cbffcfb4fb2198b6410f227f8d3d572f669fb08c26696"
-    },
-    {
-      "id": "214dc6442c5efc3b830d8369",
-      "sourceId": "tbs",
-      "sourceName": "The Business Standard",
-      "title": "The 7 Bir Sreshtha of Bangladesh",
-      "description": "",
-      "url": "https://www.tbsnews.net/infograph/numbers/7-bir-sreshtha-bangladesh-1634991",
-      "canonicalUrl": "https://tbsnews.net/infograph/numbers/7-bir-sreshtha-bangladesh-1634991",
-      "guid": "https://www.tbsnews.net/infograph/numbers/7-bir-sreshtha-bangladesh-1634991",
-      "publishedAt": "2026-12-16T09:50:00Z",
-      "firstSeenAt": "2026-12-16T10:49:20.551626Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "fb80661f7be5f7eb6bc70371d392b4f5321e3165d67c9e4c481929d6a3e7f487"
-    },
-    {
-      "id": "8894ec40aeef2e2fb1a50b2d",
-      "sourceId": "jagonews",
-      "sourceName": "জাগো নিউজ ২৪",
-      "title": "বিজয়ের আনন্দে বিনামূল্যে পাহাড়-ঝরনা ভ্রমণের সুযোগ",
-      "description": "বিজয়ের আনন্দে বিনামূল্যে পাহাড়-ঝরনা ভ্রমণের সুযোগ",
-      "url": "https://www.jagonews24.com/country/news/1190918",
-      "canonicalUrl": "https://jagonews24.com/country/news/1190918",
-      "guid": "https://www.jagonews24.com/country/news/1190918",
-      "publishedAt": "2026-12-16T09:49:26Z",
-      "firstSeenAt": "2026-12-16T09:51:38.965377Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "f071439e50640d59f86e4f72cda1507ab85d214f1e7e404ebfa8a81f63845f46"
     }
   ],
   "sources": [
@@ -48010,7 +48010,7 @@
       "url": "https://www.prothomalo.com",
       "status": "ok",
       "reason": "",
-      "count": 760
+      "count": 759
     },
     {
       "id": "dailystar",
@@ -48082,7 +48082,7 @@
       "url": "https://www.tbsnews.net",
       "status": "ok",
       "reason": "",
-      "count": 232
+      "count": 231
     },
     {
       "id": "bdnews24",
@@ -48250,7 +48250,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 268
+      "count": 270
     },
     {
       "id": "bbcbangla",
