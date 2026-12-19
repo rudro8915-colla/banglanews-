@@ -1,7 +1,55 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T21:59:05.039524Z",
+  "generatedAt": "2026-12-19T22:29:18.486651Z",
   "articles": [
+    {
+      "id": "43d2ae5f0a994ab1ad6218e3",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "King's Christmas message to come from Highgrove for first time",
+      "description": "The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c617478zl2q8o?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/news/articles/c617478zl2q8o#1",
+      "publishedAt": "2026-12-19T22:02:29Z",
+      "firstSeenAt": "2026-12-19T22:29:18.486651Z",
+      "category": "international",
+      "categoryName": "আন্তর্জাতিক",
+      "isBreaking": false,
+      "contentHash": "8539c737df7386dd9387979b7d635b1a452dfb5edce015ec39ee5c0fa1fe9ef2"
+    },
+    {
+      "id": "2e694298442caa360409603b",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+      "description": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o#9",
+      "publishedAt": "2026-12-19T21:58:13Z",
+      "firstSeenAt": "2026-12-19T22:29:18.486651Z",
+      "category": "sports",
+      "categoryName": "খেলা",
+      "isBreaking": false,
+      "contentHash": "d587cdeb7e051963448a74ddf0eb442e642768e4850bbc95c593e1dd8b4ebc3d"
+    },
+    {
+      "id": "db0d8a83128cc81b7be2fcd0",
+      "sourceId": "bbcnews",
+      "sourceName": "BBC News",
+      "title": "Strictly Come Dancing crowns its latest winner",
+      "description": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://bbc.co.uk/news/articles/c6x2999jqdnzo?at_campaign=rss&at_medium=RSS",
+      "guid": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo#1",
+      "publishedAt": "2026-12-19T21:49:01Z",
+      "firstSeenAt": "2026-12-19T22:29:18.486651Z",
+      "category": "international",
+      "categoryName": "আন্তর্জাতিক",
+      "isBreaking": false,
+      "contentHash": "f886e5708f7de0cea1a4db3a02b02bf3fc4f67e0fac0f8a6346844215d0dbf35"
+    },
     {
       "id": "967f860f55d90281e1571819",
       "sourceId": "ajkerpatrika",
@@ -737,6 +785,70 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "9d18c5d7a823bf449083a714f4e1d0744488be1ebef9d29b55397f79e7bbd2d4"
+    },
+    {
+      "id": "eafa16f4ac568b0e456f3631",
+      "sourceId": "dailystar",
+      "sourceName": "The Daily Star",
+      "title": "Chhayanaut sings on, a year after attack",
+      "description": "A year after Chhayanaut came under attack, songs once again filled the air in front of its premises. Veteran artistes sang alongside young children, their voic…",
+      "url": "https://www.thedailystar.net/news/bangladesh/news/chhayanaut-sings-year-after-attack-4365026",
+      "canonicalUrl": "https://thedailystar.net/news/bangladesh/news/chhayanaut-sings-year-after-attack-4365026",
+      "guid": "https://www.thedailystar.net/news/bangladesh/news/chhayanaut-sings-year-after-attack-4365026",
+      "publishedAt": "2026-12-19T18:00:00Z",
+      "firstSeenAt": "2026-12-19T22:29:18.486651Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "ec6921fbd0dc0baa59c9170096f8236de272952e9ce3671f2e19100a41056bd8"
+    },
+    {
+      "id": "319c4052d269ba22e705d673",
+      "sourceId": "dailystar",
+      "sourceName": "The Daily Star",
+      "title": "‘Cast an evil eye on our map, lose it’",
+      "description": "“People across Bangladesh love their country -- we do too. If any vulture flies into this beloved country and tries to peck at it, we must smash its beak to pi…",
+      "url": "https://www.thedailystar.net/news/politics/news/cast-evil-eye-our-map-lose-it-4365041",
+      "canonicalUrl": "https://thedailystar.net/news/politics/news/cast-evil-eye-our-map-lose-it-4365041",
+      "guid": "https://www.thedailystar.net/news/politics/news/cast-evil-eye-our-map-lose-it-4365041",
+      "publishedAt": "2026-12-19T18:00:00Z",
+      "firstSeenAt": "2026-12-19T22:29:18.486651Z",
+      "category": "politics",
+      "categoryName": "রাজনীতি",
+      "isBreaking": false,
+      "contentHash": "248ce2663add6a1b37f02bc0b236c1accf13ee498891b8c867ad5ecdd989aebe"
+    },
+    {
+      "id": "13a5adf0a8d31a747c9851e0",
+      "sourceId": "dailystar",
+      "sourceName": "The Daily Star",
+      "title": "IFC offers to help Sammilito Islami Bank",
+      "description": "The International Finance Corporation (IFC), the World Bank’s private-sector arm, has offered to help Bangladesh attract foreign investors to Sammilito Islami…",
+      "url": "https://www.thedailystar.net/news/bangladesh/news/ifc-offers-help-sammilito-islami-bank-4365031",
+      "canonicalUrl": "https://thedailystar.net/news/bangladesh/news/ifc-offers-help-sammilito-islami-bank-4365031",
+      "guid": "https://www.thedailystar.net/news/bangladesh/news/ifc-offers-help-sammilito-islami-bank-4365031",
+      "publishedAt": "2026-12-19T18:00:00Z",
+      "firstSeenAt": "2026-12-19T22:29:18.486651Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "60e5f1afca3cc979ff96cf2962e87cf767ed119dac2df8e84c86aa910398c933"
+    },
+    {
+      "id": "00c346ffdd6d4df29e0a5234",
+      "sourceId": "dailystar",
+      "sourceName": "The Daily Star",
+      "title": "‘We’ve been sandwiched by a love triangle’",
+      "description": "Home Minister Salahuddin Ahmed has likened the dynamics involving the Arakan Army, a neighbouring country, and the Bawm people to a “triangular love story,” sa…",
+      "url": "https://www.thedailystar.net/news/bangladesh/news/weve-been-sandwiched-love-triangle-4365036",
+      "canonicalUrl": "https://thedailystar.net/news/bangladesh/news/weve-been-sandwiched-love-triangle-4365036",
+      "guid": "https://www.thedailystar.net/news/bangladesh/news/weve-been-sandwiched-love-triangle-4365036",
+      "publishedAt": "2026-12-19T18:00:00Z",
+      "firstSeenAt": "2026-12-19T22:29:18.486651Z",
+      "category": "national",
+      "categoryName": "জাতীয়",
+      "isBreaking": false,
+      "contentHash": "c6a2bdbe4f85b85d17c1eafeaa971f18e01fe7f9ecaf694dde6888adbb389d00"
     },
     {
       "id": "c72f813306ddc0c3d0d7fe13",
@@ -13578,7 +13690,7 @@
       "description": "From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.",
       "url": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss",
       "canonicalUrl": "https://bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_campaign=rss&at_medium=RSS",
-      "guid": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d#1",
+      "guid": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d#2",
       "publishedAt": "2026-12-19T00:00:00Z",
       "firstSeenAt": "2026-12-19T01:52:38.317327Z",
       "category": "international",
@@ -47889,118 +48001,6 @@
       "categoryName": "জাতীয়",
       "isBreaking": false,
       "contentHash": "ed2f10e755e843741e44db35efb9c89849527f4b3b5b0f393464ebdd387e96c3"
-    },
-    {
-      "id": "1ffcc478cd0538efc61c4e95",
-      "sourceId": "prothomalo",
-      "sourceName": "প্রথম আলো",
-      "title": "‘বউরে নামাইতে চাইলাম গাড়ি থাইকা, কিন্তু চোক্কের সামনে হে পুইড়া শেষ হয়া গেল’",
-      "description": "বিজয় দিবসের ছুটিতে স্বামী-সন্তানদের নিয়ে মাইক্রোবাসে বাড়ি ফেরার পথে মারা গেছেন রিমার আক্তার নামের এক গৃহবধূ। এতে আরেক যাত্রী নিহত হয়েছেন।",
-      "url": "https://www.prothomalo.com/bangladesh/district/zvg5wmbpl7",
-      "canonicalUrl": "https://prothomalo.com/bangladesh/district/zvg5wmbpl7",
-      "guid": "decd1593-1698-45ea-a0a2-a9dba839e641",
-      "publishedAt": "2026-12-16T10:13:27Z",
-      "firstSeenAt": "2026-12-16T10:49:20.551626Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "3f8a459d1a00a1bdd44249618ca61fc7fcc12d8dc5ec3239ebf7fbd24eb5967e"
-    },
-    {
-      "id": "d6308290d96a38f70cf74d20",
-      "sourceId": "prothomalo",
-      "sourceName": "প্রথম আলো",
-      "title": "এসিসির ভবিষ্যৎ নিয়ে শঙ্কা, নাকভিকে তামিমের খোঁচা",
-      "description": "আগামী বছরের শুরুতে তাঁর মেয়াদ শেষ হওয়ার কথা। নিয়ম অনুযায়ী, এরপর এসিসির নেতৃত্বে আসার কথা বাংলাদেশের কারও।",
-      "url": "https://www.prothomalo.com/sports/cricket/k52577qnbj",
-      "canonicalUrl": "https://prothomalo.com/sports/cricket/k52577qnbj",
-      "guid": "d84ef2a9-fff4-43db-b961-01f942c23965",
-      "publishedAt": "2026-12-16T10:13:21Z",
-      "firstSeenAt": "2026-12-16T10:49:20.551626Z",
-      "category": "sports",
-      "categoryName": "খেলা",
-      "isBreaking": false,
-      "contentHash": "7f65bb42c02798f625bd76ff33bb499d7ae55c1f63e0468dd8f92562ed6310a0"
-    },
-    {
-      "id": "ecbde999a74276fe598db458",
-      "sourceId": "ajkerpatrika",
-      "sourceName": "আজকের পত্রিকা",
-      "title": "এশিয়া কাপের সেমিফাইনালে বাংলাদেশ",
-      "description": "বাংলাদেশ অনূর্ধ্ব-১৯ নারী ক্রিকেট দলের কাছে সমীকরণ ছিল একেবারে সহজ। সংযুক্ত আরব আমিরাতকে হারালেই সেমিফাইনালে উঠবে সাদিয়া ইসলামের নেতৃত্বাধীন বাংলাদেশ। আজ দুবা…",
-      "url": "https://www.ajkerpatrika.com/sports/cricket/ajp0ad4r6nlhh",
-      "canonicalUrl": "https://ajkerpatrika.com/sports/cricket/ajp0ad4r6nlhh",
-      "guid": "https://www.ajkerpatrika.com/sports/cricket/ajp0ad4r6nlhh",
-      "publishedAt": "2026-12-16T10:10:11Z",
-      "firstSeenAt": "2026-12-16T10:49:20.551626Z",
-      "category": "sports",
-      "categoryName": "খেলা",
-      "isBreaking": false,
-      "contentHash": "9d542f4f0c68ed439cfa722265ddb0b130db31d2aa3b26c7a21f82018f525688"
-    },
-    {
-      "id": "9e22df2ef92115a9dd1a8b0b",
-      "sourceId": "prothomalo",
-      "sourceName": "প্রথম আলো",
-      "title": "সিলেট বিমানবন্দরে গেরিলা অভিযান",
-      "description": "২৮ জুলাই সন্ধ্যায় চেঙ্গেরখাল নদী দিয়ে তিনটি ডিঙিনৌকায় দুজন করে আমরা ছয়জন সিলেট বিমানবন্দরের উদ্দেশে বেরিয়ে পড়ি। আমরা এলএমজি নিয়ে গিয়েছিলাম।",
-      "url": "https://www.prothomalo.com/bangladesh/9exk7ntxk2",
-      "canonicalUrl": "https://prothomalo.com/bangladesh/9exk7ntxk2",
-      "guid": "9a035d04-75ae-40a8-90da-20a4f1127ac8",
-      "publishedAt": "2026-12-16T10:09:23Z",
-      "firstSeenAt": "2026-12-16T10:49:20.551626Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "eb76e00554a0d6817e54599df417bc2f5426d15ca18825aa3f3a3d73c438c406"
-    },
-    {
-      "id": "fc5b18bca361560d70bf53a9",
-      "sourceId": "jagonews",
-      "sourceName": "জাগো নিউজ ২৪",
-      "title": "আরএফএল গ্রুপে ম্যানেজার নিয়োগ, ৪ জেলায় কাজের সুযোগ",
-      "description": "আরএফএল গ্রুপে ম্যানেজার নিয়োগ, ৪ জেলায় কাজের সুযোগ",
-      "url": "https://www.jagonews24.com/jago-jobs/news/1190924",
-      "canonicalUrl": "https://jagonews24.com/jago-jobs/news/1190924",
-      "guid": "https://www.jagonews24.com/jago-jobs/news/1190924",
-      "publishedAt": "2026-12-16T10:08:57Z",
-      "firstSeenAt": "2026-12-16T10:49:20.551626Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "d56d4b531731f119184f3a8afd8efbf75b369e2e60bbf9c209a3424d004222cf"
-    },
-    {
-      "id": "7f414e9230a53a0b84742f8f",
-      "sourceId": "jagonews",
-      "sourceName": "জাগো নিউজ ২৪",
-      "title": "বিজয় দিবসে দর্শনার্থীদের ভিড়ে সরগরম চিড়িয়াখানা",
-      "description": "বিজয় দিবসে দর্শনার্থীদের ভিড়ে সরগরম চিড়িয়াখানা",
-      "url": "https://www.jagonews24.com/national/news/1190923",
-      "canonicalUrl": "https://jagonews24.com/national/news/1190923",
-      "guid": "https://www.jagonews24.com/national/news/1190923",
-      "publishedAt": "2026-12-16T10:06:01Z",
-      "firstSeenAt": "2026-12-16T10:49:20.551626Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "addf0643b2bc19e2fc0e2c56f5f889546af616cb7e63c9950385471e729d7757"
-    },
-    {
-      "id": "9da4b901c13c96f383720057",
-      "sourceId": "jagonews",
-      "sourceName": "জাগো নিউজ ২৪",
-      "title": "বান্দরবানে সশস্ত্র হামলায় বন্ধ ১০ কিলোমিটার সড়কের নির্মাণকাজ, আহত ১৫",
-      "description": "বান্দরবানের লামায় সশস্ত্র হামলায় এলজিইডির নির্মাণাধীন সড়কে কর্মরত অন্তত ১৫ শ্রমিক আহত হওয়ার পর বন্ধ হয়ে গেছে প্রায় ১০ কিলোমিটার দীর্ঘ একটি সড়ক নির্মাণ প…",
-      "url": "https://www.jagonews24.com/country/news/1190922",
-      "canonicalUrl": "https://jagonews24.com/country/news/1190922",
-      "guid": "https://www.jagonews24.com/country/news/1190922",
-      "publishedAt": "2026-12-16T10:04:56Z",
-      "firstSeenAt": "2026-12-16T10:49:20.551626Z",
-      "category": "national",
-      "categoryName": "জাতীয়",
-      "isBreaking": false,
-      "contentHash": "9f036d4740f38451541b7ca1e42d45f5ccdf693b546f01acd311bc0338bfaf9f"
     }
   ],
   "sources": [
@@ -48010,7 +48010,7 @@
       "url": "https://www.prothomalo.com",
       "status": "ok",
       "reason": "",
-      "count": 752
+      "count": 749
     },
     {
       "id": "dailystar",
@@ -48018,7 +48018,7 @@
       "url": "https://www.thedailystar.net",
       "status": "ok",
       "reason": "",
-      "count": 50
+      "count": 54
     },
     {
       "id": "ittefaq",
@@ -48098,7 +48098,7 @@
       "url": "https://www.jagonews24.com",
       "status": "ok",
       "reason": "",
-      "count": 830
+      "count": 827
     },
     {
       "id": "banglanews24",
@@ -48154,7 +48154,7 @@
       "url": "https://www.ajkerpatrika.com",
       "status": "ok",
       "reason": "",
-      "count": 752
+      "count": 751
     },
     {
       "id": "kalbela",
@@ -48250,7 +48250,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 269
+      "count": 272
     },
     {
       "id": "bbcbangla",
