@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T01:45:38.525170Z",
+  "generatedAt": "2026-12-20T02:39:40.621734Z",
   "sources": [
     {
       "id": "prothomalo",
@@ -8,7 +8,7 @@
       "url": "https://www.prothomalo.com",
       "status": "ok",
       "reason": "",
-      "count": 740
+      "count": 743
     },
     {
       "id": "dailystar",
@@ -152,7 +152,7 @@
       "url": "https://www.ajkerpatrika.com",
       "status": "ok",
       "reason": "",
-      "count": 737
+      "count": 734
     },
     {
       "id": "kalbela",
@@ -230,8 +230,8 @@
       "id": "sylheterdak",
       "name": "সিলেটের ডাক",
       "url": "https://sylheterdak.com.bd",
-      "status": "ok",
-      "reason": "",
+      "status": "cached",
+      "reason": "URLError",
       "count": 19
     },
     {
