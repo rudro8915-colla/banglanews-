@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T00:50:12.423357Z",
+  "generatedAt": "2026-12-20T01:45:38.525170Z",
   "sources": [
     {
       "id": "prothomalo",
       "name": "প্রথম আলো",
       "url": "https://www.prothomalo.com",
-      "status": "cached",
-      "reason": "ValueError",
+      "status": "ok",
+      "reason": "",
       "count": 740
     },
     {
@@ -16,7 +16,7 @@
       "url": "https://www.thedailystar.net",
       "status": "ok",
       "reason": "",
-      "count": 55
+      "count": 60
     },
     {
       "id": "ittefaq",
@@ -80,7 +80,7 @@
       "url": "https://www.tbsnews.net",
       "status": "ok",
       "reason": "",
-      "count": 228
+      "count": 227
     },
     {
       "id": "bdnews24",
@@ -96,7 +96,7 @@
       "url": "https://www.jagonews24.com",
       "status": "ok",
       "reason": "",
-      "count": 820
+      "count": 818
     },
     {
       "id": "banglanews24",
@@ -152,7 +152,7 @@
       "url": "https://www.ajkerpatrika.com",
       "status": "ok",
       "reason": "",
-      "count": 742
+      "count": 737
     },
     {
       "id": "kalbela",
@@ -224,7 +224,7 @@
       "url": "https://dainikazadi.net",
       "status": "ok",
       "reason": "",
-      "count": 117
+      "count": 116
     },
     {
       "id": "sylheterdak",
@@ -248,7 +248,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 279
+      "count": 283
     },
     {
       "id": "bbcbangla",
