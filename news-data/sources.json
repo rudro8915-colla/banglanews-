@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T02:39:40.621734Z",
+  "generatedAt": "2026-12-20T03:39:56.661303Z",
   "sources": [
     {
       "id": "prothomalo",
@@ -80,7 +80,7 @@
       "url": "https://www.tbsnews.net",
       "status": "ok",
       "reason": "",
-      "count": 227
+      "count": 226
     },
     {
       "id": "bdnews24",
@@ -96,7 +96,7 @@
       "url": "https://www.jagonews24.com",
       "status": "ok",
       "reason": "",
-      "count": 818
+      "count": 820
     },
     {
       "id": "banglanews24",
@@ -152,7 +152,7 @@
       "url": "https://www.ajkerpatrika.com",
       "status": "ok",
       "reason": "",
-      "count": 734
+      "count": 737
     },
     {
       "id": "kalbela",
@@ -224,15 +224,15 @@
       "url": "https://dainikazadi.net",
       "status": "ok",
       "reason": "",
-      "count": 116
+      "count": 114
     },
     {
       "id": "sylheterdak",
       "name": "সিলেটের ডাক",
       "url": "https://sylheterdak.com.bd",
-      "status": "cached",
-      "reason": "URLError",
-      "count": 19
+      "status": "ok",
+      "reason": "",
+      "count": 18
     },
     {
       "id": "sangbad",
@@ -248,7 +248,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 283
+      "count": 282
     },
     {
       "id": "bbcbangla",
