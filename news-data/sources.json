@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T13:59:18.186611Z",
+  "generatedAt": "2026-12-21T14:52:08.456513Z",
   "sources": [
     {
       "id": "prothomalo",
@@ -80,7 +80,7 @@
       "url": "https://www.tbsnews.net",
       "status": "ok",
       "reason": "",
-      "count": 243
+      "count": 244
     },
     {
       "id": "bdnews24",
@@ -152,7 +152,7 @@
       "url": "https://www.ajkerpatrika.com",
       "status": "ok",
       "reason": "",
-      "count": 734
+      "count": 738
     },
     {
       "id": "kalbela",
@@ -248,7 +248,7 @@
       "url": "https://www.bbc.com/news",
       "status": "ok",
       "reason": "",
-      "count": 189
+      "count": 184
     },
     {
       "id": "bbcbangla",
