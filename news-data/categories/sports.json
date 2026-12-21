@@ -2,8 +2,16 @@
   "schemaVersion": 1,
   "category": "sports",
   "label": "খেলা",
-  "generatedAt": "2026-12-21T04:31:13.233334Z",
+  "generatedAt": "2026-12-21T05:32:10.337633Z",
   "articleIds": [
+    "bf96ab8d8647bd2001fd07b0",
+    "40b599ab6338012340f71d32",
+    "dcb6ee14129c9e9a759d6f34",
+    "fd5a9069294ab7ecdaf34f53",
+    "291c7fd7819e9fff0ecfb6e8",
+    "b4f280450573c06ff4f5fe37",
+    "6743b61ce5f9c9f08a664068",
+    "ff222f140d5b0c619e6d277b",
     "adb4869829b3273ae722b1da",
     "0dee72c5f57787c1e6606af9",
     "04de9a023fd3d53eb1254d9e",
@@ -279,11 +287,6 @@
     "dd23e8c5e2f8e45240be8b0b",
     "3f4a15aa625a239ffdd01bab",
     "4b97fcb8d45a9417bbc4e6c3",
-    "c049a7ae1ba07a049a8c2227",
-    "ac2116dac1820a7111cb23b8",
-    "912a0f280173be5743e80fd0",
-    "462f4b542501e15d0119ea9b",
-    "880f3904f03eef4a8fb7653a",
-    "e559875ac531c4d4949b5919"
+    "c049a7ae1ba07a049a8c2227"
   ]
 }
