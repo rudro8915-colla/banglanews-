@@ -2,8 +2,12 @@
   "schemaVersion": 1,
   "category": "economy",
   "label": "অর্থনীতি",
-  "generatedAt": "2026-12-21T05:32:10.337633Z",
+  "generatedAt": "2026-12-21T06:28:34.479392Z",
   "articleIds": [
+    "9989a44455db58b74d6928b2",
+    "6a203e3d13a894e7e68ea7ad",
+    "4d5ae446cb26fa98dec2e6a8",
+    "906ea4eec2a44e1d1fd4bb70",
     "6bc81619ddc6c42c76ade2d9",
     "2493f717ff3f0413e1f99061",
     "1edb0c061cbe3b31b3113062",
@@ -154,10 +158,6 @@
     "6fcb03c7fda7540b4b26ccb1",
     "f7d006ad89e8774933152df6",
     "be366217d3d46ea251eed371",
-    "aa6fcd8e368b5e96d4a83909",
-    "c66a3624e42a4965304a783d",
-    "9aeed8da98927996cf50a608",
-    "d80823c37291b75b28fb08e9",
-    "bcd1137606a1c3517a76388f"
+    "aa6fcd8e368b5e96d4a83909"
   ]
 }
